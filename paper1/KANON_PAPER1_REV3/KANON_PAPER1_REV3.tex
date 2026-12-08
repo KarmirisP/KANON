@@ -970,9 +970,9 @@ Table~\ref{tab:cayley_filter} summarizes the four-step Cayley admissibility test
 
 \begin{table}[htbp]
 \centering
-\footnotesize
-\setlength{\tabcolsep}{4pt}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.1cm}ccc>{\raggedright\arraybackslash}p{6.2cm}@{}}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.9cm}ccc>{\raggedright\arraybackslash}p{5.6cm}@{}}
 \toprule
 \textbf{6-Point Config.} & $\det M_6$ & \textbf{Step 1} & \textbf{Step 2} & \textbf{Steps 3--4 Admissibility Outcome} \\
 \midrule
@@ -1445,7 +1445,7 @@ which differ from the commuting-projector values $(\frac{203}{10}, \frac{49}{6},
 \begin{table}[htbp]
 \centering
 \scriptsize
-\setlength{\tabcolsep}{3.5pt}
+\setlength{\tabcolsep}{2.8pt}
 \begin{tabular}{@{}lccccc@{}}
 \toprule
 \textbf{Order $N=n$} & \textbf{AFR \cite{AsoreyFalcetoRachwal2021} $\tilde c_n$} & \textbf{AFR $b_n^{\mathrm{AFR}}/C_A$} & \textbf{\KANON{} $\tilde c_N^{\mathrm{EOM\text{-}sq}}$} & \textbf{\KANON{} $b_N^{\mathrm{EOM\text{-}sq}}/C_A$} & \textbf{Pure-YM AF?} \\
@@ -1707,14 +1707,14 @@ To isolate the precise curved-space obligation of Hypothesis~\textbf{H2} (Sectio
 \subsection{Two-Sector Renormalized Action, Conditional Affine Flow, and Infinite Potential Tower}
 \label{subsec:uvc4_rg}
 
-Extending Theorem~\ref{thm:tangent} to the full native scalaron kinetic and potential sector reveals a structural separation between frozen high-weight UV regulators and running low-weight couplings:
+Extending Theorem~\ref{thm:tangent} to the full native scalaron kinetic and potential sector reveals a structural separation between fixed high-weight ultraviolet regulator parameters and running low-weight couplings:
 
 \begin{theorem}[Rank-$5$ Scalaron Tangent Obstruction, Two-Sector Renormalized Action, Conditional Affine $\overline{\mathrm{MS}}$ Flow, and Infinite $\phi^n$ Tower]
 \label{thm:uvc4_two_sector}
 \leavevmode
 \begin{enumerate}[label=(\arabic*)]
   \item \emph{Rank-5 native scalaron RG tangent obstruction:} In fixed native field coordinates, the Jacobian mapping the five high-weight scalaron EOM-square parameters $(a, c, p_1, p_2, p_3)$ to the non-renormalized $W \in \{6,8,10\}$ coefficient functions has full rank~$5$ (nullity~$0$, explicit symbolic minor $\det = 4 a p_3^2 \neq 0$, and strict $p_0$-vs.-$(U'')^2$ minor $12 c^2(c-1)^2 \neq 0$). Running $W \le 4$ potential counterterms therefore cannot be absorbed back into the native $W > 4$ EOM-square sector without inducing unsubtracted higher-weight deformations.
-  \item \emph{Two-sector renormalized action and conditional affine $\overline{\mathrm{MS}}$ flow:} Separating the renormalized action into frozen high-weight regulators plus running $W \le 4$ operators,
+  \item \emph{Two-sector renormalized action and conditional affine $\overline{\mathrm{MS}}$ flow:} Separating the renormalized action into fixed high-weight regulator parameters plus running $W \le 4$ operators,
   \begin{equation}
     S_{\mathrm{ren}}(k) \;=\; S_{\mathrm{native,HD}}[W > 4] \;+\; S_{\mathrm{low}}(k)[W \le 4],
     \label{eq:two_sector_Sren}
@@ -1724,7 +1724,7 @@ Extending Theorem~\ref{thm:tangent} to the full native scalaron kinetic and pote
     c_L(k) \;=\; c_L(\Mstar) \;+\; B_L \ln\!\left(\frac{k}{\Mstar}\right),
     \label{eq:affine_ms_flow}
   \end{equation}
-  where the one-loop coefficients $B_L$ depend solely on the frozen $W > 4$ data (and gauge couplings in $W=4$). By contrast, a sharp Wilsonian cutoff introduces nonzero soft-loop threshold feedback that breaks exact affineness (as confirmed by explicit soft-loop Wilsonian evaluation).
+  where the one-loop coefficients $B_L$ depend solely on the fixed $W > 4$ regulator parameters (and gauge couplings in $W=4$). By contrast, a sharp Wilsonian cutoff introduces nonzero soft-loop threshold feedback that breaks exact affineness (as confirmed by explicit soft-loop Wilsonian evaluation).
   \item \emph{Rank-$14$ infinite $\phi^n$ dimension-zero potential tower:} Around the free Gaussian fixed point governed by the leading $W=10$ scalaron equation of motion $L^5\phi = 0$, every constant-jet polynomial monomial $\hat\phi^n$ ($n \ge 0$) is non-redundant modulo equations of motion and total derivatives (Vandermonde rank~$14$ on $n \in [3,16]$ and rank~$25$ on $n \in [0,24]$), carrying exact canonical scaling exponent $\theta_n = 4 + 3n$ in leading-HD normalization ($[\phi]_{\mathrm{HD}} = -3$). This rules out an unrestricted finite-dimensional UV critical surface and leaves the exhaustive interacting essential BV quotient as Open Problem~\textbf{O1}.
   \item \emph{Local RG-log proxies vs.\ full dressed graviton self-energy:} Evaluating $c_C(k), c_R(k)$ from \eqref{eq:affine_ms_flow} provides only a local logarithmic proxy; establishing ultraviolet pole regularity of the full momentum-dependent dressed graviton propagator requires computing the complete non-local one-loop (and higher-loop) graviton self-energy $\Pi_{\mu\nu\rho\sigma}(p^2)$, which is strictly distinguished from local running coefficients.
 \end{enumerate}
@@ -1772,13 +1772,13 @@ We now collect the results of Sections~\ref{sec:action}--\ref{sec:rev1_extension
   \end{enumerate}
   \item \textbf{Explicit Perturbative Hypotheses (\textbf{H1}--\textbf{H5}) and Open Problems (\textbf{O1}--\textbf{O2}):} Unconditional all-loop constructive Lorentzian closure, general curved-space completion, exhaustive essential BV classification, and nonperturbative quantum gravity remain explicitly conditional on the following five hypotheses and two open problems (summarized in Table~\ref{tab:residual_obligations}):
   \begin{description}[leftmargin=1.5em]
-    \item[Hypothesis H1 (Multi-vertex collinear pinch regularity at $L \ge 3$):] Absence or integrability of coupled $k \ge 2$ multi-vertex positive-cone collinear spatial pinches at $L \ge 3$ in the constructive unintegrated $(E,\vec{k})$-skeleton limit (Theorem~\ref{thm:microlocal_B1}).
-    \item[Hypothesis H2 (General curved-background BV measure and horizontal symbol):] Explicit symbolic integration of the arbitrary-metric, nonconstant-curvature, non-Einstein ($\nabla_\alpha R_{\mu\nu} \neq 0$, $\nabla G \neq 0$) horizontal metric-tensor Wodzicki symbol and an independent curved-space BV path-integral measure proof beyond the common high-frequency DeWitt slice (Theorem~\ref{thm:uvc3_schur}).
-    \item[Hypothesis H3 (All-order massless infrared subtraction at $L \ge 3$):] All-order ($L \ge 3$) Lowenstein BPHZL massless IR subtraction compatibility $\rho(\gamma)\le\delta(\gamma)$ with zero Taylor oversubtraction of massless branch cuts, Slavnov--Taylor plus $\Lambda_{\mathrm{ren}}=0$ tadpole/mass cancellation, and confirmation that finite symmetry-restoring counterterms $-X_1$ never reintroduce $r_{\mathrm{IR}} < 4$ operators (verified at $1$- and $2$-loop order via $(1-s)$ insertion; open at $L \ge 3$).
-    \item[Hypothesis H4 (Curved-background special-gauge transfer):] Explicit all-orders-in-$(\phi,h_{\mu\nu})$ construction of Anselmi's spatial special-gauge functional and closed-form curved-space tabulation of the finite $W \le 4$ symmetry-restoring BV counterterm $-X_1$.
-    \item[Hypothesis H5 (Collinear-infinity wavefront decay):] Uniform large-$|\vec{k}|$ decay estimates on the non-compact spatial loop-momentum fiber $\mathbb{R}^{3L}_{\vec{k}}$ after Zimmermann/MS UV forest subtractions required for H\"ormander's collinear-infinity wavefront pushforward Theorem~8.2.12.
-    \item[Open Problem O1 (Exhaustive essential BV cohomology quotient):] Exhaustive interacting essential BV cohomology quotient of the infinite dimension-zero $\phi^n$ potential tower ($\theta_n = 4+3n$, Theorem~\ref{thm:uvc4_two_sector}(3)).
-    \item[Open Problem O2 (Nonperturbative continuum completion and reflection positivity):] Nonperturbative continuum quantum gravity existence, trans-Planckian strong-coupling scattering, and the failure of unprojected Osterwalder--Schrader reflection positivity; together with higher-loop ($L\ge 2$) soft resummation directly at charged or gravitating fakeon poles, complete ultraviolet RG trajectory control (including the Abelian $U(1)_Y$ Landau pole, addressed via $\mathrm{Spin}(10)$ unification in Paper~II), and nonperturbative zero-resolution ($\sigma \to 0^+$) threshold peak reconstruction.
+    \item[Hypothesis H1] \emph{(Multi-vertex collinear pinch regularity at $L \ge 3$):} Absence or integrability of coupled $k \ge 2$ multi-vertex positive-cone collinear spatial pinches at $L \ge 3$ in the constructive unintegrated $(E,\vec{k})$-skeleton limit (Theorem~\ref{thm:microlocal_B1}).
+    \item[Hypothesis H2] \emph{(General curved-background BV measure and horizontal symbol):} Explicit symbolic integration of the arbitrary-metric, nonconstant-curvature, non-Einstein ($\nabla_\alpha R_{\mu\nu} \neq 0$, $\nabla G \neq 0$) horizontal metric-tensor Wodzicki symbol and an independent curved-space BV path-integral measure proof beyond the common high-frequency DeWitt slice (Theorem~\ref{thm:uvc3_schur}).
+    \item[Hypothesis H3] \emph{(All-order massless infrared subtraction at $L \ge 3$):} All-order ($L \ge 3$) Lowenstein BPHZL massless IR subtraction compatibility $\rho(\gamma)\le\delta(\gamma)$ with zero Taylor oversubtraction of massless branch cuts, Slavnov--Taylor plus $\Lambda_{\mathrm{ren}}=0$ tadpole/mass cancellation, and confirmation that finite symmetry-restoring counterterms $-X_1$ never reintroduce $r_{\mathrm{IR}} < 4$ operators (verified at $1$- and $2$-loop order via $(1-s)$ insertion; open at $L \ge 3$).
+    \item[Hypothesis H4] \emph{(Curved-background special-gauge transfer):} Explicit all-orders-in-$(\phi,h_{\mu\nu})$ construction of Anselmi's spatial special-gauge functional and closed-form curved-space tabulation of the finite $W \le 4$ symmetry-restoring BV counterterm $-X_1$.
+    \item[Hypothesis H5] \emph{(Collinear-infinity wavefront decay):} Uniform large-$|\vec{k}|$ decay estimates on the non-compact spatial loop-momentum fiber $\mathbb{R}^{3L}_{\vec{k}}$ after Zimmermann/MS UV forest subtractions required for H\"ormander's collinear-infinity wavefront pushforward Theorem~8.2.12.
+    \item[Open Problem O1] \emph{(Exhaustive essential BV cohomology quotient):} Exhaustive interacting essential BV cohomology quotient of the infinite dimension-zero $\phi^n$ potential tower ($\theta_n = 4+3n$, Theorem~\ref{thm:uvc4_two_sector}(3)).
+    \item[Open Problem O2] \emph{(Nonperturbative continuum completion and reflection positivity):} Nonperturbative continuum quantum gravity existence, trans-Planckian strong-coupling scattering, and the failure of unprojected Osterwalder--Schrader reflection positivity; together with higher-loop ($L\ge 2$) soft resummation directly at charged or gravitating fakeon poles, complete ultraviolet RG trajectory control (including the Abelian $U(1)_Y$ Landau pole, addressed via $\mathrm{Spin}(10)$ unification in Paper~II), and nonperturbative zero-resolution ($\sigma \to 0^+$) threshold peak reconstruction.
   \end{description}
 \end{itemize}
 \end{theorem}

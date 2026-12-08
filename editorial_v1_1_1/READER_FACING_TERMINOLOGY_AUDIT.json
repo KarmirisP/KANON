@@ -731,13 +731,13 @@
           "source": "rendered_pdf_text",
           "category": "residual_Q_label_check",
           "match": "Q3",
-          "context": "S, T ) shifts: For arbitrary admissible Q3,2 (z) \u0338= Q3,1 (z), \u0002 \u0003 HD 2 2 2 2 the h"
+          "context": "S, T ) shifts: For arbitrary admissible Q3,2 (z) \u0338= Q3,1 (z), \u0002 \u0003 2 2 2 2 HD the h"
         },
         {
           "source": "rendered_pdf_text",
           "category": "residual_Q_label_check",
           "match": "Q3",
-          "context": "s: For arbitrary admissible Q3,2 (z) \u0338= Q3,1 (z), \u0002 \u0003 HD 2 2 2 2 the higher-deriva"
+          "context": "s: For arbitrary admissible Q3,2 (z) \u0338= Q3,1 (z), \u0002 \u0003 2 2 2 2 HD the higher-deriva"
         },
         {
           "source": "rendered_pdf_text",

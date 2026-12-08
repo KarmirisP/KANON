@@ -112,8 +112,8 @@
           "new": "\\Pi(p^2) = -\\frac{\\MHD^2}{8\\pi^2}\\, B\\!\\left(-\\frac{p^2}{\\MHD^2} - i0^+\\right) H, \\qquad H \\equiv \\lambda\\lambda^\\dagger + \\frac{1}{2}\\eta\\e"
         }
       ],
-      "abstract_word_count": 233,
-      "abstract_within_target_150_230": false,
+      "abstract_word_count": 194,
+      "abstract_within_target_150_230": true,
       "required_anchors_total": 42,
       "missing_anchors": [],
       "pdf_title_line": "Title:           Charge-Balanced Asymmetric Self-Interacting Dark Matter: Microscopic Realization, Cosmology and Galactic Dynamics",

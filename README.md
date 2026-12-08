@@ -5,18 +5,23 @@
 KANON is an exploratory four-dimensional, local, covariant, polynomial higher-derivative quantum gravity–matter research framework employing nonresonant purely virtual (fakeon) extra degrees of freedom, with its tenth-order pure-gravity subsector denoted **Factored Decic Gravity (FDG)**.
 
 - **Public Repository:** [`https://github.com/KarmirisP/KANON`](https://github.com/KarmirisP/KANON)
-- **Current Reproducibility Release (`v1.1.0` — Papers I–III):** [`https://github.com/KarmirisP/KANON/releases/tag/v1.1.0`](https://github.com/KarmirisP/KANON/releases/tag/v1.1.0) (commit `0ad7628746da890272554c95ef801eaa80a6c94b`, version-specific Zenodo DOI [`10.5281/zenodo.24972188`](https://doi.org/10.5281/zenodo.24972188))
+- **Editorial Patch Release (`v1.1.1` — Academic Manuscript & Reproducibility Revision):** [`https://github.com/KarmirisP/KANON/releases/tag/v1.1.1`](https://github.com/KarmirisP/KANON/releases/tag/v1.1.1) (strictly editorial pre-submission revision of Papers I–III with zero new scientific calculations or modified benchmark parameters; see `editorial_v1_1_1/`).
+- **Computational Archive Release (`v1.1.0` — Papers I–III, untouched):** [`https://github.com/KarmirisP/KANON/releases/tag/v1.1.0`](https://github.com/KarmirisP/KANON/releases/tag/v1.1.0) (commit `0ad7628746da890272554c95ef801eaa80a6c94b`, version-specific Zenodo DOI [`10.5281/zenodo.24972188`](https://doi.org/10.5281/zenodo.24972188))
 - **Zenodo Concept DOI (resolves to all archived versions):** [`10.5281/zenodo.24968102`](https://doi.org/10.5281/zenodo.24968102)
 - **Historical Papers I & II Release (`v1.0.0`, untouched):** [`https://github.com/KarmirisP/KANON/releases/tag/v1.0.0`](https://github.com/KarmirisP/KANON/releases/tag/v1.0.0) (commit `27600ea0046b9a39517aa132cb148ce1c7ec4cf0`, version-specific Zenodo DOI [`10.5281/zenodo.24968103`](https://doi.org/10.5281/zenodo.24968103) — strictly Papers I & II; not assigned to Paper III).
 
-## Publications Included (`v1.1.0`)
+## Publications Included (`v1.1.1`)
 
-### Final Authorized Manuscripts
-- **Paper I (Rev. 2):** *A Superrenormalizable Quantum Gravity--Matter Framework with Nonresonant Purely Virtual Degrees of Freedom* (`paper1/KANON_PAPER1_REV2/`) — universal benchmark-independent mathematical foundations, arXiv source ZIP, confirmed funding/COI/AI disclosures, `122/122` equations identical to Rev. 1.
-- **Paper II (Rev. 3):** *KANON-ID1-S135-Z2-EQ: Source-Unified $\mathrm{Spin}(10)$ Realization, Radiative Vacuum, Higher-Derivative Matching, and Observational Cosmology* (`paper2/KANON_PAPER2_REV3/`) — conditional matched perturbative $\mathrm{Spin}(10)$ realization, arXiv source ZIP, confirmed funding/COI/AI disclosures, `17/17` equations identical to Rev. 2.
-- **Paper III (Rev. 1):** *Charge-Balanced Asymmetric Self-Interacting Dark Matter in the KANON Framework: Microscopic Realization, Cosmology and Galactic Dynamics* (`paper3/KANON_PAPER3_REV1/`) — calibrated EFT mixed-DM extension (`KANON-CB80`: 80% asymmetric SIDM + 20% PeV CDM), `CB7` radiative-stability audit (`PARTIAL_YUKAWA_SECTOR_IMPROVEMENT_WITH_UNRESOLVED_THRESHOLDS`), native `CLASS v3.2.3` ETHOS + live 7-dataset `Cobaya` cosmology, and locked pre-registered external galactic validation (`CONDITIONAL_EFT_WITH_MIXED_EMPIRICAL_RESULTS`).
+### Academic Pre-Submission Editions (`v1.1.1`)
+- **Paper I (Rev. 3):** *A Superrenormalizable Quantum Gravity--Matter Framework with Nonresonant Purely Virtual Degrees of Freedom* (`paper1/KANON_PAPER1_REV3/`) — referee-readability editorial edition, `53 pp`, `0` LaTeX warnings/overfull boxes, `122/122` display equations preserved, clean dual-mode arXiv/journal source ZIP.
+- **Paper II (Rev. 4):** *Spin(10) Unification in the KANON Quantum Gravity Framework: Radiative Symmetry Breaking and Cosmology* (`paper2/KANON_PAPER2_REV4/`) — referee-readability editorial edition, `12 pp`, `0` LaTeX warnings/overfull boxes, `17/17` display equations preserved, clean dual-mode arXiv/journal source ZIP.
+- **Paper III (Rev. 2):** *Charge-Balanced Asymmetric Self-Interacting Dark Matter: Microscopic Realization, Cosmology and Galactic Dynamics* (`paper3/KANON_PAPER3_REV2/`) — referee-readability editorial edition, `17 pp`, `0` LaTeX warnings/overfull boxes, `4/4` display equations preserved, clean dual-mode arXiv/journal source ZIP.
+- **Editorial Supplement & Audits (`editorial_v1_1_1/`):** `KANON_TECHNICAL_REPRODUCIBILITY_SUPPLEMENT.md`, `KANON_INTERNAL_TO_PUBLIC_TERMINOLOGY.json`, `KANON_CLAIM_TO_EVIDENCE_CROSSWALK.json`, `KANON_EDITORIAL_CHANGE_LEDGER.json`, `SCIENTIFIC_PRESERVATION_REPORT.json`, `READER_FACING_TERMINOLOGY_AUDIT.json`, and `SHA256SUMS_V1_1_1.txt`.
 
-### Preserved Frozen Baselines (Untouched)
+### Preserved Prior Authorized Revisions & Baselines (Untouched)
+- **Paper I (Rev. 2):** `paper1/KANON_PAPER1_REV2/` (preserved `v1.1.0` authorized edition).
+- **Paper II (Rev. 3):** `paper2/KANON_PAPER2_REV3/` (preserved `v1.1.0` authorized edition).
+- **Paper III (Rev. 1):** `paper3/KANON_PAPER3_REV1/` (preserved `v1.1.0` authorized edition).
 - **Paper I (Rev. 1):** `paper1/KANON_PAPER1_REV1/` (`v1.0.0` baseline, authenticated in `SHA256SUMS`).
 - **Paper II (Rev. 2):** `paper2/KANON_PAPER2_REV2/` (`v1.0.0` baseline, authenticated in `SHA256SUMS`).
 - **Paper III (Rev. 0):** `paper3/manuscript/` (preserved initial campaign build).

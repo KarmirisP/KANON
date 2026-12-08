@@ -1,27 +1,27 @@
 cff-version: 1.2.0
 message: "If you use the KANON manuscripts, proofs, or computational verification suites, please cite the KANON Zenodo concept archive (or release-specific version DOI) and manuscripts below."
-title: "KANON: Factored Decic Gravity and a Coupled Higher-Derivative Quantum Gravity-Matter Framework (Papers I-III Reproducibility Release, v1.1.0)"
-version: "1.1.0"
+title: "KANON: Academic Manuscript and Reproducibility Revision (Papers I-III, v1.1.1)"
+version: "1.1.1"
 date-released: "2026-12-08"
 type: software
-doi: "10.5281/zenodo.24972188"
+doi: "10.5281/zenodo.24968102"
 identifiers:
-  - type: doi
-    value: "10.5281/zenodo.24972188"
-    description: "Zenodo version-specific DOI for KANON reproducibility release v1.1.0 (Papers I-III, commit 0ad7628746da890272554c95ef801eaa80a6c94b)."
   - type: doi
     value: "10.5281/zenodo.24968102"
     description: "Zenodo concept DOI resolving to all archived versions of the KANON reproducibility repository."
   - type: doi
+    value: "10.5281/zenodo.24972188"
+    description: "Zenodo version-specific DOI for KANON computational reproducibility release v1.1.0 (Papers I-III, commit 0ad7628746da890272554c95ef801eaa80a6c94b)."
+  - type: doi
     value: "10.5281/zenodo.24968103"
-    description: "Historical Zenodo version-specific DOI for KANON reproducibility release v1.0.0 (Papers I & II only, commit 27600ea0046b9a39517aa132cb148ce1c7ec4cf0; NOT assigned to Paper III)."
+    description: "Historical Zenodo version-specific DOI for KANON computational reproducibility release v1.0.0 (Papers I & II only, commit 27600ea0046b9a39517aa132cb148ce1c7ec4cf0; NOT assigned to Paper III)."
 authors:
   - family-names: "Karmiris"
     given-names: "Panagiotis"
     email: "unbinder@msn.com"
     affiliation: "Independent Researcher, Greece"
 repository-code: "https://github.com/KarmirisP/KANON"
-url: "https://github.com/KarmirisP/KANON/releases/tag/v1.1.0"
+url: "https://github.com/KarmirisP/KANON/releases/tag/v1.1.1"
 license: "CC-BY-4.0"
 keywords:
   - "higher-derivative quantum gravity"
@@ -51,23 +51,26 @@ abstract: >-
   are not claimed.
 references:
   - type: article
-    title: "A Superrenormalizable Quantum Gravity-Matter Framework with Nonresonant Purely Virtual Degrees of Freedom (KANON Paper I, Revision 2)"
+    title: "A Superrenormalizable Quantum Gravity-Matter Framework with Nonresonant Purely Virtual Degrees of Freedom"
     authors:
       - family-names: "Karmiris"
         given-names: "Panagiotis"
     year: 2026
-    notes: "Final authorized journal-submission revision (paper1/KANON_PAPER1_REV2/), preserving the frozen v1.0.0 Rev. 1 baseline in paper1/KANON_PAPER1_REV1/."
+    url: "https://github.com/KarmirisP/KANON/tree/main/paper1"
+    notes: "Academic editorial edition (paper1/KANON_PAPER1_REV3/), preserving Rev. 2 in paper1/KANON_PAPER1_REV2/ and the v1.0.0 Rev. 1 baseline in paper1/KANON_PAPER1_REV1/."
   - type: article
-    title: "KANON-ID1-S135-Z2-EQ: Source-Unified Spin(10) Realization, Radiative Vacuum, Higher-Derivative Matching, and Observational Cosmology (KANON Paper II, Revision 3)"
+    title: "Spin(10) Unification in the KANON Quantum Gravity Framework: Radiative Symmetry Breaking and Cosmology"
     authors:
       - family-names: "Karmiris"
         given-names: "Panagiotis"
     year: 2026
-    notes: "Final authorized journal-submission revision (paper2/KANON_PAPER2_REV3/), preserving the frozen v1.0.0 Rev. 2 baseline in paper2/KANON_PAPER2_REV2/."
+    url: "https://github.com/KarmirisP/KANON/tree/main/paper2"
+    notes: "Academic editorial edition (paper2/KANON_PAPER2_REV4/), preserving Rev. 3 in paper2/KANON_PAPER2_REV3/ and the v1.0.0 Rev. 2 baseline in paper2/KANON_PAPER2_REV2/."
   - type: article
-    title: "Charge-Balanced Asymmetric Self-Interacting Dark Matter in the KANON Framework: Microscopic Realization, Cosmology and Galactic Dynamics (KANON Paper III, Revision 1)"
+    title: "Charge-Balanced Asymmetric Self-Interacting Dark Matter: Microscopic Realization, Cosmology and Galactic Dynamics"
     authors:
       - family-names: "Karmiris"
         given-names: "Panagiotis"
     year: 2026
-    notes: "Conditional calibrated EFT extension with pre-registered external empirical validation (paper3/KANON_PAPER3_REV1/; disposition CONDITIONAL_EFT_WITH_MIXED_EMPIRICAL_RESULTS)."
+    url: "https://github.com/KarmirisP/KANON/tree/main/paper3"
+    notes: "Academic editorial edition (paper3/KANON_PAPER3_REV2/), preserving Rev. 1 in paper3/KANON_PAPER3_REV1/ and Rev. 0 in paper3/manuscript/."
