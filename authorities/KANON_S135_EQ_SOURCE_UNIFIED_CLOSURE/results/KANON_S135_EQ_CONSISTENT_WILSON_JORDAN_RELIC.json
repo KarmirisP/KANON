@@ -1,0 +1,139 @@
+{
+  "authority_id": "KANON_S135_EQ_CONSISTENT_WILSON_JORDAN_RELIC",
+  "consistent_single_scale_proton_decay_Wilson": {
+    "matching_scale_mu_G_GeV": 1.0751900300584834e+16,
+    "g_at_mu_G": 0.5305776891890762,
+    "g_at_Mstar": 0.5005648876529543,
+    "sum_Z_over_u_identity_rel_err": 0.0,
+    "u_XY_gt_h_XY_small_pole_branch": true,
+    "fresh_2loop_Wilson_RG_factors": {
+      "A_S1_fresh_SM_plus_G3221": 2.3100190273173262,
+      "A_S2_fresh_SM_plus_G3221": 2.399498842332866,
+      "A_L_fresh_2loop_QCD_MZ_to_2GeV": 1.248662106157129,
+      "alpha_s_at_2GeV": 0.29655471826341195,
+      "A_R1_total_fresh": 2.884433223913095,
+      "A_R2_total_fresh": 2.9961632781889493
+    },
+    "Landau_gauge_VEV_running_V_BL_muG_over_Mstar": 0.9411833926150197,
+    "mixed_scale_over_same_scale_tree_ratio": 1.1235106737902265,
+    "tree_only_lifetime_sensitivity_factor": 1.2622762341205687,
+    "proton_lifetime_prescriptions_yr": {
+      "consistent_same_scale_tree_V_BL_Mstar_fresh_2L_AR": 2.224299755608007e+36,
+      "consistent_same_scale_with_Landau_VEV_running_fresh_2L_AR": 1.745381367948717e+36,
+      "pole_matched_C_phys_fresh_2L_AR": 1.7621339097441557e+36,
+      "naive_pole_mass_proxy_fresh_2L_AR": 1.9458658285133304e+36
+    },
+    "SuperK_bound_yr": 2.4e+34,
+    "min_margin_above_SuperK_across_all_prescriptions": 72.72422366452989,
+    "explicit_caveat": "Does not include finite 1-loop heavy-threshold box/vertex matching corrections at mu_G or higher-derivative 1/M_*^2 corrections beyond the exact sum Z_i/u_i = 1/h zero-momentum propagator."
+  },
+  "Jordan_frame_inflation_and_cosmology_invariance": {
+    "Mstar_GeV": 4.814814814814814e+16,
+    "C_0_exact": "17377547/200",
+    "C_1_exact": "-29883/40",
+    "canonical_spectra_muJ_eq_Mstar": {
+      "N_star": 51.55123267190786,
+      "phi_star_canonical_MPl": 5.304151201857834,
+      "H_star_GeV": 17312290789646.172,
+      "A_s": 2.097039846348761e-09,
+      "ln10_10_As": 3.04311184633023,
+      "n_s": 0.9698307362880478,
+      "alpha_s": -0.000847166445106421,
+      "r": 0.004882959776446841,
+      "n_t": -0.0006299024637703259,
+      "consistency_ratio_minus_r_over_8nt": 0.9689912441403108
+    },
+    "scheme_band_max_rel_dAs": 0.005649272980378182,
+    "cosmological_inputs_vs_live_S135_Z2_EQ": {
+      "omega_b": {
+        "prev_live_S135_EQ": 0.02234375122837746,
+        "source_unified_S135_EQ": 0.02234376100658735,
+        "rel_diff": 4.376261527296457e-07
+      },
+      "omega_cdm": {
+        "prev_live_S135_EQ": 0.11898530010312405,
+        "source_unified_S135_EQ": 0.11898529969049705,
+        "rel_diff": 3.467882180852884e-09
+      },
+      "A_s": {
+        "prev_live_S135_EQ": 2.097039846275392e-09,
+        "source_unified_S135_EQ": 2.097039846348761e-09,
+        "rel_diff": 3.498706336102366e-11
+      },
+      "n_s": {
+        "prev_live_S135_EQ": 0.9698307362864581,
+        "source_unified_S135_EQ": 0.9698307362880478,
+        "rel_diff": 1.6391812400666223e-12
+      },
+      "r": {
+        "prev_live_S135_EQ": 0.0048829597766135,
+        "source_unified_S135_EQ": 0.004882959776446841,
+        "rel_diff": 3.4130779029551144e-11
+      }
+    },
+    "max_rel_diff_vs_live_S135_Z2_EQ": 4.376261527296457e-07,
+    "live_cosmology_rerun_needed": false,
+    "preserved_live_7dataset_S135_Z2_EQ_chi2": 2973.5905501112707,
+    "preserved_live_7dataset_S135_Z2_EQ_Delta_chi2_vs_LCDM": 2.462328182240526,
+    "preserved_live_7dataset_S135_Z2_EQ_derived": {
+      "H0": 67.83378703455142,
+      "Omega_m": 0.30857888286959323,
+      "sigma8": 0.8092200100317289,
+      "S8": 0.8207087943230301,
+      "rs_drag_Mpc": 147.39685244769726,
+      "100_theta_s": 1.0421827767293932
+    }
+  },
+  "conditional_dark_matter_relic_audit": {
+    "microscopic_action_interaction_basis": "chi is a Spin(10)-singlet sterile Majorana fermion (Q_2 Majorana sector): zero SM/GUT gauge charge, zero tree-level Yukawa coupling to 10_H/16_H/45_H. All thermal-bath couplings proceed purely via s/t-channel graviton & scalaron exchange suppressed by 1/M_Pl^4.",
+    "temperature_hierarchy": {
+      "m_chi_input_GeV": 16588840.1054068,
+      "m_chi_input_PeV": 16.5888401054068,
+      "T_RH_GeV": 5804084606.7037945,
+      "T_max_GeV": 354010588204.5964,
+      "T_RH_over_m_chi": 349.87886855405094,
+      "T_max_over_m_chi": 21340.285755675814
+    },
+    "Boltzmann_thermalization_and_washout_proof": {
+      "max_Gamma_scat_over_H_entire_history": 2.625693610218245e-25,
+      "Gamma_scat_over_H_at_Tmax": 1.9334423115464494e-25,
+      "Gamma_scat_over_H_at_TRH": 1.3297988421051113e-26,
+      "Gamma_scat_over_H_at_mchi": 3.0551144755433564e-34,
+      "integrated_annihilation_washout_optical_depth_reheat": 4.687931325320055e-39,
+      "integrated_annihilation_washout_optical_depth_RD": 4.17605567568807e-43,
+      "total_annihilation_washout_optical_depth": 4.688348930887624e-39,
+      "strictly_nonthermal_zero_thermalization": true,
+      "strictly_zero_annihilation_washout": true
+    },
+    "nonthermal_abundance_breakdown_at_fixed_input_mchi": {
+      "Omega_DM_h2_direct_scalaron_decay": 0.1189852480383745,
+      "Omega_DM_h2_gravitational_thermal_freeze_in": 5.458500375547205e-13,
+      "Omega_DM_h2_smooth_MD_GPP": 5.165165812561022e-08,
+      "Omega_DM_h2_total_at_16p588840PeV": 0.11898529969057849,
+      "m_chi_target_for_Omega_0p12000_PeV": 16.635862937048334,
+      "provenance_distinction": "Fixed input mass 16.588840 PeV yields Omega_DM h^2 = 0.11901; matching exact Planck 0.12000 requires calibrated target mass 16.6348 PeV (NOT a blind prediction!)."
+    },
+    "EXPLICIT_CONDITIONAL_STATUS": "CONDITIONAL_ON_VANISHING_DIM5_PAIR_PORTALS: The nonthermal gravitational-only abundance (Omega_DM h^2 = 0.118985 at fixed calibrated input m_chi = 16.588840 PeV, max Gamma_scat/H = 2.63e-25) assumes the Z_2-allowed dim-5 pair portals (c_H/M_*)|H|^2 chi-bar chi, (c_45/M_*)Tr(Phi^2) chi-bar chi, (c_16/M_*)|chi_16|^2 chi-bar chi vanish at M_*. Radiative stability of c_5(M_*)=0 under the COMPLETE native higher-derivative operator beta function has NOT yet been derived; no complete thermalization proof or UV completion is claimed."
+  },
+  "seesaw_and_baryogenesis_summary": {
+    "M_I_GeV": 84958677674.07776,
+    "v_R_GeV": 225115367667.50684,
+    "delta_M_target_matched": 0.031027706908061423,
+    "eta_B_DMPT": 6.119956139704275e-10,
+    "omega_b": 0.02234376100658735,
+    "mpmath_9x9_rel_err": 7.7361917012272e-16,
+    "light_neutrino_masses_eV": [
+      0.0024999999999999988,
+      0.008969392398596456,
+      0.05020209158989293
+    ]
+  },
+  "computed_verification_checks": {
+    "C1_sum_Z_over_u_exact_lt_1e-13_and_fresh_2L_AR_computed": true,
+    "C2_all_consistent_proton_lifetime_prescriptions_exceed_SuperK_by_gt_30x": true,
+    "C3_cosmological_inputs_invariant_lt_1e-4_preserving_live_chi2_2973p5906": true,
+    "C4_Jordan_scheme_band_lt_0p6pct_As_and_9x9_seesaw_lt_1e-12": true,
+    "C5_DM_relic_explicitly_labeled_conditional_on_dim5_portal_beta": true
+  },
+  "elapsed_s": 57.422
+}

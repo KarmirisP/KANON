@@ -1,0 +1,246 @@
+{
+  "authority_id": "KANON_S135_FINAL_MICROSCOPIC_AND_COSMOLOGY_VERDICT",
+  "verdict": "S135_Z2_EQ_SAME_ACTION_BENCHMARK_ACCEPTED_AND_FROZEN__ALL_4_GATES_PASS_AT_CANONICAL_A_EQ_B_EQ_1OVER16__B2_4_AND_Q1_RETAINED_CONDITIONAL_OPEN__B1_Q2_Q3_UVC4_QUOTIENT_UVC6_RETAINED_OPEN",
+  "S135_Z2_same_action_benchmark_frozen": true,
+  "S145_investigation_needed": false,
+  "frozen_common_action_benchmark_S135_Z2_EQ": {
+    "Z_Phi": 2,
+    "kappa": 1.35,
+    "Mstar_GeV": 4.814814814814814e+16,
+    "roots_45H_exact": [
+      "61/10",
+      "139/10"
+    ],
+    "C_0_exact": "17377547/200",
+    "C_1_exact": "-29883/40",
+    "g_U_Mstar_fixed_point": 0.5005971979569,
+    "g_U_fixed_point_rel_residual": 1.5254380947160025e-07,
+    "a_y_Mstar_enforced": 0.0625,
+    "b_y_Mstar_enforced": 0.0625,
+    "lam10_45_Mstar_enforced": 0.015,
+    "lam16_45_Mstar_enforced": 0.02,
+    "H_oct_common_MSbar": 0.0025091992686815043,
+    "H_trip_common_MSbar": 0.0010452655213063627,
+    "S_invariant_common_MSbar": 0.00459973031129423,
+    "retained_fraction_common_MSbar": 0.771203569347098,
+    "mu_G_equals_M_XY_pole_GeV": 1.0752631152391358e+16,
+    "M_XY_curv_GeV": 1.0489257928097708e+16,
+    "M_T_color_triplet_GeV": 2.3954888348482936e+16,
+    "M_I_GeV": 84952206037.55806,
+    "tau_p_native_zero_momentum_Wilson_yr": 1.4327821812379348e+36,
+    "M_oct_phys_Mstar": 0.050192020396955916,
+    "M_tri_phys_Mstar": 0.0326207509493846,
+    "M_rad_Order2_Mstar": 0.6314029623666959,
+    "Gamma_rad_over_M_Order1_vs_Order2": [
+      0.05464775472386723,
+      0.0989439432263334
+    ],
+    "successive_order_shifts_0to1_and_1to2": [
+      0.05539162572720913,
+      0.061029355071577765
+    ],
+    "global_2L_vacuum_min_competing_ray_dV": 4.227069280204887e-05,
+    "DM_max_Gamma_scat_over_H": 2.62569358291463e-25,
+    "DM_total_washout_optical_depth": 4.688348898370312e-39
+  },
+  "four_gate_adjudication": {
+    "G1_individual_Hessians_scheme_conversion_and_tadpole": {
+      "PASS": true,
+      "predicates": {
+        "P1_check_py_fixed_b1_negative_triplet_reproduced_lt_1e-10": true,
+        "P2_exact_Q3_MOM_to_MSbar_IR_slope_extracted_stable_lt_0p05": true,
+        "P3_common_MSbar_wide_positive_b1_window_and_H_gt_0p0014": true,
+        "P4_off_balanced_probe_both_H_oct_and_H_trip_strictly_positive": true,
+        "P5_next_order_radial_tadpole_perturbatively_controlled_lt_25pct": true
+      }
+    },
+    "G2_same_action_RG_fixed_point_and_Landau_thresholds": {
+      "PASS": true,
+      "predicates": {
+        "P1_same_action_g_U_fixed_point_converged_lt_1e-6": true,
+        "P2_Mstar_scalar_quartic_boundary_conditions_enforced_lt_1e-10": true,
+        "P3_mu_G_equals_M_XY_pole_exact_unification_lt_1e-10_and_BFB_all_positive": true,
+        "P4_Ward_residual_lt_1e-11_and_BC34_grid_drift_lt_2e-5_at_g_star": true,
+        "P5_canonical_distinct_H_oct_and_H_trip_strictly_positive_and_retained_gt_75pct": true,
+        "P6_no_physical_external_phys_phys_Landau_pinch_lt_1e-4": true,
+        "P7_both_d_H_oct_and_d_H_trip_well_outside_coincidence_without_tuning": true,
+        "P8_Q3_collision_safety_margin_gt_0p25_at_g_star": true
+      }
+    },
+    "G3_full_2L_vacuum_and_ward_consistent_complex_poles": {
+      "PASS": true,
+      "predicates": {
+        "P1_canonical_b1_1over16_G3221_global_min_10k_fixedR_and_2k_5D_varR": true,
+        "P2_all_Sheet2_pole_residuals_verified_lt_1e-9": true,
+        "P3_Ward_zero_double_counting_and_unphysical_Goldstone_cuts_lt_1e-12": true,
+        "P4_physical_Cutkosky_2body_discontinuity_verified_lt_1e-10": true,
+        "P5_six_heavy_vectors_strictly_closed_and_narrow_controlled_resonance": true,
+        "P6_actual_successive_order_shifts_both_lt_10pct_and_RG_spread_lt_1pct": true,
+        "P7_finite_grid_spectral_nonnegative_both_orders": true
+      }
+    },
+    "G4_native_Wilson_Jordan_C0C1_and_DM_Boltzmann": {
+      "PASS": true,
+      "predicates": {
+        "P1_exact_higher_derivative_exchange_identity_lt_1e-13": true,
+        "P2_native_Wilson_proton_lifetime_gt_2p4e34_SuperK": true,
+        "P3_Jordan_C0_C1_explicitly_bound_and_scheme_band_lt_0p6pct_As": true,
+        "P4_DM_nonthermal_zero_thermalization_and_zero_washout_proved": true,
+        "P5_100digit_9x9_seesaw_and_6of6_baryo_neg_controls_PASS": true
+      }
+    }
+  },
+  "cosmology_invariance_and_live_rerun_gate": {
+    "cosmological_inputs_diff_vs_archived_S135_Z2": {
+      "omega_b": {
+        "archived_S135_Z2": 0.022344117774360035,
+        "same_action_S135_Z2_EQ": 0.02234375122837746,
+        "rel_diff": 1.6404585147412238e-05
+      },
+      "omega_cdm": {
+        "archived_S135_Z2": 0.1190075702804532,
+        "same_action_S135_Z2_EQ": 0.11898530010312405,
+        "rel_diff": 0.00018713244272326862
+      },
+      "A_s": {
+        "archived_S135_Z2": 2.0970358995198055e-09,
+        "same_action_S135_Z2_EQ": 2.097039846275392e-09,
+        "rel_diff": 1.8820639108825237e-06
+      },
+      "n_s": {
+        "archived_S135_Z2": 0.9698306834364774,
+        "same_action_S135_Z2_EQ": 0.9698307362864581,
+        "rel_diff": 5.449402831617029e-08
+      },
+      "r": {
+        "archived_S135_Z2": 0.004882968774777724,
+        "same_action_S135_Z2_EQ": 0.0048829597766135,
+        "rel_diff": 1.8427650552719225e-06
+      },
+      "sum_mnu_eV": {
+        "archived_S135_Z2": 0.06167148398848939,
+        "same_action_S135_Z2_EQ": 0.06167148398848939,
+        "rel_diff": 0.0
+      }
+    },
+    "max_rel_diff_across_all_6_inputs": 0.00018713244272326862,
+    "live_CLASS_Cobaya_rerun_triggered": true,
+    "archived_live_7dataset_benchmarks_preserved_untouched": {
+      "LCDM_6p_chi2": 2971.1282,
+      "historical_V3_chi2": 2974.6612,
+      "historical_V4_chi2": 2973.7159,
+      "historical_V4R_chi2": 2973.6196,
+      "S135_Z2_live_7dataset_chi2": 2973.5531949175943,
+      "S135_Z2_Delta_chi2_vs_LCDM": 2.42497298856415,
+      "S145_Z2_conditional_live_chi2": 2973.6231
+    },
+    "same_action_S135_Z2_EQ_live_7dataset_rerun": {
+      "status": "COMPLETED_AND_PASSED_LIVE_7DATASET_CLASS_COBAYA",
+      "chi2_data_total": 2973.5905501112707,
+      "Delta_chi2_vs_LCDM_6p": 2.462328182240526,
+      "HONEST_Delta_AIC_vs_LCDM_6p": 2.462328182240526,
+      "Delta_chi2_vs_archived_S135_Z2": 0.037355193676376075,
+      "derived": {
+        "H0": 67.83378703455142,
+        "Omega_m": 0.30857888286959323,
+        "sigma8": 0.8092200100317289,
+        "S8": 0.8207087943230301,
+        "rs_drag_Mpc": 147.39685244769726,
+        "100_theta_s": 1.0421827767293932
+      },
+      "honest_k_eff": 6,
+      "per_dataset_7_likelihood_comparison": {
+        "planck_2018_lowl.TT": {
+          "LCDM_6p": 22.775781593302668,
+          "historical_V3_frozen": 22.29097397506081,
+          "historical_V4_live": 22.29531968525123,
+          "historical_V4R_live": 22.53003429035749,
+          "archived_S135_Z2_live": 22.526191852323564,
+          "S135_Z2_EQ_same_action_live": 22.53091808388791,
+          "Delta_S135_Z2_EQ_minus_LCDM": -0.2448635094147562
+        },
+        "planck_2018_lowl.EE": {
+          "LCDM_6p": 396.10715706787096,
+          "historical_V3_frozen": 396.04361331964435,
+          "historical_V4_live": 396.02716511905686,
+          "historical_V4R_live": 396.0734639474007,
+          "archived_S135_Z2_live": 396.0734639474007,
+          "S135_Z2_EQ_same_action_live": 396.0734639474007,
+          "Delta_S135_Z2_EQ_minus_LCDM": -0.03369312047027506
+        },
+        "planck_2018_highl_plik.TTTEEE_lite_native": {
+          "LCDM_6p": 585.0966696241711,
+          "historical_V3_frozen": 586.864564611008,
+          "historical_V4_live": 587.053051022929,
+          "historical_V4R_live": 586.7775577721278,
+          "archived_S135_Z2_live": 586.7002891292855,
+          "S135_Z2_EQ_same_action_live": 586.8643385004337,
+          "Delta_S135_Z2_EQ_minus_LCDM": 1.7676688762626327
+        },
+        "planck_2018_lensing.native": {
+          "LCDM_6p": 9.081846353905494,
+          "historical_V3_frozen": 9.166085471340319,
+          "historical_V4_live": 9.170898689584144,
+          "historical_V4R_live": 9.1201316499306,
+          "archived_S135_Z2_live": 9.130860584885342,
+          "S135_Z2_EQ_same_action_live": 9.125294470831477,
+          "Delta_S135_Z2_EQ_minus_LCDM": 0.04344811692598327
+        },
+        "bicep_keck_2018": {
+          "LCDM_6p": 537.0607742813867,
+          "historical_V3_frozen": 536.4536020650287,
+          "historical_V4_live": 536.4517815012593,
+          "historical_V4R_live": 536.3958917000302,
+          "archived_S135_Z2_live": 536.3958662253503,
+          "S135_Z2_EQ_same_action_live": 536.4083340614734,
+          "Delta_S135_Z2_EQ_minus_LCDM": -0.6524402199132737
+        },
+        "bao.desi_dr2": {
+          "LCDM_6p": 16.10291990340189,
+          "historical_V3_frozen": 18.340537951331992,
+          "historical_V4_live": 18.176249592124915,
+          "historical_V4R_live": 18.18210218256957,
+          "archived_S135_Z2_live": 18.1882605254636,
+          "S135_Z2_EQ_same_action_live": 18.032542675562443,
+          "Delta_S135_Z2_EQ_minus_LCDM": 1.9296227721605526
+        },
+        "sn.pantheonplus": {
+          "LCDM_6p": 1404.9030731049816,
+          "historical_V3_frozen": 1404.528551074189,
+          "historical_V4_live": 1404.541465342853,
+          "historical_V4R_live": 1404.5404425919771,
+          "archived_S135_Z2_live": 1404.5382626528854,
+          "S135_Z2_EQ_same_action_live": 1404.5556583716811,
+          "Delta_S135_Z2_EQ_minus_LCDM": -0.34741473330041117
+        }
+      },
+      "sha256_ref": "ee056c533e11970a0a1130b67a29c17fdb339fdf76db8ae2ba105dda212d802e"
+    },
+    "decision": "Live 7-dataset CLASS/Cobaya rematching COMPLETED for frozen same-action S135-Z2-EQ (triggered by omega_cdm shift 1.87e-04 > 1e-4 after all 4 microscopic gates passed): chi2 = 2973.5906, Delta_chi2 = +2.4623 vs LCDM_6p (Delta_chi2 = +0.0374 vs archived S135-Z2 2973.5532)."
+  },
+  "explicit_open_theorem_status_retained_strictly": {
+    "B2_4_curved_nonconstant_Wodzicki_integration": "CONDITIONAL_OPEN",
+    "Q1_integrated_flat_space_Smatrix_unitarity": "CONDITIONAL_OPEN",
+    "B1_full_curved_spacetime_BV_regularity": "OPEN",
+    "Q2_curved_background_unitarity": "OPEN",
+    "Q3_dressed_resonances_all_orders_unitarity": "OPEN",
+    "UVC4_exhaustive_essential_BV_quotient": "OPEN",
+    "UVC6_nonperturbative_existence_and_scattering": "OPEN"
+  },
+  "authenticated_sha256_chain": {
+    "audit_KANON_S135_INDIVIDUAL_HESSIAN_AND_COMMON_MATCHING_AUDIT_zip": "051d530e0f0a9e1a48bdf9371693fab63d369812f3bca559104894d02d87a452",
+    "dispatch_KANON_S135_FINAL_SAME_ACTION_CONTINUATION_zip": "d5e4161f3508c23bcbbbde247a66833a35755ee38c5309a14d54ae1d35e80ada",
+    "preserved_prior_master_bundle": "1a88544314b4e5a309be8df6a35f2bf1b02bbd98164e9b193c576398ce983f37",
+    "D1_individual_hessians_and_tadpole": "0785d5117e07df56b08b0ef2db73dbc641286e5ceb6bddbbba370a5647823697",
+    "D2_same_action_RG_fixed_point": "e50b2a3e04b649638cfbccebaae2c800ff3316517d9d8e24d3e609807c344b12",
+    "D3_full_vacuum_and_physical_poles": "624f950520d97935ac78e25b7d8356aab7e779bf43d4dda03935b1e6bc5826a4",
+    "D4_wilson_and_jordan_matching": "f39ef607d4a1406f96e5b115102d59c5e99e2ce87a9bef3b368d2654d402691b",
+    "D5b_live_7dataset_S135_Z2_EQ_cosmology": "ee056c533e11970a0a1130b67a29c17fdb339fdf76db8ae2ba105dda212d802e"
+  },
+  "computed_acceptance_predicates": {
+    "P1_all_4_same_action_gates_dynamically_verified_PASS": true,
+    "P2_audit_zip_and_prior_master_hashes_exact": true,
+    "P3_cosmology_rerun_gate_honored_consistently": true
+  },
+  "elapsed_s": 0.012
+}

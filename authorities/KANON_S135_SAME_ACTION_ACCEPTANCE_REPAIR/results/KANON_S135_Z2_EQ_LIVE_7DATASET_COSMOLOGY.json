@@ -1,0 +1,122 @@
+{
+  "authority_id": "KANON_S135_Z2_EQ_LIVE_7DATASET_COSMOLOGY",
+  "chi2_data_total": 2973.5905501112707,
+  "chi2_components": {
+    "planck_2018_lowl.TT": 22.53091808388791,
+    "planck_2018_lowl.EE": 396.0734639474007,
+    "planck_2018_highl_plik.TTTEEE_lite_native": 586.8643385004337,
+    "planck_2018_lensing.native": 9.125294470831477,
+    "bicep_keck_2018": 536.4083340614734,
+    "bao.desi_dr2": 18.032542675562443,
+    "sn.pantheonplus": 1404.5556583716811
+  },
+  "minus2_logprior_total": 6.6304992520617265,
+  "derived": {
+    "H0": 67.83378703455142,
+    "Omega_m": 0.30857888286959323,
+    "sigma8": 0.8092200100317289,
+    "S8": 0.8207087943230301,
+    "rs_drag_Mpc": 147.39685244769726,
+    "100_theta_s": 1.0421827767293932
+  },
+  "best_point": {
+    "H0": 67.83378696798567,
+    "tau_reio": 0.05468409307167043,
+    "A_planck": 1.0010873028428322,
+    "BBdust": 4.2789327745579655,
+    "BBsync": 0.6844490706672974,
+    "BBalphadust": -0.6506627597082495,
+    "BBalphasync": 0.0,
+    "BBbetadust": 1.447386806202489,
+    "BBbetasync": -2.964593600773614,
+    "BBdustsynccorr": -0.07911088347842372
+  },
+  "cosmo_evals": 29,
+  "frozen_same_action_inputs": {
+    "omega_b": 0.02234375122837746,
+    "omega_cdm": 0.11898530010312405,
+    "A_s": 2.097039846275392e-09,
+    "n_s": 0.9698307362864581,
+    "r": 0.0048829597766135
+  },
+  "exact_3gen_NO_m_nu_eV": [
+    0.002499999999999999,
+    0.008969392398596458,
+    0.05020209158989293
+  ],
+  "honest_k_eff": 6,
+  "k_varied_in_CLASS": 2,
+  "Delta_chi2_vs_LCDM_6p": 2.462328182240526,
+  "HONEST_Delta_AIC_vs_LCDM_6p": 2.462328182240526,
+  "Delta_chi2_vs_archived_S135_Z2": 0.037355193676376075,
+  "per_dataset_7_likelihood_comparison": {
+    "planck_2018_lowl.TT": {
+      "LCDM_6p": 22.775781593302668,
+      "historical_V3_frozen": 22.29097397506081,
+      "historical_V4_live": 22.29531968525123,
+      "historical_V4R_live": 22.53003429035749,
+      "archived_S135_Z2_live": 22.526191852323564,
+      "S135_Z2_EQ_same_action_live": 22.53091808388791,
+      "Delta_S135_Z2_EQ_minus_LCDM": -0.2448635094147562
+    },
+    "planck_2018_lowl.EE": {
+      "LCDM_6p": 396.10715706787096,
+      "historical_V3_frozen": 396.04361331964435,
+      "historical_V4_live": 396.02716511905686,
+      "historical_V4R_live": 396.0734639474007,
+      "archived_S135_Z2_live": 396.0734639474007,
+      "S135_Z2_EQ_same_action_live": 396.0734639474007,
+      "Delta_S135_Z2_EQ_minus_LCDM": -0.03369312047027506
+    },
+    "planck_2018_highl_plik.TTTEEE_lite_native": {
+      "LCDM_6p": 585.0966696241711,
+      "historical_V3_frozen": 586.864564611008,
+      "historical_V4_live": 587.053051022929,
+      "historical_V4R_live": 586.7775577721278,
+      "archived_S135_Z2_live": 586.7002891292855,
+      "S135_Z2_EQ_same_action_live": 586.8643385004337,
+      "Delta_S135_Z2_EQ_minus_LCDM": 1.7676688762626327
+    },
+    "planck_2018_lensing.native": {
+      "LCDM_6p": 9.081846353905494,
+      "historical_V3_frozen": 9.166085471340319,
+      "historical_V4_live": 9.170898689584144,
+      "historical_V4R_live": 9.1201316499306,
+      "archived_S135_Z2_live": 9.130860584885342,
+      "S135_Z2_EQ_same_action_live": 9.125294470831477,
+      "Delta_S135_Z2_EQ_minus_LCDM": 0.04344811692598327
+    },
+    "bicep_keck_2018": {
+      "LCDM_6p": 537.0607742813867,
+      "historical_V3_frozen": 536.4536020650287,
+      "historical_V4_live": 536.4517815012593,
+      "historical_V4R_live": 536.3958917000302,
+      "archived_S135_Z2_live": 536.3958662253503,
+      "S135_Z2_EQ_same_action_live": 536.4083340614734,
+      "Delta_S135_Z2_EQ_minus_LCDM": -0.6524402199132737
+    },
+    "bao.desi_dr2": {
+      "LCDM_6p": 16.10291990340189,
+      "historical_V3_frozen": 18.340537951331992,
+      "historical_V4_live": 18.176249592124915,
+      "historical_V4R_live": 18.18210218256957,
+      "archived_S135_Z2_live": 18.1882605254636,
+      "S135_Z2_EQ_same_action_live": 18.032542675562443,
+      "Delta_S135_Z2_EQ_minus_LCDM": 1.9296227721605526
+    },
+    "sn.pantheonplus": {
+      "LCDM_6p": 1404.9030731049816,
+      "historical_V3_frozen": 1404.528551074189,
+      "historical_V4_live": 1404.541465342853,
+      "historical_V4R_live": 1404.5404425919771,
+      "archived_S135_Z2_live": 1404.5382626528854,
+      "S135_Z2_EQ_same_action_live": 1404.5556583716811,
+      "Delta_S135_Z2_EQ_minus_LCDM": -0.34741473330041117
+    }
+  },
+  "computed_acceptance_predicates": {
+    "P1_live_7dataset_chi2_lt_2980_and_Delta_chi2_lt_5": true,
+    "P2_live_chi2_stable_within_0p1_of_archived_S135_Z2": true
+  },
+  "elapsed_s": 226.401
+}

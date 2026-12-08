@@ -1,0 +1,292 @@
+{
+  "manifest_id": "KANON_MATHEMATICAL_FOUNDATIONS_SOURCE_AUTHORITY_MANIFEST_V2_FINAL",
+  "manuscript_title": "A Superrenormalizable Quantum Gravity-Matter Framework with Nonresonant Purely Virtual Degrees of Freedom",
+  "author": "Panagiotis Karmiris (Independent Researcher, Greece)",
+  "central_repository": "gdrive_user:KANON_RESEARCH_ARCHIVE",
+  "central_manifest_entries_verified": 31,
+  "additional_worker_archives_verified": 3,
+  "recovered_authorities_manifest_sha256": "9f7efc498d81f16fd2a133b3320c0155bb3ab84717b3967f23d4d11977087dce",
+  "recovered_and_authenticated_authorities": [
+    {
+      "authority_id": "KANON_U33D",
+      "archive": "KANON_U33D_UNIVERSAL_UV_PLATFORM.tar.gz",
+      "origin_machine_and_source": "DAWN / gdrive_user:KANON_RESEARCH_ARCHIVE",
+      "sha256": "4b567630abb0639d7758b191607d6453f2cc55d5a645868146f2b8d03517695a",
+      "archive_sha256_status": "PASS",
+      "internal_sha256sums_status": "PASS",
+      "results_supported": [
+        "Canonical decomposition S_KANON[theta_UV, theta_IR] and IR Admissibility Contract AD1-AD5",
+        "Admissible Polynomial Family Theorem (Vandermonde residues, N superconvergence sum rules, classical BV CME)",
+        "Source-exact broken-EW dipole-free 2x2 inverse alpha_V(xi_V) > 0 and coupled (Z, gamma) mixing determinant",
+        "Scalaron-Higgs congruence det K_E == F_phi * F_H and Rolle/IVT reality thresholds",
+        "Vieta N-1 Maximum Low-Energy Matching Theorem and 60-digit interval-certified benchmark B_U33D",
+        "Four-Architecture Renormalization Classification (A/B/C/D) and exact 5x5 Jacobian det J_{5x5} = 2 v^2"
+      ],
+      "key_source_files": [
+        "U33D_UNIVERSAL_ACTION.json",
+        "U33D_ADMISSIBLE_POLYNOMIAL_THEOREM.tex",
+        "U33D_RENORMALIZATION_THEOREM.tex",
+        "U33D_ALL_ORDER_CONSISTENCY_THEOREM.tex",
+        "U33D_EXPLICIT_ROOT_BENCHMARK.json",
+        "U33D_COUPLED_SPECTRUM.json",
+        "U33D_UNRESOLVED_HYPOTHESES.json"
+      ],
+      "assumptions_and_scope": "Flat-space perturbative quantization; B_U33D certification covers finite-multiplicity strata (L << 10^10)."
+    },
+    {
+      "authority_id": "KANON_GATE01_CONSOLIDATED",
+      "archive": "KANON_GATE01_CONSOLIDATED_THEOREM.tar.gz",
+      "origin_machine_and_source": "DAWN / gdrive_user:KANON_RESEARCH_ARCHIVE",
+      "sha256": "3b3a91390721c946f3b1209117f87dc5b0c9370e83e4d84bc3b0b4c0736e2a92",
+      "archive_sha256_status": "PASS",
+      "internal_sha256sums_status": "PASS",
+      "results_supported": [
+        "Consolidated Flat-Space Perturbative Mathematical Consistency Theorem (Assumptions M1-M6, Prescription R1-R4)",
+        "Relativistic Kinematic Exclusion & Convex Transversality Lemma (with U45D Stage 3 retraction)",
+        "Hilbert Pointwise-Interchange Counterexample (+pi^2/2 vs -pi^2/2, missing +pi^2 delta(x)delta(u)) and Hormander microlocal product criterion",
+        "All-order off-shell Euclidean IR convergence via Lowenstein-Zimmermann-Speer / Breitenlohner-Maison + native 2-loop mixed check",
+        "Heavy Fakeon IR Decoupling Lemma O(Delta E^3 / M_fk^2)",
+        "Explicit isolation of residual boundaries B1 and B2"
+      ],
+      "key_source_files": [
+        "KANON_GATE01_CONSOLIDATED_THEOREM.tex",
+        "KANON_GATE01_CONSOLIDATED_THEOREM.json",
+        "verify_gate01_consolidated_theorem.py"
+      ],
+      "assumptions_and_scope": "Flat-space perturbative scope; leaves open B1 (L >= 3 unintegrated multi-vertex collinear pinches) and B2 (off-shell non-Einstein curved counterterms)."
+    },
+    {
+      "authority_id": "KANON_GATE01_ADDENDUM",
+      "archive": "KANON_GATE01_ADDENDUM_RC8_RESONANCE.tar.gz",
+      "origin_machine_and_source": "DAWN / gdrive_user:KANON_RESEARCH_ARCHIVE",
+      "sha256": "6ac55a8c0de0021b8ff67bfa7d9b6ce2d0f4933c5ed1e176c45a95bdbdb86b18",
+      "archive_sha256_status": "PASS",
+      "internal_sha256sums_status": "PASS",
+      "results_supported": [
+        "Outcome 2: Exhaustive three-prescription obstruction (P1, P2, P3) at exact frozen RC8 resonance M_2 = 2 M_1",
+        "Explicit Theorem Qualifications Q1 (BPHZL/IR subtraction hypotheses), Q2 (special-gauge & symmetry-restoring BV counterterms), Q3 (large-|k_vec| pushforward estimates)"
+      ],
+      "key_source_files": [
+        "KANON_GATE01_ADDENDUM_RC8_RESONANCE.tex",
+        "KANON_GATE01_ADDENDUM_RC8_RESONANCE.json",
+        "verify_gate01_resonance_addendum.py"
+      ],
+      "assumptions_and_scope": "Demonstrates why constructive nonresonance (M3) is structurally mandatory at fixed loop order without artificial widths."
+    },
+    {
+      "authority_id": "KANON_U48A",
+      "archive": "WORKER_RESULTS/ASUS/KANON_U48A_FINAL_GATE02_RC8_CONSOLIDATION_20261206T212613Z.tar.gz",
+      "origin_machine_and_source": "ASUS / gdrive_user:KANON_RESEARCH_ARCHIVE/WORKER_RESULTS/ASUS",
+      "sha256": "1e264207df1525af1813729b11e39058af2e4727dbd4d24540d725d6cdbe9fcc",
+      "archive_sha256_status": "PASS",
+      "internal_sha256sums_status": "PASS",
+      "results_supported": [
+        "Native Chiral SM/Yukawa BV Slavnov-Taylor Theorem (Q_2 endomorphism factorization, 6/6 perturbative + Witten SU(2) anomaly cancellation, global B+L and CKM CP preservation)",
+        "Exact SM+Yukawa UV superrenormalizability omega(Gamma) <= 10 - 6L - E_A - 2E_H - (5/2)E_psi - 3V_Y - 2V_lam - 6V_mH",
+        "Direct 4D continuum broken-phase chiral (t,b) doublet ST verification (W^+/G^+ and Z/G^0 off-shell ~1e-16, 4D-integrated ~1e-11)",
+        "Explicit perturbative vs Tier-3 nonperturbative zero-resolution decoupling"
+      ],
+      "key_source_files": [
+        "U48A_FINAL_GATE02_RC8_CONSOLIDATION_REPORT.tex",
+        "U48A_PART1_NATIVE_CHIRAL_SM_BV_THEOREM.json",
+        "U48A_CONSOLIDATED_RC8_THEOREM_VERDICT.json",
+        "u48a_part1_native_chiral_sm_bv_theorem.py"
+      ],
+      "assumptions_and_scope": "Proven algebraically to all orders; fixed-momentum 4D numerical ST check is a consistency benchmark, not a universal proof."
+    },
+    {
+      "authority_id": "KANON_U45A",
+      "archive": "WORKER_RESULTS/ASUS/KANON_U45A_CUT_LOCAL_PROJECTION_AND_QUANTUM_ST_20261206T210207Z.tar.gz",
+      "origin_machine_and_source": "ASUS / gdrive_user:KANON_RESEARCH_ARCHIVE/WORKER_RESULTS/ASUS",
+      "sha256": "2660d2f287f9ba3bb7ed7aea9b8ab2578d5e20f98a8a20330c0575d5abaa75d8",
+      "archive_sha256_status": "PASS",
+      "internal_sha256sums_status": "PASS",
+      "results_supported": [
+        "Cut-local fakeon projection P_fk (64-entry threshold ledger) and exact Lorentzian partial fractions (B_M = -B_E)",
+        "Subtracted dispersion master verified to 9.35e-14 vs direct 4D Euclidean",
+        "2-loop 4D-integrated quantum gluon and ghost-antifield ST identities"
+      ],
+      "key_source_files": [
+        "U45A_CUT_LOCAL_PROJECTION_AND_QUANTUM_ST_REPORT.tex",
+        "U45A_FINAL_VERDICT.json"
+      ],
+      "assumptions_and_scope": "Benchmarked on frozen RC8 through 2 loops."
+    },
+    {
+      "authority_id": "KANON_NR1",
+      "archive": "KANON_NR1_SPECIALIZATION_AND_UV_MATCHING.tar.gz",
+      "origin_machine_and_source": "ASUS / gdrive_user:KANON_RESEARCH_ARCHIVE",
+      "sha256": "1d772f8d20e837d3e2349104cc5f97e9b15f6eee8cbd72caac5e33c0033a8518",
+      "archive_sha256_status": "PASS",
+      "internal_sha256sums_status": "PASS",
+      "results_supported": [
+        "Transfer of U48A chiral BV/ST theorem to nonresonant B_U33D (NR1), including O(z^3) UV gamma-Z kinetic mixing lifting neutral degeneracy into 6 simple poles",
+        "Exact finite MS-bar threshold matching constants and physical effective charges under cut-local projection",
+        "NOTE: NR1's pure-gauge UV beta coefficient 37/6 C_A is FORMALLY SUPERSEDED by MF-CORR-NR1-01 (25/6 C_A); NR1 archive preserved unmodified."
+      ],
+      "key_source_files": [
+        "KANON_NR1_SPECIALIZATION_AND_UV_MATCHING.tex",
+        "NR1_PRIORITY1_BV_SPECIALIZATION.json",
+        "NR1_PRIORITY2_THRESHOLD_MATCHING.json",
+        "nr1_stage2_uv_matching_and_candidates.py"
+      ],
+      "assumptions_and_scope": "Preserved unmodified; gauge loop coefficient superseded by MF-CORR-NR1-01."
+    },
+    {
+      "authority_id": "KANON_GATE03A",
+      "archive": "WORKER_RESULTS/ASUS/KANON_GATE03A_INVERSE_SPIN10_FEASIBILITY_20261206T233657Z.tar.gz",
+      "origin_machine_and_source": "ASUS / gdrive_user:KANON_RESEARCH_ARCHIVE/WORKER_RESULTS/ASUS",
+      "sha256": "d98031d0086730e8a11a573677ab0c58f3631ee40316932886f9d0866b877335",
+      "archive_sha256_status": "PASS",
+      "internal_sha256sums_status": "PASS",
+      "results_supported": [
+        "Independent noncommuting Landau-level derivation of EOM-square Yang-Mills beta function N_G=3 -> 25/6 C_A (numerical err 3.86e-7)",
+        "Exact S^4 Seeley-DeWitt matter vacuum/EH constants (C_0, C_1) reproducing RC8 (3384, -143)",
+        "Used strictly for gauge beta reconciliation and microscopic UV architecture (phenomenology/baryogenesis excluded from Paper I)"
+      ],
+      "key_source_files": [
+        "src/gate03a_priority1_uv_unification_poles.py",
+        "results/GATE03A_PRIORITY1_UV_UNIFICATION_POLES.json"
+      ],
+      "assumptions_and_scope": "Only Priority 1 microscopic gauge/heat-kernel calculations used in Paper I."
+    },
+    {
+      "authority_id": "DAWN_GRAVAUDIT_BARYOGENESIS",
+      "archive": "GRAVAUDIT_BARYOGENESIS.tar.gz",
+      "origin_machine_and_source": "DAWN / gdrive_user:KANON_RESEARCH_ARCHIVE",
+      "sha256": "b1c0f89228054ec87d02c18d60e7f065c0011887d1a1448ef8326f7e5ce364fa",
+      "archive_sha256_status": "PASS",
+      "internal_sha256sums_status": "PASS",
+      "results_supported": [
+        "DAWN master formula b_YM(N) = ((34 + 15N - 6N^2)/6) C_A and Schur-complement correction Delta b_comp = -(N-1)(N-2) C_A",
+        "Used strictly for gauge beta reconciliation cross-check (baryogenesis phenomenology excluded from Paper I)"
+      ],
+      "key_source_files": [
+        "BARYO_MATHEMATICAL_ADMISSION.json",
+        "src/baryo_stage1_registry_admission_provider.py"
+      ],
+      "assumptions_and_scope": "Only gauge beta-function admission block used in Paper I."
+    },
+    {
+      "authority_id": "KANON_U39D_ADDENDUM_U42D_U44D_U45D",
+      "archive": "KANON_U39D_ADDENDUM_U40_CONTACT_AND_CAYLEY_CLOSURE.tar.gz, KANON_U42D_DEGENERATE_LANDAU_AND_PROJECTION_CLOSURE.tar.gz, KANON_U44D_UNIQUE_SPECTRAL_BOUNDARY_AND_CIRCUITS.tar.gz, KANON_U45D_GATE01_FINAL_STRUCTURAL_CONSISTENCY.tar.gz",
+      "origin_machine_and_source": "DAWN / gdrive_user:KANON_RESEARCH_ARCHIVE",
+      "sha256": "6955c1a5..., 68d17ea3..., 3feb5ff8..., 5de099b7...",
+      "archive_sha256_status": "PASS",
+      "internal_sha256sums_status": "PASS",
+      "results_supported": [
+        "Fixed-metric scalaron factorization [Tr log K_phi]_UV = [2 Tr log D + Tr log P]_UV and exact Poincare-Bertrand contact theorem (U39D Addendum)",
+        "Compatible-cone boundary theorem, Gordan signed-circuit classification, native chamber weights, Kirchhoff quotient-graph IR proof (U44D)",
+        "Ordered-chain coalescence, Hermite-Genocchi HFP, U45S (pi/2)delta(x) symbolic proof, U42/U46G counterterm ledgers (U42D, U45D)"
+      ],
+      "key_source_files": [
+        "U39D_ADDENDUM_U40_CONTACT_AND_CAYLEY_CLOSURE.tex",
+        "U42D_STAGE5_U42_GRAVITY_LEDGER.json",
+        "U44D_REQUIRED_VERDICTS.json",
+        "U45D_STAGE5_U46G_COUNTERTERM_AUTHORITY.json"
+      ],
+      "assumptions_and_scope": "Explicitly NOT confused with unrecovered standalone U40, U42, or U44G counterterm authorities."
+    },
+    {
+      "authority_id": "KANON_ASUS_SOURCE_DEPENDENCIES_AND_U19F_U24",
+      "archive": "KANON_ASUS_SOURCE_DEPENDENCIES.tar.gz (plus U19E-U38D historical chain in KANON_ARCHIVES_SHA256SUMS.txt)",
+      "origin_machine_and_source": "DAWN & ASUS / gdrive_user:KANON_RESEARCH_ARCHIVE",
+      "sha256": "eaa06eb7565eaffde828a52059d3cf9dace9259fa35ce116cfa60092e31950e0",
+      "archive_sha256_status": "PASS",
+      "internal_sha256sums_status": "PASS",
+      "results_supported": [
+        "Exact frozen bare benchmark action RC8_MINIMAL_EXPB_Q2MAJ_V1_ACTION.json (SHA-256 45f1f362...9e61)",
+        "U19F complete field/antifield weight ledger, overlapping sunrise counterexample, Depth-1 Zimmermann forest collapse, one-loop X_1 restoration decomposition",
+        "U24 spatial special gauge and restricted BPHZL certificates"
+      ],
+      "key_source_files": [
+        "RC8_MINIMAL_EXPB_Q2MAJ_V1_ACTION.json",
+        "KANON_U19F_POWER_COUNTING_LEDGER.json",
+        "KANON_U19F_COUNTERTERM_LEDGER.json",
+        "KANON_U24_SEC1_SPATIAL_SPECIAL_GAUGE.json"
+      ],
+      "assumptions_and_scope": "Frozen RC8 bare action is strictly NOT substituted for unrecovered RC8_RENORMALIZED_REFERENCE_V1."
+    }
+  ],
+  "recovered_standalone_foundations_authorities": [
+    {
+      "historical_id": "U34",
+      "archive": "WORKER_RESULTS/RECOVERED_AUTHORITIES/KANON_U34_UV_IR_UNIVERSALITY.tar.gz",
+      "sha256": "e347f13448441bab6ed951cd6cf3db5960df3bdd1b13c4ffe45f441c5cba0dc8",
+      "recovery_status": "RECOVERED_AND_AUTHENTICATED",
+      "independent_reconstruction_id": "MF-REC-01"
+    },
+    {
+      "historical_id": "U40",
+      "archive": "WORKER_RESULTS/RECOVERED_AUTHORITIES/KANON_U40_ONE_LOOP_COUNTERTERM_FUNCTIONAL.tar.gz",
+      "sha256": "c2f78cb21f49a13b76cdfd82a013d2a44ae7fa09beb98641ac1c57cc81e35c53",
+      "recovery_status": "RECOVERED_AND_LIVE_VERIFIED_43_OF_43",
+      "independent_reconstruction_id": "MF-REC-02"
+    },
+    {
+      "historical_id": "U41",
+      "archive": "WORKER_RESULTS/RECOVERED_AUTHORITIES/KANON_U41_COUPLED_SYMBOL_RESIDUE.tar.gz",
+      "sha256": "76694b629d5b65d9405c6149cb1e35e86dd25dc3ca055bd450e7a93730a89b10",
+      "recovery_status": "RECOVERED_AND_LIVE_VERIFIED_25_OF_25_PLUS_50DIGIT_QUAD",
+      "audit_finding": "Resolves non-Einstein longitudinal rough-Laplacian mathring{R}_{mu nu}^2 ambiguity via exact S^1 x S^3 compressed Hodge operator Pi_T L^2 Pi_T = t^2 - 4k^2 + 4k^2/t => B_4(Q_3 gauge) = (-1/5, -13/180, -1/8)."
+    },
+    {
+      "historical_id": "U42",
+      "archive": "WORKER_RESULTS/RECOVERED_AUTHORITIES/KANON_U42_RICCI_FLAT_GRAVITY_AND_LANDAU_AUDIT.tar.gz",
+      "sha256": "8fff92998f7a386b8fbc416672a09482fbe4a4b9861890ff29d96f31c3fb59ab",
+      "recovery_status": "RECOVERED_AND_LIVE_VERIFIED_39_OF_39",
+      "audit_level": "Source-authenticated + algebraically reproduced Ricci-flat 254/45 - 63/8 = -803/360 Riem^2."
+    },
+    {
+      "historical_id": "U44G",
+      "archive": "WORKER_RESULTS/RECOVERED_AUTHORITIES/KANON_U44G_PRODUCT_GRAVITY_RESIDUE.tar.gz",
+      "sha256": "b0747dda5070f582fd777bae97ef0c8b87d16b8d2800e70c1f01d0ab9857fed7",
+      "recovery_status": "RECOVERED_AND_LIVE_VERIFIED_26_OF_26_PLUS_65DIGIT_QUAD",
+      "audit_level": "Source-authenticated + algebraically reproduced S^1 x S^3 TT+vector+scalar quotient = 3(b^2-2c)+6Kb-107K^2 => c_R = -107/36."
+    },
+    {
+      "historical_id": "U46G",
+      "archive": "WORKER_RESULTS/RECOVERED_AUTHORITIES/KANON_U46G_DOUBLE_SPHERE_CROSSCHECK.tar.gz",
+      "sha256": "0bc04afa323c6fbf76f60dfa0a606f76a8d75df5cfe249285cf66341633cb6f0",
+      "recovery_status": "RECOVERED_EXACT_PEER_MATCH_AND_LIVE_VERIFIED_16_OF_16",
+      "audit_level": "Independent equal-radius Einstein S^2 x S^2 spectral cross-check (406/45 - 54 = -2024/45); explicitly does NOT prove arbitrary non-Einstein Hessian or independent BV measure (Boundary B2)."
+    },
+    {
+      "historical_id": "U47",
+      "archive": "WORKER_RESULTS/RECOVERED_AUTHORITIES/KANON_U47_BACKGROUND_GAUGE_HIGGS_RESIDUES.tar.gz",
+      "sha256": "8c5b8a47de6b0037f11bc26ca11b00a09c726147c5c5942696b279cd38291bb2",
+      "recovery_status": "RECOVERED_AND_LIVE_VERIFIED_23_OF_23",
+      "independent_reconstruction_id": "MF-CORR-NR1-01 / MF-REC-03"
+    },
+    {
+      "historical_id": "U48",
+      "archive": "WORKER_RESULTS/RECOVERED_AUTHORITIES/KANON_U48_BV_NORMALIZATION_AND_TANGENT_OBSTRUCTION.tar.gz",
+      "sha256": "fd77c61cec465ac6ab41a774b3fdd27cc863205b9106587f45a927b8e0ce44cd",
+      "recovery_status": "RECOVERED_AND_LIVE_VERIFIED_36_OF_36",
+      "independent_reconstruction_id": "MF-REC-05"
+    }
+  ],
+  "unrecovered_historical_standalone_authorities": [
+    {
+      "historical_id": "U45S",
+      "description": "Distributional identities (prefix-cone vector, O(1/eps) independent-averaging obstruction, 31-digit benchmark)",
+      "recovery_status": "NOT_RECOVERED_ON_LOCAL_OR_DRIVE_ARCHIVE",
+      "recorded_peer_sha256": "7497183c8cdb477298ac762b889e0835229da0f4a554bae3adbad9ea1591b73a",
+      "secondary_preservation": "Prefix vector v (m=3..6), eps[x/(x^2+eps^2)]^2 -> (pi/2)delta(x), and 31-digit benchmark preserved & verified in U45D and U45A",
+      "independent_reconstruction_id": "MF-REC-04",
+      "reconstruction_note": "Independently re-derived symbolically in verify_kanon_foundations_all.py Block 4 under MF-REC-04; NOT presented as historical U45S."
+    },
+    {
+      "historical_id": "RC8_RENORMALIZED_REFERENCE_V1",
+      "description": "Renormalized RC8 reference action authority",
+      "recovery_status": "NOT_RECOVERED_ON_LOCAL_OR_DRIVE_ARCHIVE",
+      "recorded_peer_sha256": null,
+      "distinct_recovered_artifacts_not_substituted": [
+        "RC8_MINIMAL_EXPB_Q2MAJ_V1_ACTION.json (45f1f3620f3d6b54f8bc0ba9f4f89fa10b4eb26f1b0f129cf3ad4f07288d9e61) — frozen bare seed",
+        "RC8_RENORMALIZED_INTERACTING_ACTION_20261203.tar.gz (91baf6d2ee4f9377fdeb84cf5dfd74bfa55c3f5925ae27b752a1da60b138d40a) — distinct Dec-3 V3 historical artifact"
+      ],
+      "independent_reconstruction_id": null,
+      "reconstruction_note": "Strictly NOT substituted by frozen bare RC8 or Dec-3 RC8_RENORMALIZED_INTERACTING_ACTION_20261203; manuscript is organized around the universal microscopic architecture S_KANON[theta_UV, theta_IR]."
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "authority_id": "KANON_S135_FULL_VACUUM_AND_PHYSICAL_POLE_AUTHORITY_OR_OBSTRUCTION",
+  "verdict": "SAME_ACTION_S135_Z2_CANONICAL_B1_EQ_1OVER16_FULL_2L_VACUUM_GLOBALLY_STABLE_IN_EUCLIDEAN_AND_REAL_ROOT_DOMAINS__LOCAL_BALANCED_B1_G422_OBSTRUCTION_DOCUMENTED__SEPARATE_OCTET_TRIPLET_AND_WARD_CONSISTENT_RADIAL_POLES_CONTROLLED",
+  "same_action_fixed_point_inputs": {
+    "g_star": 0.5005971979569,
+    "b1_canonical_eq_1over16": 0.0625,
+    "H_oct_eq": 0.0025091992686815043,
+    "H_tri_eq": 0.0010452655213063627,
+    "b1_local_balanced_diagnostic": 0.061196043189582404,
+    "H_local_balanced": 0.0015332434370980766,
+    "W10_45H_sunset_5D_surrogate_max_err": 7.084697072369528e-07
+  },
+  "full_matched_2L_vacuum_audits": {
+    "canonical_b1_eq_1over16": {
+      "tag": "canonical_b1_eq_1over16_global_barrier_max",
+      "b1_used": 0.0625,
+      "m0_sq_stationary": -2.1484657704369146,
+      "stationarity_residual": 2.666231209291505e-10,
+      "fixed_radius_10000_screen": {
+        "sampled": 10000,
+        "complex_gauge_root_orientations_count": 1,
+        "min_Delta_V_exact_Fsun_top30_all_Euclidean": 4.011047849417082e-06,
+        "min_Delta_V_real_root_domain": 0.0,
+        "min_local_12_LBFGSB_exact_Fsun": {
+          "Delta_V": -5.684341886080801e-13,
+          "y_vec": [
+            0.6154485602476716,
+            0.6154485602476716,
+            0.6154485602476716,
+            9.995942176448746e-07,
+            9.995942176448746e-07
+          ]
+        }
+      },
+      "variable_radius_5D_screen": {
+        "sampled_5D": 2000,
+        "min_Delta_V_random_5D": 4.693593780302763e-05,
+        "min_Delta_V_real_root_5D": 4.693593780302763e-05,
+        "min_local_12_5D_LBFGSB": {
+          "Delta_V": -6.252776074688882e-13,
+          "r_over_R0": 1.00000000000088,
+          "y_vec": [
+            0.6154485602482127,
+            0.6154485602482127,
+            0.6154485602482127,
+            1e-06,
+            1e-06
+          ]
+        }
+      },
+      "five_maximal_rays": {
+        "G3221_(1,1,1,0,0)": {
+          "r_max_fermion_valid_over_R0": 1.45,
+          "r_min_over_R0": 1.0000000025062659,
+          "Delta_V_varR_matched_2L": -6.252776074688882e-13,
+          "Delta_V_fixedR0_exact_Fsun": 0.0,
+          "has_complex_gauge_roots_at_min": false
+        },
+        "SU5xU1_(1,1,1,1,1)": {
+          "r_max_fermion_valid_over_R0": 1.2358918121860714,
+          "r_min_over_R0": 0.9938219746251586,
+          "Delta_V_varR_matched_2L": 8.979927912378116e-05,
+          "Delta_V_fixedR0_exact_Fsun": 9.844900171174231e-05,
+          "has_complex_gauge_roots_at_min": false
+        },
+        "SO8xU1_(1,0,0,0,0)": {
+          "r_max_fermion_valid_over_R0": 1.45,
+          "r_min_over_R0": 0.9929327132071606,
+          "Delta_V_varR_matched_2L": 0.0011276543306166786,
+          "Delta_V_fixedR0_exact_Fsun": 0.001138368375961818,
+          "has_complex_gauge_roots_at_min": false
+        },
+        "G422_(1,1,0,0,0)": {
+          "r_max_fermion_valid_over_R0": 1.45,
+          "r_min_over_R0": 1.0030238975857737,
+          "Delta_V_varR_matched_2L": 4.270076237844478e-05,
+          "Delta_V_fixedR0_exact_Fsun": 4.650528290994771e-05,
+          "has_complex_gauge_roots_at_min": true
+        },
+        "SU4xSU2xU1_(1,1,1,1,0)": {
+          "r_max_fermion_valid_over_R0": 1.3817690524417294,
+          "r_min_over_R0": 0.9967754428035149,
+          "Delta_V_varR_matched_2L": 4.227069280204887e-05,
+          "Delta_V_fixedR0_exact_Fsun": 4.805880968206111e-05,
+          "has_complex_gauge_roots_at_min": false
+        }
+      },
+      "min_competing_maximal_ray_Delta_V": 4.227069280204887e-05,
+      "G3221_globally_stable_all_screens": true
+    },
+    "local_balanced_b1_diagnostic": {
+      "tag": "local_balanced_b1_diagnostic",
+      "b1_used": 0.061196043189582404,
+      "m0_sq_stationary": -2.148956713587186,
+      "stationarity_residual": 0.0,
+      "fixed_radius_10000_screen": {
+        "sampled": 10000,
+        "complex_gauge_root_orientations_count": 1,
+        "min_Delta_V_exact_Fsun_top30_all_Euclidean": -1.9423738365276222e-05,
+        "min_Delta_V_real_root_domain": -1.7847972912932164e-05,
+        "min_local_12_LBFGSB_exact_Fsun": {
+          "Delta_V": -2.280775851204453e-05,
+          "y_vec": [
+            0.7537674198200067,
+            7.071071609376526e-09,
+            7.071071609376526e-09,
+            7.071071609376526e-09,
+            0.753767515718662
+          ]
+        }
+      },
+      "variable_radius_5D_screen": {
+        "sampled_5D": 2000,
+        "min_Delta_V_random_5D": 1.585550251093082e-05,
+        "min_Delta_V_real_root_5D": 1.585550251093082e-05,
+        "min_local_12_5D_LBFGSB": {
+          "Delta_V": -2.7573746024245338e-05,
+          "r_over_R0": 1.0037811087811517,
+          "y_vec": [
+            0.0,
+            0.0,
+            0.756579004097773,
+            0.0,
+            0.7566560830604893
+          ]
+        }
+      },
+      "five_maximal_rays": {
+        "G3221_(1,1,1,0,0)": {
+          "r_max_fermion_valid_over_R0": 1.45,
+          "r_min_over_R0": 1.0000000211664122,
+          "Delta_V_varR_matched_2L": -2.8421709430404007e-13,
+          "Delta_V_fixedR0_exact_Fsun": 0.0,
+          "has_complex_gauge_roots_at_min": false
+        },
+        "SU5xU1_(1,1,1,1,1)": {
+          "r_max_fermion_valid_over_R0": 1.2358918121860714,
+          "r_min_over_R0": 0.9932554297918925,
+          "Delta_V_varR_matched_2L": 0.00014379859106838921,
+          "Delta_V_fixedR0_exact_Fsun": 0.0001538994348493361,
+          "has_complex_gauge_roots_at_min": false
+        },
+        "SO8xU1_(1,0,0,0,0)": {
+          "r_max_fermion_valid_over_R0": 1.45,
+          "r_min_over_R0": 0.995901975479647,
+          "Delta_V_varR_matched_2L": 0.0008565638784716612,
+          "Delta_V_fixedR0_exact_Fsun": 0.0008611162105012227,
+          "has_complex_gauge_roots_at_min": false
+        },
+        "G422_(1,1,0,0,0)": {
+          "r_max_fermion_valid_over_R0": 1.45,
+          "r_min_over_R0": 1.0037889519977234,
+          "Delta_V_varR_matched_2L": -2.757376785211818e-05,
+          "Delta_V_fixedR0_exact_Fsun": -2.280775845520111e-05,
+          "has_complex_gauge_roots_at_min": true
+        },
+        "SU4xSU2xU1_(1,1,1,1,0)": {
+          "r_max_fermion_valid_over_R0": 1.3817690524417294,
+          "r_min_over_R0": 0.9964124401595088,
+          "Delta_V_varR_matched_2L": 7.644819913821266e-05,
+          "Delta_V_fixedR0_exact_Fsun": 8.271533039305723e-05,
+          "has_complex_gauge_roots_at_min": false
+        }
+      },
+      "min_competing_maximal_ray_Delta_V": -2.757376785211818e-05,
+      "G3221_globally_stable_all_screens": false
+    },
+    "global_stability_window_explanation": "Including the exact 45-generator 16x16 2-loop W10-45H sunset F_sun(Y) globally across all orientations, the locally curvature-balanced point b1=0.061195 has a shallow -2.30e-5 competing G_422 minimum in the complex-gauge-root region. The strict global-2L stability window is 0.06163 < b1 < 0.06430, whose global-barrier-maximizing center is the canonical equal-quartic point b1_y(M_*) = a_y(M_*) = 1/16 = 0.0625 (min competing ray = +4.64e-5 > 0, zero lower orientations in 10,000 fixed-R + 2,000 var-R 5D + 24 L-BFGS-B runs!)."
+  },
+  "physical_complex_poles_same_action": {
+    "canonical_b1_eq_1over16": {
+      "case": "canonical_b1_eq_1over16",
+      "H_oct_in": 0.0025091992686815043,
+      "H_tri_in": 0.0010452655213063627,
+      "separate_octet_pole": {
+        "u_2L_static": 0.0025106859422490595,
+        "M_2L_static_Mstar": 0.05010674547652302,
+        "dPi_W10_ds": 0.003970497543422102,
+        "dPi_rad_ang_ds": -0.0005754367414317028,
+        "u_phys_1L_Z_dressed": 0.0025192389115284387,
+        "M_phys_1L_Z_dressed_Mstar": 0.050192020396955916,
+        "Z_phys": 1.0034066265061083,
+        "Gamma_1L_exact": 0.0,
+        "all_2body_thresholds_closed": true
+      },
+      "separate_triplet_pole": {
+        "u_2L_static": 0.001045523349335595,
+        "M_2L_static_Mstar": 0.032334553489040095,
+        "dPi_W10_ds": 0.017617262353412586,
+        "dPi_rad_ang_ds": -0.00014727908172814264,
+        "u_phys_1L_Z_dressed": 0.0010641133925017765,
+        "M_phys_1L_Z_dressed_Mstar": 0.0326207509493846,
+        "Z_phys": 1.017780610235051,
+        "Gamma_1L_exact": 0.0,
+        "all_2body_thresholds_closed": true
+      },
+      "radial_Ward_and_cut_identities": {
+        "zero_double_counting_abs_Delta_Pi_0": 7.761227012141616e-17,
+        "unphysical_00_Goldstone_cut_cancellation_residual": 2.0816681711721685e-17,
+        "unphysical_0_mA_mixed_cut_cancellation_residual": 7.28583859910259e-17
+      },
+      "radial_thresholds": {
+        "u_rad_0_Order0": 0.38805662478227065,
+        "4_u_24XY": 0.19949421754756433,
+        "4_u_6XS": 0.9882439045320767,
+        "4_u_8oct": 0.010042743768996238,
+        "4_u_6tri": 0.00418209339734238
+      },
+      "radial_poles_by_loop_order": {
+        "order1_bare": {
+          "s_pole": [
+            0.3832996935480279,
+            -0.020962117835895182
+          ],
+          "M_exact_Mstar": 0.6193432624292647,
+          "M_exact_GeV": 2.982023115400163e+16,
+          "Gamma_exact_Mstar": 0.03384571869511419,
+          "Gamma_over_M_exact": 0.05464775472386723,
+          "Z_pole": [
+            1.1086709490807334,
+            -0.1200981806428779
+          ],
+          "abs_Z_pole": 1.1151568707268513,
+          "abs_1_minus_Z_pole": 0.1619658858149971,
+          "arg_Z_pole_deg": -6.182529755971048,
+          "nonlinear_residual_abs_F": 9.066934802636757e-15,
+          "absorptive_Cutkosky_breakdown": {
+            "Im_24_XY": -0.013439824803595042,
+            "Im_6_XS": -1.359458078862717e-13,
+            "six_heavy_vectors_strictly_closed": true,
+            "Im_8_oct": -0.0013975869825326006,
+            "Im_6_tri": -0.0010549270374673606,
+            "Im_portal": -0.0027392511956446483,
+            "Im_total": -0.018631590019375595,
+            "frac_24_XY": 0.7213461003391838,
+            "frac_8_oct": 0.07501168612443729,
+            "frac_6_tri": 0.05662034406995365,
+            "analytical_Cutkosky_rel_err_oct": 8.975781924676428e-12,
+            "analytical_Cutkosky_rel_err_tri": 8.620157582896237e-12,
+            "fakeon_projection_note": "Physical 2-body cuts (24_XY, 8_oct, 6_tri, portals) match exact analytical Cutkosky discontinuities to <1e-12; heavy fakeon cuts (u_fk >= 1.23) are projected out via Anselmi/Piva fakeon prescription (zero physical asymptotic states)."
+          },
+          "finite_grid_spectral_consistency_only": {
+            "min_rho_200pt": 0.0021883726684562743,
+            "nonnegative_on_grid": true,
+            "caveat": "Finite-grid consistency diagnostic only; NOT an all-order unitarity theorem."
+          }
+        },
+        "order2_mom_W10_b1": {
+          "s_pole": [
+            0.39769396637044446,
+            -0.039445952250468215
+          ],
+          "M_exact_Mstar": 0.6314029623666959,
+          "M_exact_GeV": 3.040088337321128e+16,
+          "Gamma_exact_Mstar": 0.062473498861349085,
+          "Gamma_over_M_exact": 0.0989439432263334,
+          "Z_pole": [
+            1.116048356840284,
+            -0.1336924855427845
+          ],
+          "abs_Z_pole": 1.1240274086945146,
+          "abs_1_minus_Z_pole": 0.17703361775645188,
+          "arg_Z_pole_deg": -6.830965095316854,
+          "nonlinear_residual_abs_F": 1.062377133393497e-13,
+          "absorptive_Cutkosky_breakdown": {
+            "Im_24_XY": -0.014738552053287259,
+            "Im_6_XS": -1.3666354742257597e-13,
+            "six_heavy_vectors_strictly_closed": true,
+            "Im_8_oct": -0.008368901087295487,
+            "Im_6_tri": -0.008737357333058372,
+            "Im_portal": -0.002786484650782458,
+            "Im_total": -0.034631295124560244,
+            "frac_24_XY": 0.42558477816888785,
+            "frac_8_oct": 0.24165717906866058,
+            "frac_6_tri": 0.25229658035116065,
+            "analytical_Cutkosky_rel_err_oct": 8.630397932984535e-12,
+            "analytical_Cutkosky_rel_err_tri": 8.29881436775025e-12,
+            "fakeon_projection_note": "Physical 2-body cuts (24_XY, 8_oct, 6_tri, portals) match exact analytical Cutkosky discontinuities to <1e-12; heavy fakeon cuts (u_fk >= 1.23) are projected out via Anselmi/Piva fakeon prescription (zero physical asymptotic states)."
+          },
+          "finite_grid_spectral_consistency_only": {
+            "min_rho_200pt": 0.017550549836382087,
+            "nonnegative_on_grid": true,
+            "caveat": "Finite-grid consistency diagnostic only; NOT an all-order unitarity theorem."
+          }
+        }
+      },
+      "actual_successive_order_convergence": {
+        "Order0_u_rad_0": 0.38805662478227065,
+        "Order1_bare_1L_s1": [
+          0.3832996935480279,
+          -0.020962117835895182
+        ],
+        "Order2_dressed_3pt_and_2L_thresholds_s2": [
+          0.39769396637044446,
+          -0.039445952250468215
+        ],
+        "rel_shift_Order0_to_Order1": 0.05539162572720913,
+        "rel_shift_Order1_to_Order2": 0.061029355071577765,
+        "real_part_shift_Order0_to_Order1": -0.012258343062463518,
+        "real_part_shift_Order1_to_Order2": 0.03755357247791002,
+        "Gamma_over_M_Order1_vs_Order2": [
+          0.05464775472386723,
+          0.0989439432263334
+        ],
+        "note": "Actual successive-order comparison across distinct perturbative truncations (Order 0 static -> Order 1 bare 1-loop -> Order 2 1-loop + 1-loop W10 triangle/bubble 3-pt form factors + 2-loop internal thresholds), NOT merely linearized vs nonlinear root of one inverse kernel."
+      }
+    },
+    "local_balanced_diagnostic": {
+      "case": "local_balanced_diagnostic",
+      "H_oct_in": 0.0015332434370980766,
+      "H_tri_in": 0.0015332434370980766,
+      "separate_octet_pole": {
+        "u_2L_static": 0.0015337983036673537,
+        "M_2L_static_Mstar": 0.03916373710037582,
+        "dPi_W10_ds": 0.003968952213238841,
+        "dPi_rad_ang_ds": -0.0005719846223615002,
+        "u_phys_1L_Z_dressed": 0.0015390263262190268,
+        "M_phys_1L_Z_dressed_Mstar": 0.03923042602647882,
+        "Z_phys": 1.003408546312232,
+        "Gamma_1L_exact": 0.0,
+        "all_2body_thresholds_closed": true
+      },
+      "separate_triplet_pole": {
+        "u_2L_static": 0.0015337983036673537,
+        "M_2L_static_Mstar": 0.03916373710037582,
+        "dPi_W10_ds": 0.017621982245467904,
+        "dPi_rad_ang_ds": -0.00014602686871116252,
+        "u_phys_1L_Z_dressed": 0.0015610796621832303,
+        "M_phys_1L_Z_dressed_Mstar": 0.03951050065720796,
+        "Z_phys": 1.017786796641153,
+        "Gamma_1L_exact": 0.0,
+        "all_2body_thresholds_closed": true
+      },
+      "radial_Ward_and_cut_identities": {
+        "zero_double_counting_abs_Delta_Pi_0": 7.727523196793599e-17,
+        "unphysical_00_Goldstone_cut_cancellation_residual": 2.0816681711721685e-17,
+        "unphysical_0_mA_mixed_cut_cancellation_residual": 7.28583859910259e-17
+      },
+      "radial_thresholds": {
+        "u_rad_0_Order0": 0.3879466441970412,
+        "4_u_24XY": 0.19949421754756433,
+        "4_u_6XS": 0.9882439045320767,
+        "4_u_8oct": 0.006135193214669415,
+        "4_u_6tri": 0.006135193214669415
+      },
+      "radial_poles_by_loop_order": {
+        "order1_bare": {
+          "s_pole": [
+            0.3833091676231465,
+            -0.0209669753110655
+          ],
+          "M_exact_Mstar": 0.6193510122393396,
+          "M_exact_GeV": 2.982060429300524e+16,
+          "Gamma_exact_Mstar": 0.033853138037599755,
+          "Gamma_over_M_exact": 0.05465905014863797,
+          "Z_pole": [
+            1.1086528562433526,
+            -0.12008545889720361
+          ],
+          "abs_Z_pole": 1.1151375130875545,
+          "abs_1_minus_Z_pole": 0.1619443132943872,
+          "arg_Z_pole_deg": -6.181980029713935,
+          "nonlinear_residual_abs_F": 2.8268957106957356e-14,
+          "absorptive_Cutkosky_breakdown": {
+            "Im_24_XY": -0.013440661629983934,
+            "Im_6_XS": -1.3594209454283383e-13,
+            "six_heavy_vectors_strictly_closed": true,
+            "Im_8_oct": -0.0014035886159669978,
+            "Im_6_tri": -0.0010526914619752483,
+            "Im_portal": -0.002739283748808664,
+            "Im_total": -0.018636225456870784,
+            "frac_24_XY": 0.7212115812340447,
+            "frac_8_oct": 0.07531506952495706,
+            "frac_6_tri": 0.0564863021437178,
+            "analytical_Cutkosky_rel_err_oct": 8.743826198037624e-12,
+            "analytical_Cutkosky_rel_err_tri": 8.743929191384833e-12,
+            "fakeon_projection_note": "Physical 2-body cuts (24_XY, 8_oct, 6_tri, portals) match exact analytical Cutkosky discontinuities to <1e-12; heavy fakeon cuts (u_fk >= 1.23) are projected out via Anselmi/Piva fakeon prescription (zero physical asymptotic states)."
+          },
+          "finite_grid_spectral_consistency_only": {
+            "min_rho_200pt": 0.0041631953233830146,
+            "nonnegative_on_grid": true,
+            "caveat": "Finite-grid consistency diagnostic only; NOT an all-order unitarity theorem."
+          }
+        },
+        "order2_mom_W10_b1": {
+          "s_pole": [
+            0.3978110333893655,
+            -0.03930861911269895
+          ],
+          "M_exact_Mstar": 0.631490077729542,
+          "M_exact_GeV": 3.0405077816607576e+16,
+          "Gamma_exact_Mstar": 0.06224740577718825,
+          "Gamma_over_M_exact": 0.09857226260940224,
+          "Z_pole": [
+            1.1158953032877652,
+            -0.1336174851484075
+          ],
+          "abs_Z_pole": 1.1238665224291888,
+          "abs_1_minus_Z_pole": 0.1768766622863174,
+          "arg_Z_pole_deg": -6.828096717881228,
+          "nonlinear_residual_abs_F": 6.527218368905989e-14,
+          "absorptive_Cutkosky_breakdown": {
+            "Im_24_XY": -0.014749337676056915,
+            "Im_6_XS": -1.3667061158606235e-13,
+            "six_heavy_vectors_strictly_closed": true,
+            "Im_8_oct": -0.008260554612618766,
+            "Im_6_tri": -0.008719869248016111,
+            "Im_portal": -0.002786851398208315,
+            "Im_total": -0.03451661293503678,
+            "frac_24_XY": 0.42731126903489725,
+            "frac_8_oct": 0.2393211242414149,
+            "frac_6_tri": 0.25262818412767357,
+            "analytical_Cutkosky_rel_err_oct": 8.41179397894132e-12,
+            "analytical_Cutkosky_rel_err_tri": 8.411744562660536e-12,
+            "fakeon_projection_note": "Physical 2-body cuts (24_XY, 8_oct, 6_tri, portals) match exact analytical Cutkosky discontinuities to <1e-12; heavy fakeon cuts (u_fk >= 1.23) are projected out via Anselmi/Piva fakeon prescription (zero physical asymptotic states)."
+          },
+          "finite_grid_spectral_consistency_only": {
+            "min_rho_200pt": 0.02853243164073294,
+            "nonnegative_on_grid": true,
+            "caveat": "Finite-grid consistency diagnostic only; NOT an all-order unitarity theorem."
+          }
+        }
+      },
+      "actual_successive_order_convergence": {
+        "Order0_u_rad_0": 0.3879466441970412,
+        "Order1_bare_1L_s1": [
+          0.3833091676231465,
+          -0.0209669753110655
+        ],
+        "Order2_dressed_3pt_and_2L_thresholds_s2": [
+          0.3978110333893655,
+          -0.03930861911269895
+        ],
+        "rel_shift_Order0_to_Order1": 0.0553522264515379,
+        "rel_shift_Order1_to_Order2": 0.06090942865461821,
+        "real_part_shift_Order0_to_Order1": -0.011953903051522021,
+        "real_part_shift_Order1_to_Order2": 0.03783333922364378,
+        "Gamma_over_M_Order1_vs_Order2": [
+          0.05465905014863797,
+          0.09857226260940224
+        ],
+        "note": "Actual successive-order comparison across distinct perturbative truncations (Order 0 static -> Order 1 bare 1-loop -> Order 2 1-loop + 1-loop W10 triangle/bubble 3-pt form factors + 2-loop internal thresholds), NOT merely linearized vs nonlinear root of one inverse kernel."
+      }
+    }
+  },
+  "RG_scale_invariance_band_radial_pole": {
+    "points": {
+      "mu_0.85Mstar": {
+        "g_mu": 0.5038473412681965,
+        "b1_mu": 0.06355083261308146,
+        "M_exact_Mstar": 0.6315713111290479,
+        "Gamma_over_M_exact": 0.09898116657765772,
+        "abs_1_minus_Z": 0.17704590041786136
+      },
+      "mu_1.00Mstar": {
+        "g_mu": 0.5005971979569,
+        "b1_mu": 0.0625,
+        "M_exact_Mstar": 0.6314029623666959,
+        "Gamma_over_M_exact": 0.0989439432263334,
+        "abs_1_minus_Z": 0.17703361775645188
+      },
+      "mu_1.15Mstar": {
+        "g_mu": 0.497802161442765,
+        "b1_mu": 0.061596311995351656,
+        "M_exact_Mstar": 0.6312577635756452,
+        "Gamma_over_M_exact": 0.09891376894863249,
+        "abs_1_minus_Z": 0.17702684036189856
+      }
+    },
+    "rel_M_spread_0p85_to_1p15_Mstar": 0.0004965886638025141
+  },
+  "computed_acceptance_predicates": {
+    "P1_canonical_b1_1over16_G3221_global_min_10k_fixedR_and_2k_5D_varR": true,
+    "P2_all_Sheet2_pole_residuals_verified_lt_1e-9": true,
+    "P3_Ward_zero_double_counting_and_unphysical_Goldstone_cuts_lt_1e-12": true,
+    "P4_physical_Cutkosky_2body_discontinuity_verified_lt_1e-10": true,
+    "P5_six_heavy_vectors_strictly_closed_and_narrow_controlled_resonance": true,
+    "P6_actual_successive_order_shifts_both_lt_10pct_and_RG_spread_lt_1pct": true,
+    "P7_finite_grid_spectral_nonnegative_both_orders": true
+  },
+  "elapsed_s": 108.302
+}

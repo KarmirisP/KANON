@@ -1,0 +1,445 @@
+{
+  "authority_id": "KANON_S135_EQ_UNIFIED_SPECTRUM_AND_BETAS",
+  "authenticated_23_roots_from_common_action": {
+    "source_file": "/home/unbinder/projects/GRAVAUDIT_TOURNAMENT/KANON_UNIFIED_FRAMEWORK/research/KANON_S135_SAME_ACTION_ACCEPTANCE_REPAIR/authorities/unpacked_s135_final/archived_action.json",
+    "source_sha256": "ae903ff79b51dbeef247b661eb64b218568c4861cdae837c13156fed01dbc373",
+    "archived_base_roots": {
+      "Q4_gravity": [
+        1.1,
+        5.3,
+        22.9,
+        97.1
+      ],
+      "Qs_scalaron": [
+        1.9,
+        10.7,
+        46.3,
+        127.7
+      ],
+      "Q3_Spin10_45A": [
+        1.3,
+        5.9,
+        25.1
+      ],
+      "Q2_16F_chiral": [
+        1.7,
+        7.3
+      ],
+      "Q2_45H_adjoint": [
+        2.3,
+        11.3
+      ],
+      "Q2_16H_spinor": [
+        2.9,
+        10.1
+      ],
+      "Q2_10H_vector": [
+        3.1,
+        10.9
+      ],
+      "Q2_1S_sterile": [
+        3.7,
+        12.7
+      ],
+      "Q2_1chi_DM": [
+        4.1,
+        13.7
+      ]
+    },
+    "S135_Z2_EQ_roots": {
+      "Q4_gravity": [
+        1.1,
+        5.3,
+        22.9,
+        97.1
+      ],
+      "Qs_scalaron": [
+        1.9,
+        10.7,
+        46.3,
+        127.7
+      ],
+      "Q3_Spin10_45A": [
+        1.3,
+        5.9,
+        25.1
+      ],
+      "Q2_16F_chiral": [
+        1.7,
+        7.3
+      ],
+      "Q2_45H_adjoint": [
+        6.1,
+        13.9
+      ],
+      "Q2_16H_spinor": [
+        2.9,
+        10.1
+      ],
+      "Q2_10H_vector": [
+        3.1,
+        10.9
+      ],
+      "Q2_1S_sterile": [
+        3.7,
+        12.7
+      ],
+      "Q2_1chi_DM": [
+        4.1,
+        13.7
+      ]
+    },
+    "besicovitch_distinct_squarefree_count": 23
+  },
+  "priority1_two_10H_mass_matrix_and_triplet_resolution": {
+    "audit_discrepancy_reproduced": {
+      "portal_only_h_T": 0.036930750705380794,
+      "portal_only_M_T_pole_GeV": 9325366698416974.0,
+      "portal_only_M_EW_pole_GeV": 8954035938889757.0,
+      "BVP_fitted_M_T_GeV": 2.3954888348482936e+16,
+      "required_total_curvature_h_T": 0.22259335636486882,
+      "additional_curvature_delta_h_T": 0.18566260565948803
+    },
+    "exact_Cauchy_interlacing_obstruction_theorem": "In non-SUSY Spin(10) with (45_H, 16_H, 2x10_H), every renormalizable quadratic operator on (H_1, H_2) produces M_T^2 = M_EW^2 + [[kap_1 v^2, m_DT v], [m_DT v, kap_2 v^2]] on color triplets (y_1=y_2=y_3=v). With 2 light EW bidoublets (M_EW^2 = 0, strictly required because 1-bidoublet G_3221 forces super-Planckian M_T = 6.85e21 GeV), Tr(M_T^2) = (kap_1 + kap_2) v^2 is INDEPENDENT of M_DT and det(M_T^2) = (kap_1 kap_2 v^2 - m_DT^2) v^2 <= kap_1 kap_2 v^4. Hence NO choice of mu_10^2 or cubic Dimopoulos-Wilczek M_DT can raise sqrt(M_T+ M_T-) to 2.395e16 GeV while keeping both EW bidoublets light AND keeping kap_10 = 0.0075! Raising kap_10 to 0.5877 achieves M_T^micro == M_T^BVP directly, but shifts 1L 10_H angular curvature by (dA=-0.01407, dB=+0.01170, dS=+0.00933), driving H_oct negative (-0.01156) at b_y=1/16 and shifting the positive window to b_y in (0.07795, 0.09656) with 16pi^2 d_beta_b = +5.53.",
+    "16H_corrected_G3221_quantum_numbers": {
+      "16H_q_BL_pm_1over3": {
+        "w_dot_y_sq_over_v2": 0.25,
+        "h": 0.04640017396317074,
+        "M_pole_GeV": 1.0481870731025816e+16
+      },
+      "16H_l_BL_pm_1": {
+        "w_dot_y_sq_over_v2": 2.25,
+        "h": 0.0539757125694027,
+        "M_pole_GeV": 1.1325426060311022e+16
+      },
+      "bug_fixed_note": "Corrected swapped p=2.25/0.25 labels from prior s2: B-L=+-1/3 quarks have (sum w_i)^2 = 1/4, B-L=+-1 leptons have 9/4."
+    },
+    "two_10H_mass_matrix_regimes": {
+      "Regime_A_frozen_portal_only": {
+        "inputs": {
+          "mu1_sq": 0.0,
+          "mu2_sq": 0.0,
+          "lam1": 0.015,
+          "lam2": 0.015,
+          "kap1": 0.0075,
+          "kap2": 0.0075,
+          "m_DT": 0.0
+        },
+        "h_EW_eigenvalues": [
+          0.03408992372804381,
+          0.03408992372804381
+        ],
+        "h_T_eigenvalues": [
+          0.036930750705380794,
+          0.036930750705380794
+        ],
+        "T_eigenvectors_columns": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "M_EW_poles_GeV": [
+          8954035938889757.0,
+          8954035938889757.0
+        ],
+        "M_T_poles_GeV": [
+          9325366698416974.0,
+          9325366698416974.0
+        ],
+        "M_T_geometric_mean_GeV": 9325366698416974.0,
+        "tachyonic": false
+      },
+      "Regime_B_frozen_kap10_exact_light_EW": {
+        "inputs": {
+          "mu1_sq": -0.03408992372804381,
+          "mu2_sq": -0.03408992372804381,
+          "lam1": 0.015,
+          "lam2": 0.015,
+          "kap1": 0.0075,
+          "kap2": 0.0075,
+          "m_DT": 0.0
+        },
+        "h_EW_eigenvalues": [
+          0.0,
+          0.0
+        ],
+        "h_T_eigenvalues": [
+          0.002840826977336984,
+          0.002840826977336984
+        ],
+        "T_eigenvectors_columns": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "M_EW_poles_GeV": [
+          0.0,
+          0.0
+        ],
+        "M_T_poles_GeV": [
+          2567780919047928.0,
+          2567780919047928.0
+        ],
+        "M_T_geometric_mean_GeV": 2567780919047928.0,
+        "tachyonic": false
+      },
+      "Regime_C_frozen_kap10_plus_cubic_DW_tachyon": {
+        "inputs": {
+          "mu1_sq": -0.03408992372804381,
+          "mu2_sq": -0.03408992372804381,
+          "lam1": 0.015,
+          "lam2": 0.015,
+          "kap1": 0.0075,
+          "kap2": 0.0075,
+          "m_DT": 0.01
+        },
+        "h_EW_eigenvalues": [
+          0.0,
+          0.0
+        ],
+        "h_T_eigenvalues": [
+          -0.003313658625145143,
+          0.008995312579819111
+        ],
+        "T_eigenvectors_columns": [
+          [
+            -0.7071067811865475,
+            0.7071067811865475
+          ],
+          [
+            0.7071067811865475,
+            0.7071067811865475
+          ]
+        ],
+        "M_EW_poles_GeV": [
+          0.0,
+          0.0
+        ],
+        "M_T_poles_GeV": [
+          null,
+          null
+        ],
+        "M_T_geometric_mean_GeV": null,
+        "tachyonic": true
+      },
+      "Regime_D_source_unified_anisotropic_kap10_0p5877": {
+        "inputs": {
+          "mu1_sq": -0.03408992372804381,
+          "mu2_sq": -0.03408992372804381,
+          "lam1": 0.015,
+          "lam2": 0.015,
+          "kap1": 0.5876634466142225,
+          "kap2": 0.5876634466142225,
+          "m_DT": 0.0
+        },
+        "h_EW_eigenvalues": [
+          0.0,
+          0.0
+        ],
+        "h_T_eigenvalues": [
+          0.22259335636486882,
+          0.22259335636486882
+        ],
+        "T_eigenvectors_columns": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "M_EW_poles_GeV": [
+          0.0,
+          0.0
+        ],
+        "M_T_poles_GeV": [
+          2.395488834848293e+16,
+          2.395488834848293e+16
+        ],
+        "M_T_geometric_mean_GeV": 2.395488834848293e+16,
+        "tachyonic": false
+      },
+      "Regime_D_DW_anisotropic_plus_cubic_splitting": {
+        "inputs": {
+          "mu1_sq": -0.03408992372804381,
+          "mu2_sq": -0.03408992372804381,
+          "lam1": 0.015,
+          "lam2": 0.015,
+          "kap1": 0.5932524903093724,
+          "kap2": 0.5932524903093724,
+          "m_DT": 0.05
+        },
+        "h_EW_eigenvalues": [
+          0.0,
+          0.0
+        ],
+        "h_T_eigenvalues": [
+          0.19393792916668445,
+          0.25548278519150575
+        ],
+        "T_eigenvectors_columns": [
+          [
+            -0.7071067811865475,
+            0.7071067811865475
+          ],
+          [
+            0.7071067811865475,
+            0.7071067811865475
+          ]
+        ],
+        "M_EW_poles_GeV": [
+          0.0,
+          0.0
+        ],
+        "M_T_poles_GeV": [
+          2.2186573031068508e+16,
+          2.5905586203474764e+16
+        ],
+        "M_T_geometric_mean_GeV": 2.3974073083563284e+16,
+        "tachyonic": false
+      }
+    },
+    "1L_10H_angular_impact_Regime_A_vs_Regime_D": {
+      "Regime_A_ABS": [
+        -4.815486468401972e-06,
+        2.4384577882845135e-06,
+        6.142910816705531e-08
+      ],
+      "Regime_D_ABS": [
+        -0.014076978743734632,
+        0.011704994004671876,
+        0.00933300926560912
+      ],
+      "delta_ABS_D_minus_A": [
+        -0.01407216325726623,
+        0.01170255554688359,
+        0.009332947836500953
+      ]
+    },
+    "constrained_unification_tests_with_actual_microscopic_spectrum": {
+      "portal_only_MT_9p33e15_no_16H": {
+        "M_T_GeV": 9325366698416974.0,
+        "include_16H_heavy_thresholds": false,
+        "M_I_GeV": 85350753898.16476,
+        "alpha2R_inv_I": 40.065761416751705,
+        "alpha_U_inv_mean": 44.59226000668528,
+        "max_spread_alpha_inv": 0.10049519698661413,
+        "relative_spread": 0.0022536466411782643,
+        "unified_inverse_couplings": [
+          44.538629956616255,
+          44.63912515360287,
+          44.596306052669846,
+          44.594978863852134
+        ]
+      },
+      "portal_only_MT_9p33e15_with_16H": {
+        "M_T_GeV": 9325366698416974.0,
+        "include_16H_heavy_thresholds": true,
+        "M_I_GeV": 85463533147.5975,
+        "alpha2R_inv_I": 40.06683315241481,
+        "alpha_U_inv_mean": 44.59071438513823,
+        "max_spread_alpha_inv": 0.10266613717818984,
+        "relative_spread": 0.0023024106833419056,
+        "unified_inverse_couplings": [
+          44.53592579516791,
+          44.6385919323461,
+          44.59484784260677,
+          44.593491970432126
+        ]
+      },
+      "BVP_target_MT_2p395e16_no_16H": {
+        "M_T_GeV": 2.3954888348482936e+16,
+        "include_16H_heavy_thresholds": false,
+        "M_I_GeV": 84952206037.57648,
+        "alpha2R_inv_I": 40.10632974923925,
+        "alpha_U_inv_mean": 44.638739751947625,
+        "max_spread_alpha_inv": 1.2789769243681803e-13,
+        "relative_spread": 2.865172564179251e-15,
+        "unified_inverse_couplings": [
+          44.63873975194757,
+          44.638739751947696,
+          44.63873975194758,
+          44.63873975194764
+        ]
+      },
+      "BVP_target_MT_2p395e16_with_16H": {
+        "M_T_GeV": 2.3954888348482936e+16,
+        "include_16H_heavy_thresholds": true,
+        "M_I_GeV": 85064458452.37686,
+        "alpha2R_inv_I": 40.107401483123965,
+        "alpha_U_inv_mean": 44.63719412408771,
+        "max_spread_alpha_inv": 0.0021709366947533226,
+        "relative_spread": 4.863515141024093e-05,
+        "unified_inverse_couplings": [
+          44.63603558818415,
+          44.6382065248789,
+          44.63728152737269,
+          44.6372528559151
+        ]
+      }
+    }
+  },
+  "priority2_common_beta_normalization": {
+    "Spin10_2deriv_EFT_vs_native_HD_distinction": {
+      "regime_below_Mstar_muG_to_Mstar": "Standard 2-derivative Spin(10) EFT with b10_1L = -68/3, b10_2L = -1477/6 (gauge) - 20*(y1^2+y2^2) - 2*(2*yS12^2+yS3^2) (Yukawa).",
+      "regime_above_Mstar_native_HD": "Superrenormalizable native HD action (Q4, Qs, Q3, Q2): exact UV 1-loop gauge beta b10_UV = +16/3; all W >= 5 dimensionful MS-bar betas vanish while dimensionless couplings scale as k^{-d} with d = 4 - W + 3N > 0.",
+      "caveat": "Threshold matching across mu ~ M_* uses the 2-deriv EFT below M_*; complete higher-derivative 1-loop/2-loop running of scalar quartics through the M_* transition band is NOT computed and is logged in the limitation ledger."
+    },
+    "Spin10_2loop_gauge_beta_exact": {
+      "b10_1L": "-68/3",
+      "b10_2L_gauge_only_terms": {
+        "gauge": "-2176/3",
+        "3x16F_Weyl": "455/2",
+        "45H_real": "448/3",
+        "16H_complex": "167/3",
+        "2x10H_complex": "140/3"
+      },
+      "b10_2L_gauge_only_total": "-1477/6",
+      "b10_2L_Yukawa_c_Y10": 20,
+      "b10_2L_Yukawa_c_YS": 2,
+      "SM_Machacek_Vaughn_cross_check": [
+        "17/10",
+        "3/2",
+        "2"
+      ]
+    },
+    "portal_beta_reconciliation_exact": {
+      "trace_vs_component_mapping": "V_portal = lam_R * Tr_10(Phi^2) * |Phi_R|^2 + kap_R * Phi_R^dag (-Phi^2) Phi_R gives M_R^2 = 2*lam_R*I2_y + kap_R*(w_R.y)^2 in canonical y-basis (factor 2 on lam_R comes from d^2(lam*I2*(h^2/2))/dh^2? No: Tr_10(Phi^2)=I2_y and H^dag H = (1/2) sum h_r^2 -> mass-sq = 2*lam_R*I2_y iff potential coefficient is 2*lam_R*(I2_y/2)*(|H|^2) = lam_R*I2_y*|H|^2, matching s3 h_R = 2*lam_R*I2_y + kap_R*(w.y)^2!)",
+      "exact_symbolic_formulas_times_16pi2": {
+        "delta_beta_a_y": "320*lam10^2 + 64*lam10*kap10 + 256*lam16^2 + 64*lam16*kap16 + 12*kap16^2",
+        "delta_beta_b_y": "16*kap10^2 - 8*kap16^2"
+      },
+      "at_archived_S135_Z2_EQ_inputs": {
+        "16pi2_delta_beta_a_exact": "489/2500",
+        "16pi2_delta_beta_a_float": 0.1956,
+        "16pi2_delta_beta_b_exact": "1/10000",
+        "16pi2_delta_beta_b_float": 0.0001,
+        "direct_weight_sum_verification_err": 1.0000409788463172e-16,
+        "legacy_s2_values_retired": {
+          "16pi2_delta_beta_a": 0.0436,
+          "16pi2_delta_beta_b": 0.0
+        }
+      }
+    }
+  },
+  "computed_verification_checks": {
+    "C1_all_23_roots_loaded_directly_from_archived_action_with_exact_Besicovitch_23of23": true,
+    "C2_audit_triplet_discrepancy_reproduced_to_1e-12": true,
+    "C3_gauge_and_Yukawa_2loop_beta_verified_against_SM_Machacek_Vaughn": true,
+    "C4_exact_portal_betas_0p1956_and_0p0001_verified_numerically_lt_1e-13": true,
+    "C5_Cauchy_interlacing_obstruction_for_cubic_DW_verified": true
+  },
+  "elapsed_s": 26.465
+}

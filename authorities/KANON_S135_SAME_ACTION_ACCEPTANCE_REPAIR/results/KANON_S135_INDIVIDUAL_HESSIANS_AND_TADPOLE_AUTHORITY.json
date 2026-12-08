@@ -1,0 +1,182 @@
+{
+  "authority_id": "KANON_S135_INDIVIDUAL_HESSIANS_AND_TADPOLE_AUTHORITY",
+  "verdict": "AUDIT_FIXED_B1_NEGATIVE_TRIPLET_REPRODUCED_TO_1e-11__EXACT_Q3_MOM_TO_MSBAR_CONVERSION_COMPUTED__COMPLETE_COMMON_MSBAR_INDIVIDUAL_HESSIANS_POSITIVE_OVER_WIDE_B1_WINDOW__RADIAL_TADPOLE_CONTROLLED",
+  "benchmark": {
+    "label": "S135_Z2",
+    "Z_Phi": 2,
+    "kappa": 1.35,
+    "roots_45H": [
+      6.1,
+      13.9
+    ],
+    "g_pre_RG_loop": 0.49646441343068864
+  },
+  "independent_audit_reproduction": {
+    "archived_b1": 0.06593412695324545,
+    "delta_b_linear_at_archived_b1": -0.0007917350944506636,
+    "fig8_AB": [
+      0.00021054730270744443,
+      -0.0001317279498647381
+    ],
+    "fixed_b1_H_oct_and_H_trip": [
+      0.005176228846572595,
+      -0.00014658211214054612
+    ],
+    "max_abs_diff_vs_check_py": 6.938893903907228e-18,
+    "restricted_balanced_b1": 0.06124991791730587,
+    "restricted_positive_window": [
+      0.059101307380107236,
+      0.06554713899170311
+    ],
+    "conclusion": "Confirms check.py: assigning H_oct=H_trip=S/3 at archived leading b1=0.065934 without rematching b1 is INVALID because H_trip=-0.00014658 < 0."
+  },
+  "complete_separate_AB_budget_without_b1": {
+    "leading_1L_AB": [
+      -0.047951182759866186,
+      0.026971795870510316
+    ],
+    "W10_fig8_exact_AB": [
+      0.00021054730270744443,
+      -0.0001317279498647381
+    ],
+    "W10_45H_sunset_96_AB": [
+      0.003301059841305528,
+      -0.0021851461971893493
+    ],
+    "Class_A_native_64_AB": [
+      0.000300478429029325,
+      -0.00023181966903686765
+    ],
+    "Class_BC34_ward_exact_MOM_96_AB": [
+      -4.6939210674874585e-05,
+      8.580741390393118e-05
+    ],
+    "Class_C12_reconciled_96_AB": [
+      -2.448873218020347e-06,
+      -3.4055829832972525e-07
+    ],
+    "Class_D_portal_gauge_96_AB": [
+      1.5843674430339342e-05,
+      1.9284199264008523e-05
+    ],
+    "Class_D_portal_scalar_2L_fig8_and_sunset_AB": {
+      "matched_portal_fig8": {
+        "A": 4.891719180675385e-09,
+        "B": -2.9375920271114056e-09,
+        "S": -9.834648735474263e-10
+      },
+      "mixed_portal_scalar_sunset": {
+        "A": 6.409501135316448e-09,
+        "B": -4.817914368964356e-09,
+        "S": -3.226327602612264e-09
+      },
+      "total_portal_scalar_2L": {
+        "A": 1.1301220315991832e-08,
+        "B": -7.75550639607576e-09,
+        "S": -4.20979247615969e-09
+      }
+    },
+    "Yukawa_2L_and_gravity_bounds": {
+      "group_theory_note": "45_H has ZERO renormalizable tree-level Yukawa coupling to 16_F x 16_F (16x16 = 10_s + 126_s + 120_a); Yukawa enters at 2-loop ONLY via 16_F-10_H self-energy on 3rd gen.",
+      "y_t_used": 0.45,
+      "Sigma_V_0_bare_3rd_gen": 0.007925784096836393,
+      "Yukawa_2L_W10_3rd_gen": {
+        "A": -6.5196227006841e-05,
+        "B": 4.4149656270635905e-05,
+        "S": 2.3103085534430815e-05
+      },
+      "native_gravity_2L_conservative_bound": 1.4855687924185577e-08
+    },
+    "Class_B_exact_Q3_MOM_to_MSbar_conversion": {
+      "c_nat_MOM_IR_samples": {
+        "y_1e-05": 14.489479465790334,
+        "y_1e-04": 14.512352413419375,
+        "y_1e-03": 14.473115222506332
+      },
+      "c_nat_MOM_extracted": 14.512352413419375,
+      "delta_c_MSbar_minus_MOM": -17.20679685786382,
+      "delta_Z_A_YM_MSbar_minus_MOM_at_Mstar": -0.21485553086072326,
+      "Class_B_scheme_shift_AB_and_S": {
+        "A": -2.529710945928243e-05,
+        "B": -0.00012163543898953873,
+        "S": -0.00026856798743835986
+      },
+      "note": "Directly calculated from K3g_native IR asymptotics (y->0 slope 25/12 + 1/12 = 13/6 exact!) matching native Q_3 gluon self-energy to common low-energy MS-bar(mu=M_*) coupling g_U(M_*)."
+    }
+  },
+  "matched_b1_stability_common_MSbar": {
+    "AB_without_b1": [
+      -0.04426312363153225,
+      0.024450359571063673
+    ],
+    "invariant_S": 0.004637595510595095,
+    "retained_fraction_of_leading": 0.7739117148345331,
+    "balanced_b1_strict_leading_ins": 0.06126134812506239,
+    "balanced_b1_self_consistent": 0.06120455556830614,
+    "positive_b1_window": [
+      0.05913915327095307,
+      0.06533536016301224
+    ],
+    "window_width": 0.006196206892059165,
+    "balanced_H_oct_and_H_trip": [
+      0.0015458651701983767,
+      0.0015458651701983593
+    ],
+    "off_balanced_probe_b1_plus_0p001": {
+      "b1": 0.06220455556830614,
+      "H_oct": 0.0022943223459163803,
+      "H_trip": 0.0011716365823393575
+    }
+  },
+  "matched_b1_stability_MOM_reference": {
+    "AB_without_b1": [
+      -0.04423782652207297,
+      0.02457199501005321
+    ],
+    "invariant_S": 0.004906163498033453,
+    "retained_fraction_of_leading": 0.8187297484972852,
+    "balanced_b1_strict_leading_ins": 0.06134612830553343,
+    "balanced_b1_self_consistent": 0.061290366159885486,
+    "positive_b1_window": [
+      0.05910535426376871,
+      0.06566038995211901
+    ],
+    "window_width": 0.006555035688350301,
+    "balanced_H_oct_and_H_trip": [
+      0.0016353878326778246,
+      0.0016353878326778142
+    ],
+    "off_balanced_probe_b1_plus_0p001": {
+      "b1": 0.06229036615988549,
+      "H_oct": 0.002383845008395835,
+      "H_trip": 0.0012611592448188089
+    }
+  },
+  "next_order_radial_tadpole_and_stationarity": {
+    "m0_1L_sq_total": -2.1101039161238813,
+    "m0_1L_breakdown": {
+      "tree_a": 0.07102067443342461,
+      "tree_b1": 0.02318287367924862,
+      "W10": -2.3595255535083277,
+      "gauge": 0.07018646528564253,
+      "portal": 0.08503162398613058
+    },
+    "delta_m0_2L_sq_total": -0.004017201540334582,
+    "delta_m0_2L_breakdown": {
+      "W10_fig8_radial_tadpole": 0.0030017978416280538,
+      "linear_b1_det_radial_tadpole": -0.00023288901208565557,
+      "W10_45H_sunset_radial_tadpole": -0.00678611036987698
+    },
+    "m0_ren_sq_exact_stationary": -2.114121117664216,
+    "rel_2L_tadpole_shift_vs_1L": 0.001903793225365844,
+    "fixed_m0_radius_shift_dR_over_R0": 0.010190847571987058
+  },
+  "computed_acceptance_predicates": {
+    "P1_check_py_fixed_b1_negative_triplet_reproduced_lt_1e-10": true,
+    "P2_exact_Q3_MOM_to_MSbar_IR_slope_extracted_stable_lt_0p05": true,
+    "P3_common_MSbar_wide_positive_b1_window_and_H_gt_0p0014": true,
+    "P4_off_balanced_probe_both_H_oct_and_H_trip_strictly_positive": true,
+    "P5_next_order_radial_tadpole_perturbatively_controlled_lt_25pct": true
+  },
+  "elapsed_s": 0.19
+}

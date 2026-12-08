@@ -1,0 +1,234 @@
+{
+  "authority_id": "KANON_S135_EQ_AUTHORITATIVE_FUNCTIONAL_AND_RG",
+  "single_authoritative_effective_functional": {
+    "definition": "V_eff^{auth}(Y) = V_tree(Y) + V_1L^{exact}(Y) + V_{b1,lin}^{exact}(Y) + V_{fig8}^{exact}(Y) + V_{W10-45H sunset}(Y) + c4_rem*I4(Y)/4 + c6_rem*I6(Y)/(6*R0^2)",
+    "c4_rem_exact": 0.0008716182351962149,
+    "c6_rem_exact": -0.0009549832434256781,
+    "ab_rem_embedded": [
+      0.00017799693048734183,
+      -0.00020957367239649317
+    ],
+    "V_rem_at_G3221_vacuum": 7.095403093340186e-05,
+    "explicit_truncation_caveat": "V_{2L,rem}^{inv}(Y) embeds Classes A, BC34, C12, D, 2L-portal, 2L-Yukawa, and Q_3 MOM->MS-bar via the unique Spin(10)-invariant (I_4, I_6) basis matching their exact (A, B) curvatures at G_3221. Higher angular harmonics O(I_8) of Classes A-D away from G_3221 are not evaluated point-by-point; Module 3 tests a conservative +/-20% O(I_8) envelope.",
+    "radial_stationarity_and_curvature_from_V_auth": {
+      "m0_sq_stationary_auth": -2.1482836941517496,
+      "stationarity_residual": 0.0,
+      "h_rad_static_auth": 0.3372447465385136,
+      "replaces_legacy_static_radial_proxy": true
+    },
+    "direct_geodesic_consistency_check_n64_exact_sunset": {
+      "analytical_H_oct_H_tri_S": [
+        0.0025095931805652824,
+        0.0010458333923106938,
+        0.00460125996518667
+      ],
+      "geodesic_V_auth_H_oct_H_tri_S": [
+        0.002509551973635856,
+        0.0010458220955911202,
+        0.004601196164818097
+      ],
+      "abs_diff_H_oct": 4.120692942638851e-08,
+      "abs_diff_H_tri": 1.1296719573672398e-08,
+      "prior_checkpoint_discrepancy_resolved": "Prior s3 omitted Classes A-D & MOM->MS-bar giving (0.002331, 0.001255) vs s2 (0.002509, 0.001045); unified V_eff^auth matches to < 2e-6."
+    }
+  },
+  "repaired_matching_map_fixed_point": {
+    "fixed_point_nature": "Self-consistent fixed point of the same-action RG+threshold matching map (NOT a UV RG fixed point).",
+    "g_U_Mstar_converged": 0.5005648876529543,
+    "rel_dg_final": 8.437886359549576e-08,
+    "iteration_history": [
+      {
+        "iter": 1,
+        "g_in": 0.5005971979569,
+        "g_out": 0.500566062683106,
+        "rel_dg": 6.219626062856849e-05,
+        "H_oct": 0.002509055781706633,
+        "H_tri": 0.0010453729781396866,
+        "M_T_param": 2.395604561806226e+16
+      },
+      {
+        "iter": 2,
+        "g_in": 0.500566062683106,
+        "g_out": 0.5005648876529543,
+        "rel_dg": 2.3474027492715713e-06,
+        "H_oct": 0.0025095931805652824,
+        "H_tri": 0.0010458333923106938,
+        "M_T_param": 2.3963846068904384e+16
+      }
+    ],
+    "bvp_solution": {
+      "g_U_Mstar_out": 0.5005648454158579,
+      "g_U_muG": 0.5305776891890762,
+      "alpha_U_inv_muG": 44.63873678430806,
+      "M_I_GeV": 84958677674.07776,
+      "g2R_I": 0.5597553952830199,
+      "gBL_I": 0.4855153571510016,
+      "mu_G_matching_scale_GeV": 1.0751900300584834e+16,
+      "M_XY_pole_GeV": 1.0751900300584834e+16,
+      "M_XY_curv_GeV": 1.048858091449634e+16,
+      "M_XS_pole_GeV": 2.392997693901547e+16,
+      "M_oct_pole_GeV": 2412736478617361.5,
+      "M_tri_pole_GeV": 1557271820430354.2,
+      "M_T_threshold_parameter_GeV": 2.3964117501064084e+16,
+      "M_T_provenance_warning": "BVP-matched threshold parameter (requires +0.18566 extra triplet curvature beyond frozen kap10=0.0075 portal-only M_T=9.3254e15 GeV); NOT a derived microscopic prediction!",
+      "unification_rel_residual": 2.2284676980685306e-15,
+      "Spin10_Mstar_6coupling_boundary_conditions": {
+        "at_Mstar": {
+          "a_y": 0.06249999999999999,
+          "b_y": 0.06250000000000001,
+          "lam45_10": 0.015000000000000008,
+          "lam45_16": 0.020000000000000014,
+          "kap45_10": 0.007500000000000008,
+          "kap45_16": 0.010000000000000007
+        },
+        "at_muG": {
+          "a_y": 0.05685178456539641,
+          "b_y": 0.07220102395061903,
+          "lam45_10": 0.005777420932836839,
+          "lam45_16": 0.009141322264602608,
+          "kap45_10": 0.004523134414576763,
+          "kap45_16": 0.006180345170642098
+        },
+        "max_Mstar_BC_error": 1.3877787807814457e-17
+      },
+      "BFB_stability_all_regimes": {
+        "SM_min_lambda_H": 0.018306242661326445,
+        "G3221_min_2field_BFB": 0.047397151752235536,
+        "Spin10_min_3field_BFB": 0.05463886877261142,
+        "all_positive": true
+      },
+      "heavy_gauge_residue_Z_XS": 1.8282975647280493,
+      "light_gauge_residue_Z_XY": 1.1066188503815986
+    },
+    "local_vs_uniform_orbit_boundary": {
+      "h_crit_Q3": 0.2832862317046009,
+      "h_target_G3221": 0.18981663971208043,
+      "local_kappa_ceiling": 1.6492229200025006,
+      "h_max_orbit_G422": 0.2847249595681207,
+      "uniform_kappa_ceiling": 1.346584875369682,
+      "all_fixed_radius_orientations_real": false,
+      "collision_cap_angle_deg": 4.07629513716346
+    }
+  },
+  "recomputed_2L_components_at_g_star": {
+    "Class_A_64": {
+      "g_val": 0.500566062683106,
+      "g_eff": 0.3539536573550746,
+      "n_grid": 64,
+      "A": 0.00030467237126052436,
+      "B": -0.000235397420108103,
+      "S": -0.00016612246895568163,
+      "sub_Z2": {
+        "cartan_ABS": [
+          -7.305571681548013e-05,
+          5.0832017719576075e-05,
+          2.8608318623672017e-05
+        ],
+        "noncartan_ABS": [
+          0.0003894040561890111,
+          -0.0002789436352389178,
+          -0.00016848321428882448
+        ],
+        "cK2_zero_MS_baseline_ABS": [
+          -1.167596811300667e-05,
+          -7.2858025887612525e-06,
+          -2.6247573290529176e-05
+        ]
+      }
+    },
+    "Class_BC34_96": {
+      "A": -5.015321625777488e-05,
+      "B": 8.881107410238959e-05,
+      "Delta_M_inv": 0.00012746893194700432,
+      "subcomponents": {
+        "B1_4g_heavy_only": {
+          "A": -0.0003015490359765544,
+          "B": -0.00032159619937780284,
+          "Delta_M_inv": -0.00094474143473216
+        },
+        "B2_gh_heavy_only": {
+          "A": 2.1162632083410594e-06,
+          "B": 2.0259355741882794e-06,
+          "Delta_M_inv": 6.168134356717618e-06
+        },
+        "B3_3g_MOM_heavy_only": {
+          "A": 7.655648668171769e-05,
+          "B": 0.00027455171639484177,
+          "Delta_M_inv": 0.0006256599194714012
+        },
+        "C34_VVS_AAVV_heavy_only": {
+          "A": -2.180401823538627e-05,
+          "B": -1.181630251183401e-06,
+          "Delta_M_inv": -2.4167278737753074e-05
+        },
+        "unbroken_gluon_ward_exact_d_dmC": {
+          "A": 0.00019452708806410703,
+          "B": 0.0001350112517623458,
+          "Delta_M_inv": 0.00046454959158879865
+        },
+        "ward_y0_residuals": {
+          "0.047454382717": 8.384178767917305e-14,
+          "0.189817530867": 1.5841885095402297e-13
+        }
+      }
+    },
+    "Class_C12_96": {
+      "A": -2.5686028329702927e-06,
+      "B": -3.7552389302254823e-07,
+      "Delta_M_inv": -3.319650619015389e-06
+    },
+    "Class_D_96": {
+      "A": 1.617881799386294e-05,
+      "B": 2.0077353968735563e-05,
+      "Delta_M_inv": 5.6333525931334064e-05,
+      "subcomponents": {
+        "D_pg_fig8": {
+          "A": 1.2295341156591062e-05,
+          "B": 3.8603003084989236e-06,
+          "Delta_M_inv": 2.0015941773588907e-05
+        },
+        "D_16H_45A_sun": {
+          "A": -6.223770052567653e-07,
+          "B": 8.902954274411096e-06,
+          "Delta_M_inv": 1.7183531543565427e-05
+        },
+        "D_10H_45A_sun": {
+          "A": 4.505853842528644e-06,
+          "B": 7.314099385825543e-06,
+          "Delta_M_inv": 1.913405261417973e-05
+        }
+      }
+    },
+    "Class_B_MOM_to_MSbar": {
+      "c_nat_MOM_IR_samples": {
+        "y_1e-05": 14.489479465790334,
+        "y_1e-04": 14.512352413419375,
+        "y_1e-03": 14.473115222506332
+      },
+      "c_nat_MOM_extracted": 14.512352413419375,
+      "delta_c_MSbar_minus_MOM": -17.20679685786382,
+      "delta_Z_A_YM_MSbar_minus_MOM_at_Mstar": -0.21842034788692902,
+      "Class_B_scheme_shift_AB_and_S": {
+        "A": -2.494751388977534e-05,
+        "B": -0.0001268310572307326,
+        "S": -0.00027860962835124053
+      },
+      "note": "Directly calculated from K3g_native IR asymptotics (y->0 slope 25/12 + 1/12 = 13/6 exact!) matching native Q_3 gluon self-energy to common low-energy MS-bar(mu=M_*) coupling g_U(M_*)."
+    },
+    "complete_AB_without_b1": [
+      -0.044268980301810555,
+      0.024435120133498613
+    ],
+    "H_oct_auth": 0.002509551973635856,
+    "H_trip_auth": 0.0010458220955911202,
+    "S_auth": 0.004601196164818097
+  },
+  "computed_verification_checks": {
+    "C1_matching_map_fixed_point_converged_lt_1e-6": true,
+    "C2_all_6_Mstar_boundary_couplings_enforced_lt_1e-10": true,
+    "C3_V_auth_direct_geodesic_matches_analytical_Hessians_lt_2e-6": true,
+    "C4_both_individual_Hessians_and_static_radial_strictly_positive": true,
+    "C5_local_G3221_vacuum_admissible_and_BFB_all_positive": true
+  },
+  "elapsed_s": 64.001
+}

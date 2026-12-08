@@ -1,0 +1,655 @@
+{
+  "authority_id": "KANON_S135_EQ_UNIFIED_VACUUM_POLES_AND_THRESHOLDS",
+  "authoritative_V_eff_5D_vacuum_audit": {
+    "sunset_5D_surrogate_out_of_sample_err": 7.084697072369528e-07,
+    "nominal_V_eff_auth": {
+      "m0_sq_stationary": -2.148264895199866,
+      "fixed_radius_10000_screen": {
+        "sampled": 10000,
+        "complex_gauge_root_orientations_retained": 0,
+        "min_Delta_V_exact_Fsun_top30": 1.8540627593210957e-06,
+        "min_Delta_V_12_LBFGSB_exact_Fsun": -7.389644451905042e-13
+      },
+      "variable_radius_5D_screen": {
+        "sampled": 2000,
+        "min_Delta_V_random_5D": 4.35458311471848e-05,
+        "min_Delta_V_12_LBFGSB_5D": -3.410605131648481e-13,
+        "r_at_min_5D_over_R0": 1.00000020871493
+      },
+      "five_maximal_rays": {
+        "G3221_(1,1,1,0,0)": {
+          "r_min_over_R0": 1.0000000191176355,
+          "Delta_V_varR_V_auth": -1.7053025658242404e-13,
+          "Delta_V_fixedR0_exact_Fsun": 0.0,
+          "has_complex_gauge_roots_at_min": false
+        },
+        "SU5xU1_(1,1,1,1,1)": {
+          "r_min_over_R0": 0.9939807184531726,
+          "Delta_V_varR_V_auth": 6.73036624903034e-05,
+          "Delta_V_fixedR0_exact_Fsun": 7.556989078238985e-05,
+          "has_complex_gauge_roots_at_min": false
+        },
+        "SO8xU1_(1,0,0,0,0)": {
+          "r_min_over_R0": 0.9938206775533878,
+          "Delta_V_varR_V_auth": 0.0011348653430900413,
+          "Delta_V_fixedR0_exact_Fsun": 0.0011433562445404277,
+          "has_complex_gauge_roots_at_min": false
+        },
+        "G422_(1,1,0,0,0)": {
+          "r_min_over_R0": 1.0029808949927421,
+          "Delta_V_varR_V_auth": 6.110990182150999e-05,
+          "Delta_V_fixedR0_exact_Fsun": 6.486577740361099e-05,
+          "has_complex_gauge_roots_at_min": true
+        },
+        "SU4xSU2xU1_(1,1,1,1,0)": {
+          "r_min_over_R0": 0.996863622813225,
+          "Delta_V_varR_V_auth": 2.893048696250844e-05,
+          "Delta_V_fixedR0_exact_Fsun": 3.46099387797949e-05,
+          "has_complex_gauge_roots_at_min": false
+        }
+      },
+      "min_competing_maximal_ray_Delta_V": 2.893048696250844e-05,
+      "G3221_strictly_lowest_all_sampled_screens": true,
+      "caveat": "Sampled global optimization (10k fixed-R + 2k 5D var-R + 24 L-BFGS-B + 5 maximal rays) is a strong numerical stability audit, NOT an algebraic global theorem."
+    },
+    "O_I8_uncertainty_envelope_pm20pct": {
+      "minus_20pct_V_rem": {
+        "scale_rem": 0.8,
+        "min_competing_ray_Delta_V": 3.160034952998103e-05,
+        "maximal_rays": {
+          "G3221_(1,1,1,0,0)": {
+            "r_min_over_R0": 1.0000000563159113,
+            "Delta_V_varR_V_auth": 1.1368683772161603e-13,
+            "Delta_V_fixedR0_exact_Fsun": 0.0,
+            "has_complex_gauge_roots_at_min": false
+          },
+          "SU5xU1_(1,1,1,1,1)": {
+            "r_min_over_R0": 0.9939489557952604,
+            "Delta_V_varR_V_auth": 7.18078978820813e-05,
+            "Delta_V_fixedR0_exact_Fsun": 8.015010672579592e-05,
+            "has_complex_gauge_roots_at_min": false
+          },
+          "SO8xU1_(1,0,0,0,0)": {
+            "r_min_over_R0": 0.9936420080380163,
+            "Delta_V_varR_V_auth": 0.0011334646135878756,
+            "Delta_V_fixedR0_exact_Fsun": 0.0011423772963325973,
+            "has_complex_gauge_roots_at_min": false
+          },
+          "G422_(1,1,0,0,0)": {
+            "r_min_over_R0": 1.00298947759859,
+            "Delta_V_varR_V_auth": 5.743017680970297e-05,
+            "Delta_V_fixedR0_exact_Fsun": 6.119570736018431e-05,
+            "has_complex_gauge_roots_at_min": true
+          },
+          "SU4xSU2xU1_(1,1,1,1,0)": {
+            "r_min_over_R0": 0.9968459890068446,
+            "Delta_V_varR_V_auth": 3.160034952998103e-05,
+            "Delta_V_fixedR0_exact_Fsun": 3.730130708845536e-05,
+            "has_complex_gauge_roots_at_min": false
+          }
+        }
+      },
+      "plus_20pct_V_rem": {
+        "scale_rem": 1.2,
+        "min_competing_ray_Delta_V": 2.626050149956427e-05,
+        "maximal_rays": {
+          "G3221_(1,1,1,0,0)": {
+            "r_min_over_R0": 1.0000000285016246,
+            "Delta_V_varR_V_auth": 5.684341886080802e-14,
+            "Delta_V_fixedR0_exact_Fsun": 0.0,
+            "has_complex_gauge_roots_at_min": false
+          },
+          "SU5xU1_(1,1,1,1,1)": {
+            "r_min_over_R0": 0.9940124773046074,
+            "Delta_V_varR_V_auth": 6.279902316919106e-05,
+            "Delta_V_fixedR0_exact_Fsun": 7.098967489582719e-05,
+            "has_complex_gauge_roots_at_min": false
+          },
+          "SO8xU1_(1,0,0,0,0)": {
+            "r_min_over_R0": 0.9939998493583937,
+            "Delta_V_varR_V_auth": 0.0011362543549466864,
+            "Delta_V_fixedR0_exact_Fsun": 0.001144335192861945,
+            "has_complex_gauge_roots_at_min": false
+          },
+          "G422_(1,1,0,0,0)": {
+            "r_min_over_R0": 1.0029723580095486,
+            "Delta_V_varR_V_auth": 6.478960028744041e-05,
+            "Delta_V_fixedR0_exact_Fsun": 6.853584750388109e-05,
+            "has_complex_gauge_roots_at_min": true
+          },
+          "SU4xSU2xU1_(1,1,1,1,0)": {
+            "r_min_over_R0": 0.9968812507864095,
+            "Delta_V_varR_V_auth": 2.626050149956427e-05,
+            "Delta_V_fixedR0_exact_Fsun": 3.191857052797786e-05,
+            "has_complex_gauge_roots_at_min": false
+          }
+        }
+      },
+      "all_competing_rays_positive_across_envelope": true
+    }
+  },
+  "physical_poles_from_V_eff_auth": {
+    "case": "S135_Z2_EQ_source_unified",
+    "H_oct_in": 0.002509551973635856,
+    "H_tri_in": 0.0010458220955911202,
+    "separate_octet_pole": {
+      "u_2L_static": 0.0025110390654021217,
+      "M_2L_static_Mstar": 0.05011026906136228,
+      "dPi_W10_ds": 0.003970500088781859,
+      "dPi_rad_ang_ds": -0.0006111654281889135,
+      "u_phys_1L_Z_dressed": 0.002519502918884997,
+      "M_phys_1L_Z_dressed_Mstar": 0.05019465030145142,
+      "Z_phys": 1.0033706578282644,
+      "Gamma_1L_exact": 0.0,
+      "all_2body_thresholds_closed": true
+    },
+    "separate_triplet_pole": {
+      "u_2L_static": 0.0010460801983263246,
+      "M_2L_static_Mstar": 0.03234316308474365,
+      "dPi_W10_ds": 0.017617264918591558,
+      "dPi_rad_ang_ds": -0.00015657387507567785,
+      "u_phys_1L_Z_dressed": 0.0010646700735437492,
+      "M_phys_1L_Z_dressed_Mstar": 0.03262928245523872,
+      "Z_phys": 1.017770984717202,
+      "Gamma_1L_exact": 0.0,
+      "all_2body_thresholds_closed": true
+    },
+    "radial_Ward_and_cut_identities": {
+      "zero_double_counting_abs_Delta_Pi_0": 6.521093985270609e-17,
+      "unphysical_00_Goldstone_cut_cancellation_residual": 6.938893903907228e-18,
+      "unphysical_0_mA_mixed_cut_cancellation_residual": 9.020562075079397e-17
+    },
+    "radial_thresholds": {
+      "u_rad_0_Order0": 0.36264419309102564,
+      "4_u_24XY": 0.19946709939346544,
+      "4_u_6XS": 0.9880646804828906,
+      "4_u_8oct": 0.010044156261608487,
+      "4_u_6tri": 0.004184320793305298
+    },
+    "radial_poles_by_loop_order": {
+      "order1_bare": {
+        "s_pole": [
+          0.3600032267949818,
+          -0.018532598287592628
+        ],
+        "M_exact_Mstar": 0.6002012818982482,
+        "M_exact_GeV": 2.889858023954528e+16,
+        "Gamma_exact_Mstar": 0.030877305408245445,
+        "Gamma_over_M_exact": 0.05144491746267223,
+        "Z_pole": [
+          1.1051388713579728,
+          -0.11090251023555876
+        ],
+        "abs_Z_pole": 1.1106895568802844,
+        "abs_1_minus_Z_pole": 0.15281868029457846,
+        "arg_Z_pole_deg": -5.730541069417467,
+        "nonlinear_residual_abs_F": 1.4196531819920642e-15,
+        "absorptive_Cutkosky_breakdown": {
+          "Im_24_XY": -0.011455263337321994,
+          "Im_6_XS": -1.350797237664918e-13,
+          "six_heavy_vectors_strictly_closed": true,
+          "Im_8_oct": -0.0013963674183457382,
+          "Im_6_tri": -0.0010545476970181475,
+          "Im_portal": -0.0026525438515477007,
+          "Im_total": -0.01655872230436866,
+          "frac_24_XY": 0.6917963310671482,
+          "frac_8_oct": 0.08432821039442982,
+          "frac_6_tri": 0.06368533016221474,
+          "analytical_Cutkosky_rel_err_oct": 9.596236143871751e-12,
+          "analytical_Cutkosky_rel_err_tri": 9.197155312672616e-12,
+          "fakeon_projection_note": "Physical 2-body cuts (24_XY, 8_oct, 6_tri, portals) match exact analytical Cutkosky discontinuities to <1e-12; heavy fakeon cuts (u_fk >= 1.23) are projected out via Anselmi/Piva fakeon prescription (zero physical asymptotic states)."
+        },
+        "finite_grid_spectral_consistency_only": {
+          "min_rho_200pt": 0.002483188930022201,
+          "nonnegative_on_grid": true,
+          "caveat": "Finite-grid consistency diagnostic only; NOT an all-order unitarity theorem."
+        }
+      },
+      "order2_mom_W10_b1": {
+        "s_pole": [
+          0.3741757392513337,
+          -0.03672639154569292
+        ],
+        "M_exact_Mstar": 0.612433489067789,
+        "M_exact_GeV": 2.9487538362523172e+16,
+        "Gamma_exact_Mstar": 0.05996796746303948,
+        "Gamma_over_M_exact": 0.09791751844648348,
+        "Z_pole": [
+          1.1131428436516035,
+          -0.12339713170809015
+        ],
+        "abs_Z_pole": 1.119961536163882,
+        "abs_1_minus_Z_pole": 0.16741611387006614,
+        "arg_Z_pole_deg": -6.325680024410033,
+        "nonlinear_residual_abs_F": 2.9945565208809624e-14,
+        "absorptive_Cutkosky_breakdown": {
+          "Im_24_XY": -0.012646036142595029,
+          "Im_6_XS": -1.3553161428869376e-13,
+          "six_heavy_vectors_strictly_closed": true,
+          "Im_8_oct": -0.008356507182460454,
+          "Im_6_tri": -0.008697810697704315,
+          "Im_portal": -0.0027069306128390037,
+          "Im_total": -0.032407284635734335,
+          "frac_24_XY": 0.3902220221391429,
+          "frac_8_oct": 0.2578589127842583,
+          "frac_6_tri": 0.26839060400986375,
+          "analytical_Cutkosky_rel_err_oct": 9.208879551808206e-12,
+          "analytical_Cutkosky_rel_err_tri": 8.837349982811284e-12,
+          "fakeon_projection_note": "Physical 2-body cuts (24_XY, 8_oct, 6_tri, portals) match exact analytical Cutkosky discontinuities to <1e-12; heavy fakeon cuts (u_fk >= 1.23) are projected out via Anselmi/Piva fakeon prescription (zero physical asymptotic states)."
+        },
+        "finite_grid_spectral_consistency_only": {
+          "min_rho_200pt": 0.01995295968074418,
+          "nonnegative_on_grid": true,
+          "caveat": "Finite-grid consistency diagnostic only; NOT an all-order unitarity theorem."
+        }
+      }
+    },
+    "actual_successive_order_convergence": {
+      "Order0_u_rad_0": 0.36264419309102564,
+      "Order1_bare_1L_s1": [
+        0.3600032267949818,
+        -0.018532598287592628
+      ],
+      "Order2_dressed_3pt_and_2L_thresholds_s2": [
+        0.3741757392513337,
+        -0.03672639154569292
+      ],
+      "rel_shift_Order0_to_Order1": 0.051620367305626066,
+      "rel_shift_Order1_to_Order2": 0.06397692765677222,
+      "real_part_shift_Order0_to_Order1": -0.007282527464546844,
+      "real_part_shift_Order1_to_Order2": 0.03936773729092982,
+      "Gamma_over_M_Order1_vs_Order2": [
+        0.05144491746267223,
+        0.09791751844648348
+      ],
+      "note": "Actual successive-order comparison across distinct perturbative truncations (Order 0 static -> Order 1 bare 1-loop -> Order 2 1-loop + 1-loop W10 triangle/bubble 3-pt form factors + 2-loop internal thresholds), NOT merely linearized vs nonlinear root of one inverse kernel."
+    },
+    "RG_invariance_band_0p85_to_1p15": {
+      "points": {
+        "mu_0.85Mstar": {
+          "M_exact_Mstar": 0.6125990452248954,
+          "Gamma_over_M_exact": 0.09798132273078464,
+          "abs_1_minus_Z": 0.16748029315941762
+        },
+        "mu_1.00Mstar": {
+          "M_exact_Mstar": 0.612433489067789,
+          "Gamma_over_M_exact": 0.09791751844648348,
+          "abs_1_minus_Z": 0.16741611387006614
+        },
+        "mu_1.15Mstar": {
+          "M_exact_Mstar": 0.6122905894430438,
+          "Gamma_over_M_exact": 0.09786459032739973,
+          "abs_1_minus_Z": 0.16736804774143024
+        }
+      },
+      "rel_M_spread": 0.0005036559681298329
+    },
+    "explicit_truncation_classification": {
+      "order1_bare": "One-loop 1PI radial self-energy with bare tree vertices and physical internal thresholds (h_rad^auth from d^2 V_eff^auth/dR^2).",
+      "order2_selected_truncation": "SELECTED ONE-LOOP VERTEX-DRESSED + SHIFTED-THRESHOLD SELF-ENERGY TRUNCATION (includes 1-loop W_10/b1 momentum-dependent vertex dressing & shifted internal masses inside the 1-loop bubble; NOT a complete two-loop 1PI self-energy!). The ~81% rise in Gamma/M is logged honestly as a selected-truncation sensitivity diagnostic rather than an all-order proof.",
+      "pG_wavefunction_gauge_log_note": "The octet/triplet pG poles are reported BOTH at bare Q_2 root u_0 and with explicit 1-loop gauge-loop Z_pG wavefunction renormalization retained (not silently computed and dropped).",
+      "Ward_and_Cutkosky_scope": "Supports the retained 1-loop scalar/gauge bubble diagrams to <1e-11; does NOT prove all-order S-matrix or curved-background unitarity."
+    }
+  },
+  "complete_23root_and_physical_threshold_ledger": {
+    "roots_loaded_directly_from_archived_action": {
+      "Q4_gravity": [
+        1.1,
+        5.3,
+        22.9,
+        97.1
+      ],
+      "Qs_scalaron": [
+        1.9,
+        10.7,
+        46.3,
+        127.7
+      ],
+      "Q2_1S_sterile": [
+        3.7,
+        12.7
+      ],
+      "Q2_1chi_DM": [
+        4.1,
+        13.7
+      ],
+      "total_bare_roots": 23
+    },
+    "total_states_in_shifted_ledger": 55,
+    "d_H_oct_exact": -0.01018969382546775,
+    "d_H_tri_exact": 0.008105732902347729,
+    "closest_10_mass_sum_diagnostics_all_sectors": [
+      {
+        "target": "G3221_fk3",
+        "target_kind": "fk",
+        "M_target": 5.0099900199501395,
+        "pair": [
+          "1S_sterile",
+          "24_XY_fk3"
+        ],
+        "pair_kinds": "phys+fk",
+        "M_sum": 5.009910850927539,
+        "gap_Mstar": 7.916902260074465e-05,
+        "rel_gap": 1.5802231598364054e-05,
+        "vertex_allowed": false,
+        "vertex_reason": "fermion_number_violated",
+        "landau_graph_class": "MASS_SUM_COINCIDENCE_NO_3PT_GRAPH_VERTEX"
+      },
+      {
+        "target": "G3221_fk3",
+        "target_kind": "fk",
+        "M_target": 5.0099900199501395,
+        "pair": [
+          "1chi_DM",
+          "24_XY_fk3"
+        ],
+        "pair_kinds": "phys+fk",
+        "M_sum": 5.009910518964384,
+        "gap_Mstar": 7.950098575548736e-05,
+        "rel_gap": 1.5868491841083263e-05,
+        "vertex_allowed": false,
+        "vertex_reason": "Z2_chi_symmetry_forbidden",
+        "landau_graph_class": "MASS_SUM_COINCIDENCE_NO_3PT_GRAPH_VERTEX"
+      },
+      {
+        "target": "24_XY_fk3",
+        "target_kind": "fk",
+        "M_target": 5.009910518619846,
+        "pair": [
+          "16F_l_phys_light",
+          "G3221_fk3"
+        ],
+        "pair_kinds": "phys_massless+fk",
+        "M_sum": 5.0099900199501395,
+        "gap_Mstar": 7.950133029321904e-05,
+        "rel_gap": 1.5868812426438394e-05,
+        "vertex_allowed": false,
+        "vertex_reason": "fermion_number_violated",
+        "landau_graph_class": "MASS_SUM_COINCIDENCE_NO_3PT_GRAPH_VERTEX"
+      },
+      {
+        "target": "24_XY_fk3",
+        "target_kind": "fk",
+        "M_target": 5.009910518619846,
+        "pair": [
+          "16F_q_phys_light",
+          "G3221_fk3"
+        ],
+        "pair_kinds": "phys_massless+fk",
+        "M_sum": 5.0099900199501395,
+        "gap_Mstar": 7.950133029321904e-05,
+        "rel_gap": 1.5868812426438394e-05,
+        "vertex_allowed": false,
+        "vertex_reason": "fermion_number_violated",
+        "landau_graph_class": "MASS_SUM_COINCIDENCE_NO_3PT_GRAPH_VERTEX"
+      },
+      {
+        "target": "24_XY_fk3",
+        "target_kind": "fk",
+        "M_target": 5.009910518619846,
+        "pair": [
+          "G3221_fk3",
+          "G3221_gauge_massless"
+        ],
+        "pair_kinds": "fk+phys_massless",
+        "M_sum": 5.0099900199501395,
+        "gap_Mstar": 7.950133029321904e-05,
+        "rel_gap": 1.5868812426438394e-05,
+        "vertex_allowed": true,
+        "vertex_reason": "G3221_gauge_or_scalar_3pt_vertex_permitted",
+        "landau_graph_class": "FAKEON_EXTERNAL_PROJECTED_NO_ASYMPTOTIC_CUT"
+      },
+      {
+        "target": "24_XY_fk3",
+        "target_kind": "fk",
+        "M_target": 5.009910518619846,
+        "pair": [
+          "G3221_fk3",
+          "grav2g_massless"
+        ],
+        "pair_kinds": "fk+phys_massless",
+        "M_sum": 5.0099900199501395,
+        "gap_Mstar": 7.950133029321904e-05,
+        "rel_gap": 1.5868812426438394e-05,
+        "vertex_allowed": false,
+        "vertex_reason": "forbidden_offdiagonal_gravity_vertex",
+        "landau_graph_class": "MASS_SUM_COINCIDENCE_NO_3PT_GRAPH_VERTEX"
+      },
+      {
+        "target": "G3221_fk3",
+        "target_kind": "fk",
+        "M_target": 5.0099900199501395,
+        "pair": [
+          "16F_l_phys_light",
+          "24_XY_fk3"
+        ],
+        "pair_kinds": "phys_massless+fk",
+        "M_sum": 5.009910518619846,
+        "gap_Mstar": 7.950133029321904e-05,
+        "rel_gap": 1.5868560611226577e-05,
+        "vertex_allowed": false,
+        "vertex_reason": "fermion_number_violated",
+        "landau_graph_class": "MASS_SUM_COINCIDENCE_NO_3PT_GRAPH_VERTEX"
+      },
+      {
+        "target": "G3221_fk3",
+        "target_kind": "fk",
+        "M_target": 5.0099900199501395,
+        "pair": [
+          "16F_q_phys_light",
+          "24_XY_fk3"
+        ],
+        "pair_kinds": "phys_massless+fk",
+        "M_sum": 5.009910518619846,
+        "gap_Mstar": 7.950133029321904e-05,
+        "rel_gap": 1.5868560611226577e-05,
+        "vertex_allowed": false,
+        "vertex_reason": "fermion_number_violated",
+        "landau_graph_class": "MASS_SUM_COINCIDENCE_NO_3PT_GRAPH_VERTEX"
+      },
+      {
+        "target": "G3221_fk3",
+        "target_kind": "fk",
+        "M_target": 5.0099900199501395,
+        "pair": [
+          "24_XY_fk3",
+          "G3221_gauge_massless"
+        ],
+        "pair_kinds": "fk+phys_massless",
+        "M_sum": 5.009910518619846,
+        "gap_Mstar": 7.950133029321904e-05,
+        "rel_gap": 1.5868560611226577e-05,
+        "vertex_allowed": true,
+        "vertex_reason": "G3221_gauge_or_scalar_3pt_vertex_permitted",
+        "landau_graph_class": "FAKEON_EXTERNAL_PROJECTED_NO_ASYMPTOTIC_CUT"
+      },
+      {
+        "target": "G3221_fk3",
+        "target_kind": "fk",
+        "M_target": 5.0099900199501395,
+        "pair": [
+          "24_XY_fk3",
+          "grav2g_massless"
+        ],
+        "pair_kinds": "fk+phys_massless",
+        "M_sum": 5.009910518619846,
+        "gap_Mstar": 7.950133029321904e-05,
+        "rel_gap": 1.5868560611226577e-05,
+        "vertex_allowed": false,
+        "vertex_reason": "forbidden_offdiagonal_gravity_vertex",
+        "landau_graph_class": "MASS_SUM_COINCIDENCE_NO_3PT_GRAPH_VERTEX"
+      }
+    ],
+    "closest_10_vertex_allowed_2body_gaps": [
+      {
+        "target": "24_XY_fk3",
+        "target_kind": "fk",
+        "M_target": 5.009910518619846,
+        "pair": [
+          "G3221_fk3",
+          "G3221_gauge_massless"
+        ],
+        "pair_kinds": "fk+phys_massless",
+        "M_sum": 5.0099900199501395,
+        "gap_Mstar": 7.950133029321904e-05,
+        "rel_gap": 1.5868812426438394e-05,
+        "vertex_allowed": true,
+        "vertex_reason": "G3221_gauge_or_scalar_3pt_vertex_permitted",
+        "landau_graph_class": "FAKEON_EXTERNAL_PROJECTED_NO_ASYMPTOTIC_CUT"
+      },
+      {
+        "target": "G3221_fk3",
+        "target_kind": "fk",
+        "M_target": 5.0099900199501395,
+        "pair": [
+          "24_XY_fk3",
+          "G3221_gauge_massless"
+        ],
+        "pair_kinds": "fk+phys_massless",
+        "M_sum": 5.009910518619846,
+        "gap_Mstar": 7.950133029321904e-05,
+        "rel_gap": 1.5868560611226577e-05,
+        "vertex_allowed": true,
+        "vertex_reason": "G3221_gauge_or_scalar_3pt_vertex_permitted",
+        "landau_graph_class": "FAKEON_EXTERNAL_PROJECTED_NO_ASYMPTOTIC_CUT"
+      },
+      {
+        "target": "oct_fk2",
+        "target_kind": "fk",
+        "M_target": 3.7285334687980165,
+        "pair": [
+          "G3221_gauge_massless",
+          "tri_fk2"
+        ],
+        "pair_kinds": "phys_massless+fk",
+        "M_sum": 3.7283800440222103,
+        "gap_Mstar": 0.00015342477580615466,
+        "rel_gap": 4.11488262315679e-05,
+        "vertex_allowed": true,
+        "vertex_reason": "G3221_gauge_or_scalar_3pt_vertex_permitted",
+        "landau_graph_class": "FAKEON_EXTERNAL_PROJECTED_NO_ASYMPTOTIC_CUT"
+      },
+      {
+        "target": "tri_fk2",
+        "target_kind": "fk",
+        "M_target": 3.7283800440222103,
+        "pair": [
+          "G3221_gauge_massless",
+          "oct_fk2"
+        ],
+        "pair_kinds": "phys_massless+fk",
+        "M_sum": 3.7285334687980165,
+        "gap_Mstar": 0.00015342477580615466,
+        "rel_gap": 4.115051952714525e-05,
+        "vertex_allowed": true,
+        "vertex_reason": "G3221_gauge_or_scalar_3pt_vertex_permitted",
+        "landau_graph_class": "FAKEON_EXTERNAL_PROJECTED_NO_ASYMPTOTIC_CUT"
+      },
+      {
+        "target": "10H_col_portal_fk2",
+        "target_kind": "fk",
+        "M_target": 3.303729784505187,
+        "pair": [
+          "10H_ew_portal_fk2",
+          "G3221_gauge_massless"
+        ],
+        "pair_kinds": "fk+phys_massless",
+        "M_sum": 3.303559957833277,
+        "gap_Mstar": 0.00016982667191012268,
+        "rel_gap": 5.140452851399235e-05,
+        "vertex_allowed": true,
+        "vertex_reason": "G3221_gauge_or_scalar_3pt_vertex_permitted",
+        "landau_graph_class": "FAKEON_EXTERNAL_PROJECTED_NO_ASYMPTOTIC_CUT"
+      },
+      {
+        "target": "10H_ew_portal_fk2",
+        "target_kind": "fk",
+        "M_target": 3.303559957833277,
+        "pair": [
+          "10H_col_portal_fk2",
+          "G3221_gauge_massless"
+        ],
+        "pair_kinds": "fk+phys_massless",
+        "M_sum": 3.303729784505187,
+        "gap_Mstar": 0.00016982667191012268,
+        "rel_gap": 5.1407171075383715e-05,
+        "vertex_allowed": true,
+        "vertex_reason": "G3221_gauge_or_scalar_3pt_vertex_permitted",
+        "landau_graph_class": "FAKEON_EXTERNAL_PROJECTED_NO_ASYMPTOTIC_CUT"
+      },
+      {
+        "target": "6_XS_fk1",
+        "target_kind": "fk",
+        "M_target": 0.9937915622132933,
+        "pair": [
+          "6_XS",
+          "6_XS"
+        ],
+        "pair_kinds": "phys+phys",
+        "M_sum": 0.9940144266975659,
+        "gap_Mstar": 0.00022286448427255579,
+        "rel_gap": 0.00022425676846783623,
+        "vertex_allowed": true,
+        "vertex_reason": "G3221_gauge_or_scalar_3pt_vertex_permitted",
+        "landau_graph_class": "FAKEON_EXTERNAL_PROJECTED_NO_ASYMPTOTIC_CUT"
+      },
+      {
+        "target": "24_XY_fk3",
+        "target_kind": "fk",
+        "M_target": 5.009910518619846,
+        "pair": [
+          "6_XS_fk3",
+          "G3221_gauge_massless"
+        ],
+        "pair_kinds": "fk+phys_massless",
+        "M_sum": 5.009671905194149,
+        "gap_Mstar": 0.00023861342569730937,
+        "rel_gap": 4.76282809464317e-05,
+        "vertex_allowed": true,
+        "vertex_reason": "G3221_gauge_or_scalar_3pt_vertex_permitted",
+        "landau_graph_class": "FAKEON_EXTERNAL_PROJECTED_NO_ASYMPTOTIC_CUT"
+      },
+      {
+        "target": "6_XS_fk3",
+        "target_kind": "fk",
+        "M_target": 5.009671905194149,
+        "pair": [
+          "24_XY_fk3",
+          "G3221_gauge_massless"
+        ],
+        "pair_kinds": "fk+phys_massless",
+        "M_sum": 5.009910518619846,
+        "gap_Mstar": 0.00023861342569730937,
+        "rel_gap": 4.763054950762528e-05,
+        "vertex_allowed": true,
+        "vertex_reason": "G3221_gauge_or_scalar_3pt_vertex_permitted",
+        "landau_graph_class": "FAKEON_EXTERNAL_PROJECTED_NO_ASYMPTOTIC_CUT"
+      },
+      {
+        "target": "6_XS_fk3",
+        "target_kind": "fk",
+        "M_target": 5.009671905194149,
+        "pair": [
+          "G3221_fk3",
+          "G3221_gauge_massless"
+        ],
+        "pair_kinds": "fk+phys_massless",
+        "M_sum": 5.0099900199501395,
+        "gap_Mstar": 0.0003181147559905284,
+        "rel_gap": 6.350011777431958e-05,
+        "vertex_allowed": true,
+        "vertex_reason": "G3221_gauge_or_scalar_3pt_vertex_permitted",
+        "landau_graph_class": "FAKEON_EXTERNAL_PROJECTED_NO_ASYMPTOTIC_CUT"
+      }
+    ],
+    "physical_external_phys_phys_candidates_below_2p5e-3": [],
+    "explicit_Landau_scope_caveat": "Two-body mass-sum gaps + 3-point vertex selection rules are necessary normal-threshold screening diagnostics; they distinguish accidental mass-sum coincidences from permitted 1-loop normal thresholds, but do NOT constitute an all-order Landau pinch or curved-background unitarity theorem (Q1 remains CONDITIONAL_OPEN; Q2, Q3 remain OPEN)."
+  },
+  "computed_verification_checks": {
+    "C1_V_eff_auth_G3221_lowest_across_10k_fixedR_2k_5D_and_pm20pct_O_I8_envelope": true,
+    "C2_radial_poles_derived_from_h_rad_auth_with_residual_lt_1e-9_and_Ward_lt_1e-12": true,
+    "C3_all_23_bare_roots_loaded_directly_from_action_incl_sterile_DM_and_corrected_gravity": true,
+    "C4_no_physical_external_phys_phys_normal_threshold_below_2p5e-3": true
+  },
+  "elapsed_s": 78.65
+}
