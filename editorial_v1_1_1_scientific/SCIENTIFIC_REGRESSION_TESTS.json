@@ -1,0 +1,222 @@
+{
+  "campaign": "KANON_V1_1_1_SCIENTIFIC_PRE_SUBMISSION_CORRECTIONS",
+  "all_tests_passed": true,
+  "P1_divided_difference_and_longitudinal_Ward": {
+    "generic_polynomial_degree_tested": 4,
+    "general_identity_residual": "0",
+    "z_to_y_limit_residual": "0",
+    "concrete_example_P_x_1px_1px2_at_4_2_0": {
+      "LHS": -90,
+      "RHS_corrected": -90,
+      "published_erroneous_RHS_value": -270
+    },
+    "seagull_single_channel_identity_residual": "0",
+    "seagull_general_2gauge_Ward_identity_residual": "0",
+    "general_offshell_remainder_formula": "[P(z)+m^2][P(x)-P(y)]/[P(x)+m^2] + [P(y)+m^2][P(x')-P(z)]/[P(x')+m^2]",
+    "coincident_z_eq_y_remainder_formula": "[P(y)+m^2]*([P(x)-P(y)]/[P(x)+m^2] + [P(x')-P(y)]/[P(x')+m^2])",
+    "offshell_example_4_2_m0_nonzero_value": "48/5",
+    "onshell_y0_m0_value": "0",
+    "domain_of_exact_cancellation": "Exact cancellation holds iff BOTH external scalars are on-shell, P(y)+m^2 = 0 and P(z)+m^2 = 0 (including the massless constant-background case y=z=0, m^2=0 with P(0)=0). Off-shell, the longitudinal contraction does NOT vanish; it equals an exact equation-of-motion remainder linear in P(y)+m^2 and P(z)+m^2.",
+    "PASS": true
+  },
+  "P3A_heavy_parent_masses_and_reheating": {
+    "M1_GeV": 4500000000000.0,
+    "M2_GeV": 4640000000000.0,
+    "Mphi_GeV": 35013539404895.63,
+    "g_seed": 0.011662768385623554,
+    "g_cog_unified_direct_binding": 0.011661043935064796,
+    "pair_production_open_corrected": true,
+    "pair_production_forbidden_under_old_2e13": true,
+    "phase_space_beta1": 0.9663998546077064,
+    "phase_space_beta2": 0.9642373276605483,
+    "Gamma_tot_Sigma1_GeV": 24354317.07607507,
+    "Gamma_tot_Sigma2_GeV": 25112006.940664075,
+    "width_recomputation_rel_err": [
+      0.0,
+      0.0
+    ],
+    "BR_psi": [
+      0.5,
+      0.5
+    ],
+    "eps_psi": [
+      4.282370505918276e-05,
+      4.5529740268779155e-05
+    ],
+    "Gamma_phi_to_Sigma_tot_GeV": 0.05387057269656584,
+    "Gamma_phi_tot_GeV": 48.140453605289956,
+    "T_max_H0_0p50Mphi_GeV": 2773576930150.387,
+    "T_max_H0_0p145Mphi_GeV": 2035352097890.2734,
+    "Y_phi_continuous": 0.00011785454942213776,
+    "eta_each_fSIDM_0p80": 5.8351394974834765e-12,
+    "first_dark_fakeon_over_Mphi_at_1e14": 5.493698834394856,
+    "PASS": true
+  },
+  "P3B_complete_weyl_anomaly_spectrum": {
+    "n_weyl_fermions": 8,
+    "weyl_spectrum": [
+      {
+        "field": "psi_+L",
+        "Q_D": 1,
+        "X": 1,
+        "Z2_ex_image": "psi_-L"
+      },
+      {
+        "field": "psi_+Rc",
+        "Q_D": -1,
+        "X": -1,
+        "Z2_ex_image": "psi_-Rc"
+      },
+      {
+        "field": "psi_-L",
+        "Q_D": -1,
+        "X": 1,
+        "Z2_ex_image": "psi_+L"
+      },
+      {
+        "field": "psi_-Rc",
+        "Q_D": 1,
+        "X": -1,
+        "Z2_ex_image": "psi_+Rc"
+      },
+      {
+        "field": "f_L",
+        "Q_D": 1,
+        "X": 0,
+        "Z2_ex_image": "f_Rc"
+      },
+      {
+        "field": "f_Rc",
+        "Q_D": -1,
+        "X": 0,
+        "Z2_ex_image": "f_L"
+      },
+      {
+        "field": "nu_L",
+        "Q_D": 0,
+        "X": 1,
+        "Z2_ex_image": "nu_L"
+      },
+      {
+        "field": "nu_Rc",
+        "Q_D": 0,
+        "X": -1,
+        "Z2_ex_image": "nu_Rc"
+      }
+    ],
+    "full_6_anomaly_sums": {
+      "sum_QD": 0,
+      "sum_QD3": 0,
+      "sum_X": 0,
+      "sum_X3": 0,
+      "sum_QD2_X": 0,
+      "sum_QD_X2": 0
+    },
+    "omitted_nuRc_6_anomaly_sums": {
+      "sum_QD": 0,
+      "sum_QD3": 0,
+      "sum_X": 1,
+      "sum_X3": 1,
+      "sum_QD2_X": 0,
+      "sum_QD_X2": 0
+    },
+    "Sigma_dag_nuRc_nuRc_X_mod_10": 6,
+    "Sigma_nuRc_nuRc_X_mod_10": 0,
+    "baseline_Delta_Neff_total": 0.004111984742479999,
+    "baseline_Delta_Neff_thermal_f_plus_gammaD": 0.002511143203732536,
+    "baseline_Delta_Neff_freestream_nuL": 0.001600841538747463,
+    "extra_Delta_Neff_if_nuRc_populated_like_nuL": 0.001600841538747463,
+    "total_Delta_Neff_if_nuRc_populated_like_nuL": 0.005712826281227462,
+    "PASS": true
+  },
+  "P3C_optical_theorem_signed_reconciliation": {
+    "convention": "D^{-1}(p^2) = p^2 - M_bare^2 - Pi(p^2), Pi(p^2) = -(M_{HD,D}^2 / 8 pi^2) B(-p^2/M_{HD,D}^2 - i0^+) H",
+    "branch_cut_sign": "For i=j=0 massless cut, z = x(1-x) k_E^2 = -x(1-x) M_i^2/M_{HD,D}^2 < 0 so ln(z - i0^+) = ln|z| - i pi; multiplying by (2z + x(1-x)k_E^2) = -3 x(1-x) M_i^2/M_{HD,D}^2 < 0 and integrating int_0^1 x(1-x) dx = 1/6 gives Im B(-M_i^2/M_{HD,D}^2 - i0^+) = +(pi/2)(M_i^2/M_{HD,D}^2) > 0",
+    "evaluations": [
+      {
+        "parent": "Sigma_1",
+        "M_i_GeV": 4500000000000.0,
+        "L_GeV": 100000000000000.0,
+        "s_E": -0.002025,
+        "Re_B": 2.1553994674115264,
+        "Im_B": 0.0031808625617596657,
+        "Im_B_analytic_plus_pi_over_2_x_Mi2_over_L2": 0.0031808625617596653,
+        "Im_B_rel_err": 1.363406499255623e-16,
+        "Re_Pi_ii_GeV2": -7.426280282810104e+22,
+        "Im_Pi_ii_GeV2": -1.0959442684233782e+20,
+        "minus_Im_Pi_over_Mi_GeV": 24354317.07607507,
+        "Gamma_tot_tree_GeV": 24354317.07607507,
+        "signed_optical_ratio": 1.0,
+        "pole_imaginary_part_sign": "negative (lower half-plane: p^2 = M_phys^2 - i M_phys Gamma)"
+      },
+      {
+        "parent": "Sigma_2",
+        "M_i_GeV": 4640000000000.0,
+        "L_GeV": 100000000000000.0,
+        "s_E": -0.0021529599999999998,
+        "Re_B": 2.1558376331735145,
+        "Im_B": 0.00338186165973634,
+        "Im_B_analytic_plus_pi_over_2_x_Mi2_over_L2": 0.003381861659736341,
+        "Im_B_rel_err": 2.564746359423896e-16,
+        "Re_Pi_ii_GeV2": -7.427789952738139e+22,
+        "Im_Pi_ii_GeV2": -1.1651971220468128e+20,
+        "minus_Im_Pi_over_Mi_GeV": 25112006.940664068,
+        "Gamma_tot_tree_GeV": 25112006.940664075,
+        "signed_optical_ratio": 0.9999999999999997,
+        "pole_imaginary_part_sign": "negative (lower half-plane: p^2 = M_phys^2 - i M_phys Gamma)"
+      }
+    ],
+    "PASS": true
+  },
+  "P3D_nonresonance_23_plus_9_root_audit": {
+    "n_paper2_roots": 23,
+    "paper2_internal_besicovitch_independent": true,
+    "n_dark_roots": 9,
+    "dark_internal_besicovitch_independent": true,
+    "dimensionless_overlaps_found": [
+      {
+        "dimensionless_root": 3.7,
+        "exact_fraction": "37/10",
+        "dark_sector": "Q2_dark_fermions",
+        "paper2_sector": "Sterile 3x1_S Q_2",
+        "square_free_kernel_10r": 370
+      },
+      {
+        "dimensionless_root": 2.9,
+        "exact_fraction": "29/10",
+        "dark_sector": "Q3_dark_U1D_gauge",
+        "paper2_sector": "Spinor 16_H Q_2",
+        "square_free_kernel_10r": 290
+      },
+      {
+        "dimensionless_root": 5.3,
+        "exact_fraction": "53/10",
+        "dark_sector": "Q2_U1X_PhiX",
+        "paper2_sector": "Graviton Q_4",
+        "square_free_kernel_10r": 530
+      }
+    ],
+    "scale_ratio_1e14_over_Mstar": "27/13000",
+    "scale_ratio_2e14_over_Mstar": "27/6500",
+    "combined_32_pole_sufficient_besicovitch_criterion_satisfied_at_rational_scale_ratio": false,
+    "lowest_integer_relation_for_overlapping_pair_at_1e14": "13000 * M_dark - 27 * M_vis = 0",
+    "min_visible_mass_GeV": 5.049820380078507e+16,
+    "min_visible_mass_gap_GeV": 1296113086527072.0,
+    "max_dark_mass_GeV": 443846820423442.94,
+    "min_2body_mass_difference_GeV": 15010572916563.719,
+    "min_3body_threshold_residual_GeV": 512786744983.3125,
+    "low_multiplicity_resonance_established": false,
+    "physical_interpretation": "The 9 dark-sector roots are internally Besicovitch-independent, and the 23 Paper II roots are internally Besicovitch-independent. However, three dimensionless roots (3.7, 2.9, 5.3) coincide with Paper II roots (37/10 in 1_S, 29/10 in 16_H, 53/10 in Q_4). At any rational scale ratio M_{HD,D}/M_* (such as 27/13000 at 1e14 GeV), the sufficient Besicovitch Q-linear independence criterion over the combined 32-pole spectrum is NOT satisfied. Failure of this sufficient criterion does NOT establish a physical resonance (the lowest integer relation for the overlapping pairs at 1e14 GeV is 13000 M_dark = 27 M_vis, and no 2- or 3-body mass-sum resonance occurs), but complete cross-sector Besicovitch nonresonance remains an open limitation of the current benchmark root table.",
+    "PASS": true
+  },
+  "P3E_minority_antiparticle_fraction": {
+    "p_eq_1_without_Sommerfeld_CB7": 1.4843092499639478e-06,
+    "p_eq_1_without_Sommerfeld_CB6B_grid2400": 1.4843490273016405e-06,
+    "p_eq_1_with_thermal_Sommerfeld_CB6B": 1.1724766809466077e-06,
+    "sensitivity_control_p_eq_0p90": 0.00023268857948629813,
+    "sensitivity_control_p_eq_1p10": 0.0002326885730471768,
+    "sensitivity_control_p_eq_0p80": 0.0027064542022016626,
+    "error_identified_in_REV2": "Paper III REV2 mis-transcribed 2.33e-4 (the |p-1|=0.10 sensitivity-control value) as the p=1 reference value.",
+    "PASS": true
+  }
+}

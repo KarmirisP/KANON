@@ -1,0 +1,73 @@
+{
+  "source_authorities": {
+    "CB6_master_tarball": "CB6_MASTER_ARCHIVE/KANON_PAPER3_CB6_CLOSURE_MASTER_BUNDLE.tar.gz",
+    "CB7_source_script": "paper3/src/cb7_minimal_radiative_stability_repair.py",
+    "CB7_results_json": "paper3/results/CB7_MINIMAL_RADIATIVE_STABILITY_REPAIR.json",
+    "Paper2_Table1_23_roots": "KANON_PAPER2_REV4.tex Table tab:roots"
+  },
+  "manuscript_targets": {
+    "Paper_I": "KANON_PAPER1_REV4",
+    "Paper_II": "KANON_PAPER2_REV5",
+    "Paper_III": "KANON_PAPER3_REV3"
+  },
+  "parameter_correspondence": {
+    "M1_GeV": {
+      "source": 4500000000000.0,
+      "old_REV2": 20000000000000.0,
+      "corrected_REV3": 4500000000000.0
+    },
+    "M2_GeV": {
+      "source": 4640000000000.0,
+      "old_REV2": 21000000000000.0,
+      "corrected_REV3": 4640000000000.0
+    },
+    "Mphi_GeV": {
+      "source": 35013539404895.63,
+      "corrected_REV3": 35013500000000.0
+    },
+    "Gamma_tot_Sigma1_GeV": {
+      "source": 24354317.07607507,
+      "corrected_REV3": 24350000.0
+    },
+    "Gamma_tot_Sigma2_GeV": {
+      "source": 25112006.940664075,
+      "corrected_REV3": 25110000.0
+    },
+    "eps_psi_Sigma1": {
+      "source": 4.282370505918276e-05,
+      "corrected_REV3": 4.282e-05
+    },
+    "eps_psi_Sigma2": {
+      "source": 4.5529740268779155e-05,
+      "corrected_REV3": 4.553e-05
+    },
+    "n_weyl_fermions": {
+      "source": 8,
+      "old_REV2_table": 7,
+      "corrected_REV3_table": 8
+    },
+    "Im_B_sign_timelike": {
+      "source": "+pi/2 * M_i^2/M_{HD,D}^2 > 0",
+      "old_REV2": "-pi/2 * M_i^2/M_{HD,D}^2",
+      "corrected_REV3": "+pi/2 * M_i^2/M_{HD,D}^2"
+    },
+    "r_min_p1_no_Sommerfeld": {
+      "source": 1.4843092499639478e-06,
+      "old_REV2": 0.000233,
+      "corrected_REV3": 1.484e-06
+    },
+    "r_min_p1_with_Sommerfeld": {
+      "source": 1.1724766809466077e-06,
+      "corrected_REV3": 1.172e-06
+    },
+    "r_min_sensitivity_p_pm_0p10": {
+      "source": 0.00023268857948629813,
+      "corrected_REV3": 0.000233
+    },
+    "dark_root_overlaps_with_Paper2": [
+      3.7,
+      2.9,
+      5.3
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "corrected_equation": "Paper I, Section 12.2, Proposition prop:divided_diff (1), Eq. eq:pointwise_schur_divdiff",
+  "symbolic_status": "PROVED_EXACT_ON_SHELL_AND_EOM_REMAINDER",
+  "old_erroneous_identity": "P(x) P^[2](x,y,z) - P^[1](x,y) P^[1](x,z) = -P(y) P^[2](x,y,z) [FALSE: LHS=-90, RHS=-270 at (4,2,0)]",
+  "corrected_identity": "P(x) P^[2](x,y,z) - P^[1](x,y) P^[1](x,z) = [P(z) P^[1](x,y) - P(y) P^[1](x,z)] / (y - z)",
+  "corrected_z_to_y_limit": "P(x) P^[2](x,y,y) - [P^[1](x,y)]^2 = P(y) d_y P^[1](x,y) - P'(y) P^[1](x,y)",
+  "complete_longitudinal_contraction": {
+    "one_gauge_vertex": "k_mu V_1^mu(q+k, q) = (x - y) P^[1](x, y) = P(x) - P(y)",
+    "two_gauge_seagull_A2_plus_P2": "k1_mu k2_nu V_2^{mu nu}(z, y; k1, -k2) = (x+x'-y-z) P^[1](z,y) + (x-y)(x-z) P^[2](z,x,y) + (x'-y)(x'-z) P^[2](z,x',y) = P(x) + P(x') - P(y) - P(z)",
+    "seagull_minus_cubic_exchange": "[P(z)+m^2][P(x)-P(y)]/[P(x)+m^2] + [P(y)+m^2][P(x')-P(z)]/[P(x')+m^2]",
+    "exact_cancellation_domain": "Both external scalars on-shell: P(y)+m^2 = 0 and P(z)+m^2 = 0 (including massless constant background y=z=0, m^2=0 with P(0)=0). Off-shell, cancellation does NOT hold; the remainder is strictly proportional to the external inverse propagators (equations of motion)."
+  },
+  "affected_and_audited_locations": [
+    {
+      "paper": "Paper I",
+      "location": "Abstract",
+      "dependent_on_erroneous_identity": true,
+      "action": "Narrow divided-difference Ward statement to proved on-shell / EOM-proportional longitudinal cancellation; make self-contained for CQG readers and state anomaly-free matter prerequisite."
+    },
+    {
+      "paper": "Paper I",
+      "location": "Section 10.4 (Proposition prop:higgs_residue \u2014 Goldstone/Higgs higher-derivative residue)",
+      "dependent_on_erroneous_identity": false,
+      "reason": "Evaluated on constant background H_0 (y = 0, m_Goldstone^2 = 0, P(0) = 0) via exact gauge-orbit perfect square (h + i alpha H_0)^dag (-d^2)^3 (h + i alpha H_0). Fully independent of off-shell divided-difference identity and remains exact."
+    },
+    {
+      "paper": "Paper I",
+      "location": "Section 12.2 (Proposition prop:divided_diff (1) and Eq. eq:pointwise_schur_divdiff)",
+      "dependent_on_erroneous_identity": true,
+      "action": "Replace erroneous algebraic identity with exact identity + z->y limit, derive complete longitudinal contraction (A^2-seagull + P^[2]-seagull - cubic exchange), and state exact on-shell / EOM cancellation domain."
+    },
+    {
+      "paper": "Paper I",
+      "location": "Section 12.2 (Proposition prop:divided_diff (2) \u2014 chiral anomaly cancellation)",
+      "dependent_on_erroneous_identity": false,
+      "reason": "Depends on Adler-Bardeen / topological index invariance under higher-derivative Pauli-Villars / polynomial regulator for anomaly-free matter content, not Eq. (12.3)."
+    },
+    {
+      "paper": "Paper I",
+      "location": "Section 12.3 (Table tab:novelty) & Section 13.3 (Conclusions)",
+      "dependent_on_erroneous_identity": true,
+      "action": "Narrow phrasing from unqualified longitudinal cancellation to proved on-shell (EOM-proportional) longitudinal gauge-Ward cancellation."
+    },
+    {
+      "paper": "Paper II",
+      "location": "Section 2 & Section 3 (Stationary-sphere Nielsen identity & Higgs-portal stability)",
+      "dependent_on_erroneous_identity": false,
+      "reason": "Paper II proves gauge-parameter independence via the O(l) stationary-sphere Nielsen identity at the symmetry-breaking extremum (on-shell EOM = 0) and does NOT invoke Eq. (12.3). Audit prose for full consistency."
+    },
+    {
+      "paper": "Paper III",
+      "location": "Section 3 (Dark gauge Ward residual & higher-derivative dark sector)",
+      "dependent_on_erroneous_identity": false,
+      "reason": "Paper III checks direct transverse Ward identity k_mu Pi^{mu nu}(k) = 0 on the higher-derivative dark photon vacuum polarization; independent of Eq. (12.3)."
+    }
+  ]
+}

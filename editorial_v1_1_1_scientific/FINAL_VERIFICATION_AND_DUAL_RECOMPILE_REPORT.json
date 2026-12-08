@@ -1,0 +1,82 @@
+{
+  "papers": {
+    "Paper1": {
+      "stem": "KANON_PAPER1_REV4",
+      "font_size": "12pt",
+      "abstract_cite_count": 0,
+      "jargon_hits_tex": 0,
+      "jargon_hits_pdf": 0,
+      "disclosures_verified": true,
+      "pdf_sha256": "4d3570013b029f8f8b1dc0f6badfc9505c209db5f5ba90d7e740bb05b180765d",
+      "pdf_bytes": 959999,
+      "zip_sha256": "9c3e587978cc17cecfeee612d663359504e23dd5033082d3371fa8416eb82a5e",
+      "zip_bytes": 78721,
+      "pages": 57
+    },
+    "Paper2": {
+      "stem": "KANON_PAPER2_REV5",
+      "font_size": "12pt",
+      "abstract_cite_count": 0,
+      "jargon_hits_tex": 0,
+      "jargon_hits_pdf": 0,
+      "disclosures_verified": true,
+      "pdf_sha256": "8589d6292e1e795291880727a5b7db42c7a2471cd5318ef997a3207eec2dc677",
+      "pdf_bytes": 533424,
+      "zip_sha256": "8fbded022b59820f33f76bb504cc4e3450a03e996b95812d1cb34786f875d3a6",
+      "zip_bytes": 20734,
+      "pages": 13
+    },
+    "Paper3": {
+      "stem": "KANON_PAPER3_REV3",
+      "font_size": "12pt",
+      "abstract_cite_count": 0,
+      "jargon_hits_tex": 0,
+      "jargon_hits_pdf": 0,
+      "disclosures_verified": true,
+      "pdf_sha256": "745ffc9c8078372ea03b66ba45d9d519809d39b6ab5d5b6120ac1bdcb6ff685c",
+      "pdf_bytes": 620116,
+      "zip_sha256": "fe61a847fbf5a2fd351237b0900ceffd903d41f8f8081469a18c46c32c64c86d",
+      "zip_bytes": 33019,
+      "pages": 20
+    }
+  },
+  "dual_mode_recompiles": {
+    "Paper1": {
+      "ModeA_bbl_only": {
+        "PASS": true,
+        "warnings_overfulls_errors": 0,
+        "pages": 57
+      },
+      "ModeB_bibtex_rebuild": {
+        "PASS": true,
+        "warnings_overfulls_errors": 0,
+        "pages": 57
+      }
+    },
+    "Paper2": {
+      "ModeA_bbl_only": {
+        "PASS": true,
+        "warnings_overfulls_errors": 0,
+        "pages": 13
+      },
+      "ModeB_bibtex_rebuild": {
+        "PASS": true,
+        "warnings_overfulls_errors": 0,
+        "pages": 13
+      }
+    },
+    "Paper3": {
+      "ModeA_bbl_only": {
+        "PASS": true,
+        "warnings_overfulls_errors": 0,
+        "pages": 20
+      },
+      "ModeB_bibtex_rebuild": {
+        "PASS": true,
+        "warnings_overfulls_errors": 0,
+        "pages": 20
+      }
+    }
+  },
+  "all_passed": true
+}
