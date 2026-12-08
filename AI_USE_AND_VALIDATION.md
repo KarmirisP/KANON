@@ -3,7 +3,7 @@
 **Project:** KANON — Factored Decic Gravity and a Coupled Higher-Derivative Quantum Gravity–Matter Framework (Papers I, II & III)  
 **Author:** Panagiotis Karmiris (Independent Researcher, Greece)  
 **Policy Reference:** IOP Publishing Generative AI Tools Policy (`https://publishingsupport.iopscience.iop.org/questions/generative-ai-tools/`)  
-**Associated Reproducibility Archives:** `v1.1.0` (Papers I–III, Concept DOI [`10.5281/zenodo.24968102`](https://doi.org/10.5281/zenodo.24968102)); historical `v1.0.0` (Papers I & II only, Version DOI [`10.5281/zenodo.24968103`](https://doi.org/10.5281/zenodo.24968103)); GitHub [`https://github.com/KarmirisP/KANON`](https://github.com/KarmirisP/KANON).
+**Associated Reproducibility Archives:** `v1.1.0` (Papers I–III, Version DOI [`10.5281/zenodo.24972188`](https://doi.org/10.5281/zenodo.24972188), Concept DOI [`10.5281/zenodo.24968102`](https://doi.org/10.5281/zenodo.24968102)); historical `v1.0.0` (Papers I & II only, Version DOI [`10.5281/zenodo.24968103`](https://doi.org/10.5281/zenodo.24968103)); GitHub [`https://github.com/KarmirisP/KANON`](https://github.com/KarmirisP/KANON).
 
 ---
 

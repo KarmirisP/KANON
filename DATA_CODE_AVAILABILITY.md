@@ -5,7 +5,7 @@
 - **Public GitHub Repository:** [`https://github.com/KarmirisP/KANON`](https://github.com/KarmirisP/KANON)
 - **KANON Zenodo Concept DOI (all versions):** [`10.5281/zenodo.24968102`](https://doi.org/10.5281/zenodo.24968102)
 - **Historical Papers I & II Reproducibility Release (`v1.0.0`, immutable):** [`https://github.com/KarmirisP/KANON/releases/tag/v1.0.0`](https://github.com/KarmirisP/KANON/releases/tag/v1.0.0) (commit `27600ea0046b9a39517aa132cb148ce1c7ec4cf0`; version-specific Zenodo DOI [`10.5281/zenodo.24968103`](https://doi.org/10.5281/zenodo.24968103), `KarmirisP/KANON-v1.0.0.zip`, `6,760,862` bytes, `md5:8514c8b08ebfb9a6c756c0b0f2304338`). *Note: `10.5281/zenodo.24968103` refers strictly to the immutable `v1.0.0` Papers I & II archive and is not assigned to Paper III.*
-- **Unified Papers I–III Reproducibility Release (`v1.1.0`):** [`https://github.com/KarmirisP/KANON/releases/tag/v1.1.0`](https://github.com/KarmirisP/KANON/releases/tag/v1.1.0), archived automatically under the KANON Zenodo concept record [`10.5281/zenodo.24968102`](https://doi.org/10.5281/zenodo.24968102).
+- **Unified Papers I–III Reproducibility Release (`v1.1.0`):** [`https://github.com/KarmirisP/KANON/releases/tag/v1.1.0`](https://github.com/KarmirisP/KANON/releases/tag/v1.1.0) (commit `0ad7628746da890272554c95ef801eaa80a6c94b`; version-specific Zenodo DOI [`10.5281/zenodo.24972188`](https://doi.org/10.5281/zenodo.24972188), `KarmirisP/KANON-v1.1.0.zip`, `10,651,980` bytes, `md5:681b0196008d8cdd16f1df01860e3645`, `cc-by-4.0`, archived under concept record [`10.5281/zenodo.24968102`](https://doi.org/10.5281/zenodo.24968102)).
 
 ---
 

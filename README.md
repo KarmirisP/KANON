@@ -5,7 +5,7 @@
 KANON is an exploratory four-dimensional, local, covariant, polynomial higher-derivative quantum gravity–matter research framework employing nonresonant purely virtual (fakeon) extra degrees of freedom, with its tenth-order pure-gravity subsector denoted **Factored Decic Gravity (FDG)**.
 
 - **Public Repository:** [`https://github.com/KarmirisP/KANON`](https://github.com/KarmirisP/KANON)
-- **Current Reproducibility Release (`v1.1.0` — Papers I–III):** [`https://github.com/KarmirisP/KANON/releases/tag/v1.1.0`](https://github.com/KarmirisP/KANON/releases/tag/v1.1.0)
+- **Current Reproducibility Release (`v1.1.0` — Papers I–III):** [`https://github.com/KarmirisP/KANON/releases/tag/v1.1.0`](https://github.com/KarmirisP/KANON/releases/tag/v1.1.0) (commit `0ad7628746da890272554c95ef801eaa80a6c94b`, version-specific Zenodo DOI [`10.5281/zenodo.24972188`](https://doi.org/10.5281/zenodo.24972188))
 - **Zenodo Concept DOI (resolves to all archived versions):** [`10.5281/zenodo.24968102`](https://doi.org/10.5281/zenodo.24968102)
 - **Historical Papers I & II Release (`v1.0.0`, untouched):** [`https://github.com/KarmirisP/KANON/releases/tag/v1.0.0`](https://github.com/KarmirisP/KANON/releases/tag/v1.0.0) (commit `27600ea0046b9a39517aa132cb148ce1c7ec4cf0`, version-specific Zenodo DOI [`10.5281/zenodo.24968103`](https://doi.org/10.5281/zenodo.24968103) — strictly Papers I & II; not assigned to Paper III).
 

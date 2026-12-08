@@ -16,5 +16,5 @@ During the development of the KANON Paper III dark-sector extension (`KANON-CB80
 - Public GitHub repository: https://github.com/KarmirisP/KANON
 - KANON Zenodo Concept DOI (resolves to all versions): https://doi.org/10.5281/zenodo.24968102
 - Historical Papers I & II Release (`v1.0.0`) Version-Specific DOI: https://doi.org/10.5281/zenodo.24968103 (strictly Papers I & II; NOT assigned to Paper III)
-- Paper III Computational Archive: Prepared under GitHub release `v1.1.0` (archived automatically under Zenodo concept record `10.5281/zenodo.24968102`).
+- Paper III Computational Archive (`v1.1.0`): Permanently archived on GitHub (`https://github.com/KarmirisP/KANON/releases/tag/v1.1.0`, commit `0ad7628746da890272554c95ef801eaa80a6c94b`) and Zenodo at version-specific DOI `https://doi.org/10.5281/zenodo.24972188` (`KarmirisP/KANON-v1.1.0.zip`, `10,651,980` bytes, `md5:681b0196008d8cdd16f1df01860e3645`).
 - Restricted third-party observational likelihood datasets (Planck 2018, BICEP/Keck 2018, DESI DR2, Pantheon+) and raw third-party catalogs are not redistributed; acquisition and reproduction instructions are provided in `REPRODUCIBILITY.md` and `paper3/README_PAPER3.md`.

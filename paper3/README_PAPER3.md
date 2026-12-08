@@ -5,7 +5,7 @@
 **Pre-Registered Empirical Disposition:** `CONDITIONAL_EFT_WITH_MIXED_EMPIRICAL_RESULTS`  
 **Microscopic Radiative-Stability Verdict (`CB7`):** `PARTIAL_YUKAWA_SECTOR_IMPROVEMENT_WITH_UNRESOLVED_THRESHOLDS`  
 **Prior Papers I & II Archive (`v1.0.0`):** `https://doi.org/10.5281/zenodo.24968103` (GitHub tag `v1.0.0`, commit `27600ea0046b9a39517aa132cb148ce1c7ec4cf0`)  
-**Paper III Release DOI:** `[To be assigned upon v1.1.0 Zenodo registration]`
+**Paper III Release DOI (`v1.1.0`):** `https://doi.org/10.5281/zenodo.24972188` (Concept DOI `https://doi.org/10.5281/zenodo.24968102`, GitHub tag `v1.1.0`, commit `0ad7628746da890272554c95ef801eaa80a6c94b`)
 
 ---
 

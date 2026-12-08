@@ -72,6 +72,7 @@ def main() -> None:
             and cb7["definite_verdict"].replace("_", "\\_") in tex
             and "10.5281/zenodo.24968102" in tex
             and "10.5281/zenodo.24968103" in tex
+            and "10.5281/zenodo.24972188" in tex
         ),
         "V6_SPARC_Protocol_A_B_exact": (
             all(f"{spA[k]['sum_chi2_data']:.1f}" in tex for k in ["CDM", "CB75_circ", "CB80_circ", "CB80_Gnedin04", "CB90_circ", "CB100_circ"])

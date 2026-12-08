@@ -4,11 +4,14 @@ title: "KANON: Factored Decic Gravity and a Coupled Higher-Derivative Quantum Gr
 version: "1.1.0"
 date-released: "2026-12-08"
 type: software
-doi: "10.5281/zenodo.24968102"
+doi: "10.5281/zenodo.24972188"
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.24972188"
+    description: "Zenodo version-specific DOI for KANON reproducibility release v1.1.0 (Papers I-III, commit 0ad7628746da890272554c95ef801eaa80a6c94b)."
+  - type: doi
     value: "10.5281/zenodo.24968102"
-    description: "Zenodo concept DOI resolving to all archived versions of the KANON reproducibility repository (including v1.1.0)."
+    description: "Zenodo concept DOI resolving to all archived versions of the KANON reproducibility repository."
   - type: doi
     value: "10.5281/zenodo.24968103"
     description: "Historical Zenodo version-specific DOI for KANON reproducibility release v1.0.0 (Papers I & II only, commit 27600ea0046b9a39517aa132cb148ce1c7ec4cf0; NOT assigned to Paper III)."
