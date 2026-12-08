@@ -1,0 +1,221 @@
+\begin{thebibliography}{10}
+
+\bibitem{Karmiris2026_Paper1}
+Panagiotis Karmiris.
+\newblock A superrenormalizable quantum gravity--matter framework with
+  nonresonant purely virtual degrees of freedom ({KANON} paper~{I}).
+\newblock Preprint archived in the KANON Research Repository and Zenodo release
+  v1.0.0, 2026.
+
+\bibitem{Karmiris2026_Paper2}
+Panagiotis Karmiris.
+\newblock {KANON-ID1-S135-Z2-EQ}: Source-unified $\mathrm{Spin}(10)$
+  realization, radiative vacuum, higher-derivative matching, and observational
+  cosmology ({KANON} paper~{II}).
+\newblock Preprint archived in the KANON Research Repository and Zenodo release
+  v1.0.0, 2026.
+
+\bibitem{Karmiris2026_KANON_v1}
+Panagiotis Karmiris.
+\newblock {KANON}: {Factored} {Decic} {Gravity} and a coupled higher-derivative
+  quantum gravity--matter framework ({Papers} {I} \& {II} reproducibility
+  release, v1.0.0).
+\newblock Zenodo software and reproducibility archive, version v1.0.0, December
+  2026.
+\newblock Version-specific DOI \texttt{10.5281/zenodo.24968103} (concept DOI
+  \texttt{10.5281/zenodo.24968102}); GitHub release \texttt{v1.0.0}, commit
+  \texttt{27600ea0046b9a39517aa132cb148ce1c7ec4cf0},
+  \url{https://github.com/KarmirisP/KANON}.
+
+\bibitem{Anselmi2018_fakeons}
+Damiano Anselmi.
+\newblock Fakeons and {Lee--Wick} models.
+\newblock {\em JHEP}, 02:141, 2018.
+
+\bibitem{Anselmi2021_diagrammar}
+Damiano Anselmi.
+\newblock Diagrammar of physical and fake particles and spectral optical
+  theorem.
+\newblock {\em JHEP}, 11:030, 2021.
+
+\bibitem{Starobinsky1980}
+Alexei~A. Starobinsky.
+\newblock A new type of isotropic cosmological models without singularity.
+\newblock {\em Phys. Lett. B}, 91:99--102, 1980.
+
+\bibitem{SpergelSteinhardt2000}
+David~N. Spergel and Paul~J. Steinhardt.
+\newblock Observational evidence for self-interacting cold dark matter.
+\newblock {\em Phys. Rev. Lett.}, 84:3760--3763, 2000.
+
+\bibitem{KaplinghatTulinYu2016}
+Manoj Kaplinghat, Sean Tulin, and Hai-Bo Yu.
+\newblock Dark matter halos as particle colliders: Unified solution to
+  small-scale structure puzzles from dwarfs to clusters.
+\newblock {\em Phys. Rev. Lett.}, 116:041302, 2016.
+
+\bibitem{TulinYu2018}
+Sean Tulin and Hai-Bo Yu.
+\newblock Dark matter self-interactions and small scale structure.
+\newblock {\em Phys. Rept.}, 730:1--57, 2018.
+
+\bibitem{Ren2019}
+Tao Ren, Anna Kwa, Manoj Kaplinghat, and Hai-Bo Yu.
+\newblock Reconciling the diversity and uniformity of galactic rotation curves
+  with self-interacting dark matter.
+\newblock {\em Phys. Rev. X}, 9:031020, 2019.
+
+\bibitem{Blas2011_CLASS}
+Diego Blas, Julien Lesgourgues, and Thomas Tram.
+\newblock The cosmic linear anisotropy solving system ({CLASS}). part {II}:
+  Approximation schemes.
+\newblock {\em JCAP}, 07:034, 2011.
+
+\bibitem{TorradoLewis2021_Cobaya}
+Jesus Torrado and Antony Lewis.
+\newblock Cobaya: Code for bayesian analysis of hierarchical physical models.
+\newblock {\em JCAP}, 05:057, 2021.
+
+\bibitem{PetrakiVolkas2013}
+Kalliopi Petraki and Raymond~R. Volkas.
+\newblock Review of asymmetric dark matter.
+\newblock {\em Int. J. Mod. Phys. A}, 28:1330028, 2013.
+
+\bibitem{Balberg2002}
+Shmuel Balberg, Stuart~L. Shapiro, and Shogo Inagaki.
+\newblock Self-interacting dark matter halos and the gravothermal catastrophe.
+\newblock {\em Astrophys. J.}, 568:475--487, 2002.
+
+\bibitem{Outmezguine2023}
+Nadav~Joseph Outmezguine, Kimberly~K. Boddy, Sophia Gad-Nasr, Manoj Kaplinghat,
+  and Laura Sagunski.
+\newblock Universal gravothermal evolution of isolated self-interacting dark
+  matter halos for velocity-dependent cross-sections.
+\newblock {\em Mon. Not. Roy. Astron. Soc.}, 523:4786--4800, 2023.
+
+\bibitem{Gnedin2004}
+Oleg~Y. Gnedin, Andrey~V. Kravtsov, Anatoly~A. Klypin, and Daisuke Nagai.
+\newblock Response of dark matter halos to condensation of baryons:
+  Cosmological simulations and improved analytical model.
+\newblock {\em Astrophys. J.}, 616:16--26, 2004.
+
+\bibitem{CyrRacine2016_ETHOS}
+Francis-Yan Cyr-Racine, Kris Sigurdson, Jes\'us Zavala, Torsten Bringmann, Mark
+  Vogelsberger, and Christoph Pfrommer.
+\newblock {ETHOS}---an effective theory of structure formation: From dark
+  particle physics to the matter distribution of the {Universe}.
+\newblock {\em Phys. Rev. D}, 93:123527, 2016.
+
+\bibitem{Archidiacono2019_ETHOS}
+Maria Archidiacono, Deanna~C. Hooper, Riccardo Murgia, Sebastian Bohr, Julien
+  Lesgourgues, and Matteo Viel.
+\newblock Constraining dark matter--dark radiation interactions with {CMB},
+  {BAO}, and {Lyman}-$\alpha$.
+\newblock {\em JCAP}, 10:055, 2019.
+
+\bibitem{Planck2018_Params}
+{Planck Collaboration}, N.~Aghanim, et~al.
+\newblock {Planck} 2018 results. {VI}. cosmological parameters.
+\newblock {\em Astron. Astrophys.}, 641:A6, 2020.
+
+\bibitem{BICEPKeck2021}
+{BICEP/Keck Collaboration}, P.~A.~R. Ade, et~al.
+\newblock Improved constraints on primordial gravitational waves using
+  {Planck}, {WMAP}, and {BICEP/Keck} observations through the 2018 observing
+  season.
+\newblock {\em Phys. Rev. Lett.}, 127:151301, 2021.
+
+\bibitem{DESI2025_DR2}
+{DESI Collaboration}, M.~Abdul~Karim, et~al.
+\newblock {DESI DR2} results {II}: Measurements of baryon acoustic oscillations
+  and cosmological constraints.
+\newblock {\em Phys. Rev. D}, 112:083515, 2025.
+
+\bibitem{Brout2022_PantheonPlus}
+Dillon Brout et~al.
+\newblock The {Pantheon+} analysis: Cosmological constraints.
+\newblock {\em Astrophys. J.}, 938:110, 2022.
+
+\bibitem{Lelli2016_SPARC}
+Federico Lelli, Stacy~S. McGaugh, and James~M. Schombert.
+\newblock {SPARC}: Mass models for 175 disk galaxies with {Spitzer} photometry
+  and accurate rotation curves.
+\newblock {\em Astron. J.}, 152:157, 2016.
+
+\bibitem{Oh2015_LITTLETHINGS}
+Se-Heon Oh, Deidre~A. Hunter, Elias Brinks, Bruce~G. Elmegreen, Andreas
+  Schruba, Fabian Walter, Michael~P. Rupen, Lisa~M. Young, Caroline~E. Simpson,
+  Megan~C. Johnson, Kimberly~A. Herrmann, Dana Ficut-Vicas, Phil Cigan, Volker
+  Heesen, Trisha Ashley, and Hong-Xin Zhang.
+\newblock High-resolution mass models of dwarf galaxies from {LITTLE THINGS}.
+\newblock {\em Astron. J.}, 149:180, 2015.
+
+\bibitem{Epinat2008_GHASP}
+Beno\^it Epinat, Philippe Amram, and Michel Marcelin.
+\newblock {GHASP}: an {H}$\alpha$ kinematic survey of spiral and irregular
+  galaxies -- {VII}. revisiting the analysis of {H}$\alpha$ data cubes for 97
+  galaxies.
+\newblock {\em Mon. Not. Roy. Astron. Soc.}, 388:500--550, 2008.
+
+\bibitem{Korsaga2019_GHASP}
+Marie Korsaga, Philippe Amram, Claude Carignan, and Beno\^it Epinat.
+\newblock {GHASP}: an {H}$\alpha$ kinematics survey of spiral galaxies --
+  {XII}. distribution of luminous and dark matter in spiral and irregular
+  nearby galaxies using {$R_c$}-band photometry.
+\newblock {\em Mon. Not. Roy. Astron. Soc.}, 482:154--174, 2019.
+
+\bibitem{McConnachie2012}
+Alan~W. McConnachie.
+\newblock The observed properties of dwarf galaxies in and around the {Local
+  Group}.
+\newblock {\em Astron. J.}, 144:4, 2012.
+
+\bibitem{Battaglia2022_Gaia}
+Giuseppina Battaglia, Salvatore Taibi, Guillaume~F. Thomas, and Tobias~K.
+  Fritz.
+\newblock {Gaia} early {DR3} systemic motions of {Local Group} dwarf galaxies
+  and orbital properties with a massive {Large Magellanic Cloud}.
+\newblock {\em Astron. Astrophys.}, 657:A54, 2022.
+
+\bibitem{Newman2013_II}
+Andrew~B. Newman, Tommaso Treu, Richard~S. Ellis, and David~J. Sand.
+\newblock The density profiles of massive, relaxed galaxy clusters. {II}.
+  separating luminous and dark matter in cluster cores.
+\newblock {\em Astrophys. J.}, 765:25, 2013.
+
+\bibitem{Newman2015_Groups}
+Andrew~B. Newman, Richard~S. Ellis, and Tommaso Treu.
+\newblock Luminous and dark matter profiles from galaxies to clusters: Bridging
+  the gap with group-scale lenses.
+\newblock {\em Astrophys. J.}, 814:26, 2015.
+
+\bibitem{DuttonMaccio2014}
+Aaron~A. Dutton and Andrea~V. Macci\`o.
+\newblock Cold dark matter haloes in the {Planck} era: evolution of structural
+  parameters for {Einasto} and {NFW} profiles.
+\newblock {\em Mon. Not. Roy. Astron. Soc.}, 441:3359--3374, 2014.
+
+\bibitem{Li2018_RAR}
+Pengfei Li, Federico Lelli, Stacy~S. McGaugh, and James~M. Schombert.
+\newblock Fitting the radial acceleration relation to individual {SPARC}
+  galaxies.
+\newblock {\em Astron. Astrophys.}, 615:A3, 2018.
+
+\bibitem{Wolf2010}
+Joe Wolf, Gregory~D. Martinez, James~S. Bullock, Manoj Kaplinghat, Marla Geha,
+  Ricardo~R. Mu\~noz, Joshua~D. Simon, and Frank~F. Avedo.
+\newblock Accurate masses for dispersion-supported galaxies.
+\newblock {\em Mon. Not. Roy. Astron. Soc.}, 406:1220--1237, 2010.
+
+\bibitem{Nishikawa2020}
+Hiroya Nishikawa, Kimberly~K. Boddy, and Manoj Kaplinghat.
+\newblock Accelerated core collapse in tidally stripped self-interacting dark
+  matter halos.
+\newblock {\em Phys. Rev. D}, 101:063009, 2020.
+
+\bibitem{Sameie2020}
+Omid Sameie, Hai-Bo Yu, Laura~V. Sales, Mark Vogelsberger, and Jes\'us Zavala.
+\newblock Self-interacting dark matter subhalos in the {Milky Way}'s tides.
+\newblock {\em Phys. Rev. Lett.}, 124:141102, 2020.
+
+\end{thebibliography}

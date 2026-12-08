@@ -1,0 +1,538 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsfonts,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{geometry}
+\usepackage{hyperref}
+\usepackage{cite}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{longtable}
+\usepackage{adjustbox}
+\sloppy
+
+\geometry{margin=2.2cm}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black,
+  pdftitle={Charge-Balanced Asymmetric Self-Interacting Dark Matter in the KANON Framework: Microscopic Realization, Cosmology and Galactic Dynamics},
+  pdfauthor={Panagiotis Karmiris}
+}
+
+\newcommand{\Mpl}{M_{\mathrm{Pl}}}
+\newcommand{\Mstar}{M_*}
+\newcommand{\MHD}{M_{\mathrm{HD},D}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\Neff}{N_{\mathrm{eff}}}
+\newcommand{\dNeff}{\Delta N_{\mathrm{eff}}}
+\newcommand{\OmDM}{\Omega_{\mathrm{DM}}h^2}
+\newcommand{\OmSIDM}{\Omega_{\mathrm{SIDM}}h^2}
+\newcommand{\OmPeV}{\Omega_{\mathrm{PeV}}h^2}
+\newcommand{\fSIDM}{f_{\mathrm{SIDM}}}
+\newcommand{\fPeV}{f_{\mathrm{PeV}}}
+\newcommand{\kDAO}{k_{\mathrm{DAO}}}
+\newcommand{\sigT}{\sigma_T/m_D}
+\newcommand{\sigV}{\sigma_V/m_D}
+
+\title{\textbf{Charge-Balanced Asymmetric Self-Interacting Dark Matter in the KANON Framework: Microscopic Realization, Cosmology and Galactic Dynamics}\\[0.4em]
+\large\textit{(KANON Paper~III, Revision 1 --- Conditional Calibrated EFT Extension with Pre-Registered External Empirical Validation)}}
+
+\author{Panagiotis Karmiris\thanks{Independent Researcher, Greece. E-mail: \texttt{unbinder@msn.com}}}
+\date{December 8, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Building on the benchmark-independent higher-derivative quantum gravity--matter architecture of KANON Paper~I~\cite{Karmiris2026_Paper1} and the source-unified $\mathrm{Spin}(10)$ realization \textbf{KANON-ID1-S135-Z2-EQ} of Paper~II~\cite{Karmiris2026_Paper2} (publicly archived in release \texttt{v1.0.0}~\cite{Karmiris2026_KANON_v1}), we formulate, audit, and empirically test a two-component mixed dark-matter extension, \textbf{KANON-CB80}, combining $80\%$ charge-balanced asymmetric self-interacting dark matter ($\OmSIDM = 0.096$, $m_D = 30\,\mathrm{GeV}$, dark photon $m_V = 23.435159\,\mathrm{MeV}$, $\alpha_D = 0.0015623439$) with $20\%$ gravitationally produced PeV Majorana cold dark matter ($\OmPeV = 0.024$, $m_{\mathrm{PeV}} = 9.701\,\mathrm{PeV}$), alongside pre-registered comparison branches ($\mathrm{CDM}, \mathrm{CB75}, \mathrm{CB90}, \mathrm{CB100}$). We present \textbf{KANON-CB80} explicitly as a \emph{calibrated effective field theory (EFT) extension} rather than a radiatively natural ultraviolet completion.
+(1)~Microscopically, a gauged $\mathrm{U}(1)_D \times \mathbb{Z}_{10} \times \mathbb{Z}_2^{\mathrm{ex}}$ dark sector cancels all gauge and gravitational anomalies, forbids holomorphic scalar-parent mass terms $\Sigma_i\Sigma_j$ ($X \equiv 4 \pmod{10}$) and wrong-chirality conjugate Yukawas, and generates the symmetric-free charge-balanced asymmetry ($\eta_+ = \eta_- = 5.835\times 10^{-12}$) via coupled continuous scalaron--parent--CP--freezeout reheating ($g_{\mathrm{cog}} = 0.011661$, $\sin\phi_{\mathrm{CP}}=0.5$, residual hard washout $\sim 10^{-8}$, $\dNeff = +0.00411$, $\kDAO = 8.69\times 10^3\,h\,\mathrm{Mpc}^{-1}$). A dedicated radiative-stability audit (\texttt{CB7}) reconciles an archived factor-of-$2$ optical-theorem normalization overcount, corrects a non-covariant conjugate outer-product basis bug, and shows that a sector-dependent dark higher-derivative scale $\MHD = (1\text{--}2)\times 10^{14}\,\mathrm{GeV}$ with disjoint Besicovitch roots $(3.7,14.9)$ lowers the one-loop Yukawa off-diagonal sensitivity from $13528.5$ ($27056.95$ archived; phase-only lower bound $7002.86$) to $0.0558\text{--}0.223$, while leaving one-loop gravitational thresholds ($\sim 283\,M_1^2$) and $\mathrm{U}(1)_X\to\mathbb{Z}_{10}$ portal tuning ($\Lambda_{X12} \le 5.52\times 10^{-10}$ at $V_X = \Mstar$) unresolved (\texttt{PARTIAL\_YUKAWA\_SECTOR\_IMPROVEMENT\_WITH\_UNRESOLVED\_THRESHOLDS}).
+(2)~In native \textsc{CLASS}~v3.2.3 \textsc{ETHOS} ($20\%$ CDM, $80\%$ \texttt{idm\_dr}, derived $a_{\mathrm{idm\text{-}dr}} = 8.8949\times 10^{-6}\,\mathrm{Mpc}^{-1}$, $n=4$), all six limit and convergence checks pass ($<10^{-6}$ recovery). Live seven-dataset \textsc{Cobaya}~3.5.7 (\textsc{Planck18}+\textsc{BK18}+\textsc{DESI~DR2}+\textsc{Pantheon+}) likelihoods show that native \texttt{CB80} microphysics at Paper~II's $\OmDM = 0.118985$ improves on Paper~II ($\Delta\chi^2 = -0.4684$, $S_8 = 0.8204$), whereas holding the rounded exploratory relic target $\OmDM = 0.120000$ incurs $\Delta\chi^2 = +7.6906$ after $(H_0,\tau,A_{\mathrm{Planck}})$ refitting ($H_0 = 67.498$, driven by $+8.31$ from \textsc{DESI~DR2}), reduced to $+0.7128$ under finite conformal dressing ($p=0.80$, $\dNeff = +0.04886$).
+(3)~Using our certified two-component gravothermal solver ($N=112$ shells, $N=224$ convergence $<8.6\times 10^{-4}$, circular-action and Gnedin04 CDM contraction, gas strictly unscaled) under a locked SHA-256-stamped pre-registration (\texttt{e1d9fdb9...}) with zero retuning and honest separation of historical (Class~1) from external disjoint published catalogs (Class~2; no Class~3 blinded claims): \texttt{CB80} strongly improves historical SPARC-131 ($\Delta\chi^2_{\mathrm{data}} = -471.6$ in Protocol~A; $-1534.5$, 95\% CI $[-2716.6,-451.9]$ in Protocol~B), improves $12/17$ ($70.6\%$) disjoint LITTLE THINGS dwarfs (median $\Delta\chi^2 = -3.50$, median $\chi^2_{\mathrm{data}}: 12.06\to 6.92$, prior $-43.3$) yet yields raw sum $\Delta\chi^2_{\mathrm{data}} = +81.0$ because two deeply cored dwarfs (\texttt{DDO\_50}, \texttt{IC\_1613}) disfavor \texttt{CB80}'s $20\%$ CDM inner cusp relative to pure \texttt{CB100} ($500.3$), improves $26/44$ ($59.1\%$) disjoint GHASP massive spirals ($\Delta\chi^2_{\mathrm{data}} = -173.2$ on $42/44$ certified spirals; $2/44$ compact-bulge $\mathrm{Sa}$ solver failures yield $+1033.7$ unexcluded), matches Newman+2015 groups ($\chi^2 = 5.65$ vs.\ CDM $5.23$) and Newman+2013 cluster upper bounds ($\langle\beta_{\mathrm{DM}}\rangle = 1.061$ vs.\ CDM $1.084$, without explaining $\langle\beta_{\mathrm{DM}}\rangle_{\mathrm{obs}} = 0.518$ without baryonic feedback), and matches outer-halo Milky Way dSphs while underpredicting dense inner-halo dSphs (\texttt{Draco}, \texttt{Sculptor}, \texttt{Ursa Minor}) in the absence of tidal stripping and core collapse. Under the locked pre-registered criteria, the campaign returns the explicit disposition \textbf{\texttt{CONDITIONAL\_EFT\_WITH\_MIXED\_EMPIRICAL\_RESULTS}}.
+\end{abstract}
+
+\tableofcontents
+\clearpage
+
+% ==============================================================================
+\section{Introduction, Scope, and Relationship to Papers~I and~II}
+\label{sec:intro}
+% ==============================================================================
+
+KANON Paper~I~\cite{Karmiris2026_Paper1} established the benchmark-independent perturbative architecture of four-dimensional polynomial higher-derivative quantum gravity coupled to chiral gauge and matter sectors, built around weighted ultraviolet power counting, nonresonant Anselmi fakeon quantization~\cite{Anselmi2018_fakeons,Anselmi2021_diagrammar}, and exact chiral Batalin--Vilkovisky closure. KANON Paper~II~\cite{Karmiris2026_Paper2} realized this framework in the source-unified $\mathrm{Spin}(10)$ conditional matched benchmark \textbf{KANON-ID1-S135-Z2-EQ} ($\kappa = 1.35$, $\Mstar = 4.814815\times 10^{16}\,\mathrm{GeV}$), achieving a locally admissible radiative $G_{3221}$ vacuum, proton lifetime $\tau_p > 72\times$ Super-Kamiokande, Starobinsky inflation~\cite{Starobinsky1980}, seesaw leptogenesis, and live seven-dataset precision cosmology ($\chi^2_{\mathrm{data}} = 2973.5906$, $\Delta\mathrm{AIC}=+2.4623$ vs.\ $\Lambda\mathrm{CDM}_{6p}$), publicly archived in release \texttt{v1.0.0}~\cite{Karmiris2026_KANON_v1}. In Paper~II, dark matter consisted purely of collisionless gravitationally produced PeV Majorana fermions ($m_\chi = 16.58884\,\mathrm{PeV}$, $\OmDM = 0.118985$), and galactic-scale phenomenology was explicitly excluded and deferred to Paper~III.
+
+Collisionless cold dark matter (CDM) reproduces large-scale cosmological structure with extraordinary precision, yet persistent small-scale structural puzzles---most notably the diversity of galactic rotation curves across dwarf irregulars and high-surface-brightness spirals, the core--cusp contrast in low-surface-brightness dwarfs, and the wide density spread of Milky Way dwarf spheroidals---have motivated velocity-dependent self-interacting dark matter (SIDM)~\cite{SpergelSteinhardt2000,KaplinghatTulinYu2016,TulinYu2018,Ren2019}. Pure single-component SIDM with a light vector mediator, however, faces simultaneous constraints from early-universe dark radiation ($\dNeff$), dark acoustic oscillations (DAOs), residual symmetric annihilation, and dense inner halo profiles in compact galaxies and satellites.
+
+In this work (KANON Paper~III, Revision~1), we construct, microscopically audit, and empirically test a \emph{two-component mixed dark-matter extension}, \textbf{KANON-CB80}, combining $80\%$ charge-balanced asymmetric SIDM ($\OmSIDM = 0.096$) with $20\%$ of Paper~II's gravitationally produced PeV Majorana CDM ($\OmPeV = 0.024$), evaluated alongside four pre-registered comparison branches ($\mathrm{CDM}$ [$f=0$], $\mathrm{CB75}$ [$0.75$], $\mathrm{CB90}$ [$0.90$], and $\mathrm{CB100}$ [$1.00$]). Crucially, we preserve Papers~I and~II, all historical authorities, and GitHub/Zenodo release \texttt{v1.0.0}~\cite{Karmiris2026_KANON_v1} completely unmodified, and we state our epistemic posture without ambiguity:
+\begin{quote}
+\textbf{KANON-CB80 is presented strictly as a conditional calibrated effective field theory (EFT) extension, not an unconditional or radiatively natural ultraviolet completion.} Every calibrated microphysical parameter, unresolved UV threshold obstruction, numerical solver failure, negative control, and mixed empirical outcome is preserved and reported transparently.
+\end{quote}
+
+\paragraph{Computational Verification and AI-Assisted Methodology.}
+During the dark-sector model exploration, discrete-symmetry auditing, radiative-loop cross-checks, two-component gravothermal solver engineering, \textsc{CLASS}~\cite{Blas2011_CLASS}/\textsc{Cobaya}~\cite{TorradoLewis2021_Cobaya} cosmological workflows, and pre-registered external galactic catalog evaluation reported here, the author utilized generative artificial intelligence tools (OpenAI ChatGPT and Google Gemini reasoning and coding models) under continuous human direction. Every analytical formula, numerical integration, solver output, and statistical metric was subjected to deterministic recomputation, convergence verification ($N=56/112/224$), six cosmological limit checks, independent replay audits (\texttt{CB6} and \texttt{CB7}), and locked pre-registration checks prior to external catalog evaluation. Agreement between AI systems is never treated as independent peer review; formal disclosure appears in the Acknowledgements.
+
+% ==============================================================================
+\section{Microscopic Dark-Sector Action, Symmetry, and Anomaly Closure}
+\label{sec:action}
+% ==============================================================================
+
+To couple self-interacting dark matter consistently to the Jordan-frame matter action $S_{\mathrm{mat}}[g_J(g_E,\phi)]$ of Paper~II without perturbing $\mathrm{Spin}(10)$ gauge unification or proton stability, the dark sector is introduced strictly as a $\mathrm{Spin}(10)$-singlet extension charged under an abelian dark gauge symmetry $\mathrm{U}(1)_D$, an exact discrete remnant $\mathbb{Z}_{10}$ (originating from a high-scale $\mathrm{U}(1)_X \to \mathbb{Z}_{10}$ spontaneous breaking), and a flavor-exchange symmetry $\mathbb{Z}_2^{\mathrm{ex}}$.
+
+\subsection{Field Content and Exact Charge Assignments}
+The dark matter population consists of two heavy Dirac fermions $\psi_+ = (\psi_{+L}, \psi_{+R}^c)$ and $\psi_- = (\psi_{-L}, \psi_{-R}^c)$ of degenerate mass $m_D = 30.0\,\mathrm{GeV}$ carrying opposite $\mathrm{U}(1)_D$ charges $Q_D = +1$ and $Q_D = -1$, respectively. Equal cosmological asymmetries $\eta_+ = \eta_- \equiv \eta_D$ enforced by $\mathbb{Z}_2^{\mathrm{ex}}$ yield an electrically neutral dark plasma ($\langle Q_D \rangle = 0$, ``charge-balanced asymmetric dark matter''~\cite{PetrakiVolkas2013}) while suppressing symmetric annihilation after freeze-out. Long-range velocity-dependent self-scattering is mediated by the massive $\mathrm{U}(1)_D$ dark photon $V_\mu$ ($m_V = 23.435159\,\mathrm{MeV}$, $\alpha_D = g_D^2/(4\pi) = 0.0015623439$, Stueckelberg or dark-Higgs mass). To permit entropy drainage and CP-violating cogenesis without introducing visible-sector portals, the dark sector includes two heavy complex scalar parents $\Sigma_{1,2}$ ($M_1 = 2.0\times 10^{13}\,\mathrm{GeV}$, $M_2 = 2.1\times 10^{13}\,\mathrm{GeV}$), a light charged Dirac fermion $f = (f_L, f_R^c)$ ($Q_D = +1$), and a light neutral left-handed Weyl fermion $\nu_L$ ($Q_D = 0$). Table~\ref{tab:charges} summarizes the complete charge assignment.
+
+\begin{table}[ht]
+\centering
+\caption{Dark-sector chiral field content and exact $\mathrm{U}(1)_D \times \mathbb{Z}_{10} \times \mathbb{Z}_2^{\mathrm{ex}}$ quantum numbers. All fields are $\mathrm{Spin}(10)$ singlets. Anomaly sums vanish identically: $\sum Q_D = \sum Q_D^3 = \sum Q_D X = \sum Q_D^2 X = 0$.}
+\label{tab:charges}
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Field & Lorentz & $\mathrm{U}(1)_D$ ($Q_D$) & $\mathbb{Z}_{10}$ ($X$) & Role \\
+\midrule
+$\psi_{+L},\; \psi_{+R}^c$ & Weyl ($\times 2$) & $+1,\; -1$ & $+1,\; -1$ & Heavy DM flavor $+$ ($m_D = 30\,\mathrm{GeV}$) \\
+$\psi_{-L},\; \psi_{-R}^c$ & Weyl ($\times 2$) & $-1,\; +1$ & $+1,\; -1$ & Heavy DM flavor $-$ ($m_D = 30\,\mathrm{GeV}$) \\
+$f_L,\; f_R^c$ & Weyl ($\times 2$) & $+1,\; -1$ & $0,\; 0$ & Light charged dark radiation ($4$ dof) \\
+$\nu_L$ & Weyl & $0$ & $+1$ & Neutral dark radiation ($2$ dof) \\
+$\Sigma_{1,2}$ & Complex scalar ($\times 2$) & $0$ & $+2$ & Heavy CP-violating cogenesis parents \\
+$V_\mu$ & Vector & $0$ & $0$ & Dark photon mediator ($m_V = 23.435\,\mathrm{MeV}$) \\
+$\chi_{\mathrm{PeV}}$ & Majorana (Paper~II) & $0$ & $0$ & $20\%$ PeV CDM ($m_{\mathrm{PeV}} = 9.701\,\mathrm{PeV}$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Dynamic Operator Selection Rules: $\mathbb{Z}_{10}$ vs.\ Retired $\mathbb{Z}_4$}
+In an earlier $\mathbb{Z}_4$ assignment ($X(\Sigma_i)=2$), the holomorphic bilinear $\Sigma_i\Sigma_j$ carried $X = 4 \equiv 0 \pmod{4}$ and was symmetry-allowed, destabilizing the cogenesis parent phase structure, while unwanted conjugate Yukawa terms remained permitted. Upgrading to $\mathbb{Z}_{10}$ (dynamically verified in \texttt{p1a\_bounded\_microscopic\_audit.py} and \texttt{cb7\_minimal\_radiative\_stability\_repair.py}) yields exact operator selection:
+\begin{itemize}
+  \item \textbf{Allowed cogenesis Yukawas:} $\mathcal{L}_{\mathrm{cog}} = -\sum_{i=1,2}\!\left[\lambda_i\,\Sigma_i^\dagger (\psi_{+L}\psi_{-L}) + \frac{1}{2}\eta_i\,\Sigma_i^\dagger (\nu_L\nu_L) + \mathrm{h.c.}\right]$ carry $Q_D = 0$ and $X = -2 + 1 + 1 = 0 \pmod{10}$.
+  \item \textbf{Forbidden holomorphic scalar masses:} $\Sigma_i\Sigma_j$ carries $X = 4 \not\equiv 0 \pmod{10}$, and $\Sigma^4$ carries $X = 8 \not\equiv 0 \pmod{10}$, eliminating holomorphic mass-splitting operators at renormalizable level.
+  \item \textbf{Forbidden wrong-chirality conjugate Yukawas:} $\Sigma_i(\psi_{+L}\psi_{-L})$ carries $X = 4 \not\equiv 0 \pmod{10}$, preventing tree-level washout and unwanted conjugate interference.
+  \item \textbf{Preserved light-fermion caveat:} Both $m_f f_L f_R^c$ and any Dirac partner $m_\nu \nu_L\nu_R^c$ carry $Q_D=0$, $X=0\pmod{10}$. Keeping $f$ and $\nu_L$ effectively massless ($\ll \mathrm{eV}$) therefore relies on technical naturalness (restored chiral symmetry at $m_f = m_\nu = 0$) rather than an automatic $\mathbb{Z}_{10}$ ban.
+\end{itemize}
+
+% ==============================================================================
+\section{Charge-Balanced CP-Violating Cogenesis and Optical-Theorem Reconciliation}
+\label{sec:cogenesis}
+% ==============================================================================
+
+The heavy scalar parents $\Sigma_{1,2}$ are populated non-thermally during Starobinsky scalaron ($\phi$) decay via the Jordan-frame conformal coupling and decay out of equilibrium into $\psi_{+L}\psi_{-L}$ and $\nu_L\nu_L$. Interference between tree-level decays and one-loop self-energy mixing generates equal asymmetries in $\psi_+$ and $\psi_-$, with the tree-level left-Weyl decay widths given by
+\begin{equation}
+  \Gamma(\Sigma_i \to \psi_+\psi_-) = \frac{|\lambda_i|^2}{16\pi} M_i, \qquad
+  \Gamma(\Sigma_i \to \nu_L\nu_L) = \frac{|\eta_i|^2}{32\pi} M_i,
+  \label{eq:widths}
+\end{equation}
+where the factor $1/2$ in $\Gamma(\Sigma_i \to \nu_L\nu_L)$ reflects identical Majorana-type Weyl final states.
+
+\subsection{Reconciliation of Archived CB6C Normalization and Covariant Basis Transform}
+An independent audit (\texttt{CB7}) identified two technical inconsistencies in the earlier archived \texttt{CB6C} radiative-loop diagnostic that we reconcile explicitly here from the native left-Weyl action:
+\begin{enumerate}
+  \item \textbf{Factor-of-$2$ Optical-Theorem Normalization:} Evaluating the one-loop scalar self-energy $\Pi_{ij}(p^2)$ directly from the left-Weyl Yukawa Lagrangian yields
+  \begin{equation}
+    \Pi_{\mathrm{native}}(p^2) = -\frac{\MHD^2}{8\pi^2}\, B\!\left(-\frac{p^2}{\MHD^2} - i0^+\right) H, \qquad
+    H \equiv \lambda\lambda^\dagger + \frac{1}{2}\eta\eta^\dagger,
+    \label{eq:pi_native}
+  \end{equation}
+  where $B(z)$ is the dimensionless higher-derivative fermion bubble integral normalized so that $\mathrm{Im}\,B(-M_i^2/\MHD^2 - i0^+) = -\frac{\pi}{2}(M_i^2/\MHD^2)$ below the fakeon threshold. By Cutkosky's theorem, $-\mathrm{Im}\,\Pi_{\mathrm{native},ii}(M_i^2)/M_i = \frac{1}{16\pi}(|\lambda_i|^2 + \frac{1}{2}|\eta_i|^2)M_i = \Gamma_{\mathrm{tot}}(\Sigma_i)$, yielding an exact optical-cut ratio of $1.0000000000$. The archived \texttt{CB6C} loop prefactor $-L^2/(4\pi^2)$ overcounted the absorptive width by exactly a factor of $2.0$ relative to Eq.~\eqref{eq:widths}.
+  \item \textbf{Covariant Basis Transformation:} Under a unitary redefinition $\Sigma \to U\Sigma$, the Yukawa column vectors transform as $\lambda \to U^\dagger\lambda$, $\eta \to U^\dagger\eta$, so $H = \lambda\lambda^\dagger + \frac{1}{2}\eta\eta^\dagger$ transforms covariantly as $H \to U^\dagger H U$ (verified to machine precision $5.57\times 10^{-20}$, with basis-invariant CP trace residual $3.55\times 10^{-15}$). The archived \texttt{CB6C} diagnostic erroneously constructed the conjugate outer product $\lambda^*\lambda^T$, introducing a basis-transformation residual of $0.3596$.
+\end{enumerate}
+Crucially, correcting both items leaves \texttt{CB6A}'s decay widths, \texttt{CB6B}'s continuous reheating history, and \texttt{CB6D}'s halo dynamics completely unchanged, while halving the Yukawa radiative-tuning number at fixed regulator scale from $27056.95$ to $13528.48$.
+
+% ==============================================================================
+\section{Continuous Reheating, Relic Abundance, $\Delta N_{\mathrm{eff}}$, and DAO Scale}
+\label{sec:reheating}
+% ==============================================================================
+
+Integrating one unified Boltzmann system for the Starobinsky scalaron $\phi$, SM radiation $\rho_{\mathrm{SM}}$, heavy scalar parents $\Sigma_{1,2}$, dark-sector radiation $\rho_D$, CP asymmetry $n_{\Delta}$, and symmetric $\psi_\pm$ annihilation (\texttt{CB6B} authority, cross-checked in \texttt{p1a} and \texttt{cb7}) eliminates the instantaneous-reheating maximum-temperature discrepancy ($T_{\max} > T_{\mathrm{RH}}$). At the frozen \textbf{KANON-CB80} cogenesis benchmark ($g_{\mathrm{cog}} = 0.01166104$, $\sin\phi_{\mathrm{CP}} = 0.50$, $M_1 = 2.0\times 10^{13}\,\mathrm{GeV}$, $M_2 = 2.1\times 10^{13}\,\mathrm{GeV}$, conformal dressing parameter $p = 1.00$), the common ODE yields:
+\begin{itemize}
+  \item \textbf{Charge-balanced SIDM relic density:} $\eta_+ = \eta_- = 5.835\times 10^{-12}$, giving $\OmSIDM = 0.096000$ ($80\%$ of $\OmDM = 0.120000$) with negligible residual hard inverse-decay washout ($\tau_{\mathrm{ID}} = 4.4\times 10^{-8}$, fractional washout $1.1\times 10^{-8}$) and strongly suppressed symmetric minority fraction ($r_{\mathrm{min}} = 2.33\times 10^{-4}$).
+  \item \textbf{PeV Majorana CDM relic density:} Gravitational production from Paper~II's Starobinsky reheating with calibrated mass $m_{\mathrm{PeV}} = 9.701083\,\mathrm{PeV}$ yields $\OmPeV = 0.024000$ ($20\%$ of $\OmDM$).
+  \item \textbf{Dark radiation ($\dNeff$) and temperature ratio:} Reheating establishes $\xi_{\mathrm{RH}} = T_D/T_{\mathrm{SM}} = 0.257993$ at $T_{\mathrm{RH}}$, diluting after SM entropy release ($g_{*S}: 106.75 \to 3.909$) to $\xi_{\mathrm{idr},0} = (T_f/T_\gamma)_0 = 0.134359$. The four fermionic degrees of freedom of the charged Dirac $f$ contribute $\dNeff^{(f)} = 0.002511$ and the neutral Weyl $\nu_L$ contributes $\dNeff^{(\nu)} = 0.001601$, totaling $\dNeff = +0.004112$ ($N_{\mathrm{eff}} = 3.04812$), far below Planck and CMB-S4 bounds. A finite conformal dressing stress-test control at $p = 0.80$ yields $\dNeff = +0.04886$ ($\xi_{\mathrm{idr},0} = 0.2797$).
+  \item \textbf{Kinetic decoupling and DAO scale:} Massive-vector $t$-channel scattering between $30\,\mathrm{GeV}$ $\psi_\pm$ and massless $f$ decouples early ($T_{\mathrm{kd}}^{\mathrm{vis}} \gg \mathrm{keV}$), placing the dark acoustic oscillation cutoff at $\kDAO = 8685.1\,h\,\mathrm{Mpc}^{-1}$ (far above linear CMB and Lyman-$\alpha$ scales).
+\end{itemize}
+Table~\ref{tab:branches} records all five pre-registered dark-matter fraction branches frozen prior to galactic evaluation.
+
+\begin{table}[ht]
+\centering
+\caption{Frozen microscopic parameters across the five pre-registered dark-matter comparison branches (common SIDM microphysics $m_D = 30.0\,\mathrm{GeV}$, $m_V = 23.435159\,\mathrm{MeV}$, $\alpha_D = 0.0015623439$, $C_{\mathrm{cond}} = 0.50$, $\OmDM = 0.120000$).}
+\label{tab:branches}
+\small
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Branch & $\fSIDM$ & $\fPeV$ & $\OmSIDM$ & $\OmPeV$ & $\sin\phi_{\mathrm{CP}}$ & $m_{\mathrm{PeV}}$ [PeV] \\
+\midrule
+$\mathrm{CDM}$ & $0.00$ & $1.00$ & $0.000$ & $0.120$ & --- & $16.589$ (Paper~II ref.) \\
+$\mathrm{CB75}$ & $0.75$ & $0.25$ & $0.090$ & $0.030$ & $0.4687$ & $10.450$ \\
+\textbf{$\mathrm{CB80}$ (primary)} & $\mathbf{0.80}$ & $\mathbf{0.20}$ & $\mathbf{0.096}$ & $\mathbf{0.024}$ & $\mathbf{0.5000}$ & $\mathbf{9.701}$ \\
+$\mathrm{CB90}$ & $0.90$ & $0.10$ & $0.108$ & $0.012$ & $0.5625$ & $7.700$ \\
+$\mathrm{CB100}$ & $1.00$ & $0.00$ & $0.120$ & $0.000$ & $0.6250$ & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==============================================================================
+\section{Radiative Stability Analysis and Minimal Native Scale Repair (\texttt{CB7})}
+\label{sec:cb7}
+% ==============================================================================
+
+A central theoretical obstruction uncovered in \texttt{CB6C} is the radiative naturalness of the heavy scalar parent mass matrix $M_\Sigma^2$: if the dark fermions share Paper~II's GUT-scale regulator $\Mstar = 4.8148\times 10^{16}\,\mathrm{GeV}$, the one-loop Yukawa self-energy generates an off-diagonal splitting sensitivity $T_\Sigma = |\delta M_{12}^2|/(M_2^2 - M_1^2) = 27056.95$ (archived \texttt{CB6C} normalization; $13528.48$ under the reconciled left-Weyl normalization of Eq.~\eqref{eq:pi_native}), with a strict phase-only lower bound of $7002.86$ ($3501.43$ reconciled) at fixed parent masses and target asymmetry.
+
+In the bounded \texttt{CB7} investigation (\texttt{CB7\_MINIMAL\_RADIATIVE\_STABILITY\_REPAIR.json}), we tested whether assigning a sector-dependent higher-derivative regulator scale $\MHD \in \{1, 2, 3, 10\}\times 10^{14}\,\mathrm{GeV}$ to the $\mathrm{Spin}(10)$-singlet dark sector---equipped with brand-new pairwise Besicovitch-independent rational roots strictly disjoint from Stage~A and from diagnostic roots $(4.1,13.7)$:
+\begin{equation}
+  Q_2^{\mathrm{ferm}} = (3.7,\, 14.9), \quad
+  Q_3^{\mathrm{U(1)}_D} = (2.9,\, 8.3,\, 19.7), \quad
+  Q_2^{\Sigma} = (4.3,\, 16.3), \quad
+  Q_2^{\Phi_X} = (5.3,\, 17.9),
+\end{equation}
+with exact abelian Ward identity residual $0$---resolves the radiative obstruction. Direct 4D Euclidean quadrature agrees with the finite-momentum Feynman-parameter bubble to $3.55\times 10^{-15}$ (and $1.07\times 10^{-14}$ on $(4.1,13.7)$). Table~\ref{tab:cb7} summarizes the \texttt{CB7} scale scan and threshold audit.
+
+\begin{table}[ht]
+\centering
+\caption{Bounded \texttt{CB7} radiative stability scan for certified disjoint dark fermion roots $(3.7,14.9)$ under the reconciled left-Weyl optical-theorem normalization Eq.~\eqref{eq:pi_native}, alongside unresolved non-Yukawa thresholds.}
+\label{tab:cb7}
+\small
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+$\MHD$ [GeV] & $M_{\mathrm{fk},1}/M_\phi$ & $|\delta M_{12}^2|/\Delta M^2$ & $|\delta M_{11}^2|/M_1^2$ & $\mathrm{CP}_{\mathrm{corr}}/\mathrm{CP}_0$ ($-/+$) & Yukawa Natural? \\
+\midrule
+$1.0\times 10^{14}$ & $5.49$ & $0.05583$ & $0.003653$ & $0.9985 / 0.9999$ & Yes ($<1$) \\
+$2.0\times 10^{14}$ & $10.99$ & $0.22334$ & $0.014611$ & $0.9938 / 0.9995$ & Yes ($<1$) \\
+$3.0\times 10^{14}$ & $16.48$ & $0.50252$ & $0.032874$ & $0.9860 / 0.9988$ & Borderline \\
+$1.0\times 10^{15}$ & $54.94$ & $5.5836$ & $0.36527$ & $0.8442 / 0.9869$ & No ($>1$) \\
+\midrule
+\multicolumn{6}{@{}p{14.2cm}@{}}{\footnotesize \textbf{Unresolved non-Yukawa thresholds (persist at $\MHD = 10^{14}\,\mathrm{GeV}$):} (a) One-loop gravitational diagonal threshold at fixed Paper~II $\Mstar$: $\delta M_{\mathrm{grav}}^2/M_1^2 \approx 283.4$; (b) $\mathrm{U}(1)_X \to \mathbb{Z}_{10}$ portal $\Lambda_{X12}\Sigma_1^\dagger\Sigma_2|\Phi_X|^2$ ($X \equiv 0 \pmod{10}$) requires $|\Lambda_{X12}| \le 5.52\times 10^{-10}$ at $V_X = \Mstar$ ($1.28\times 10^{-4}$ at $V_X = 10^{14}\,\mathrm{GeV}$; lowering to $10^{13}\,\mathrm{GeV}$ opens extra scalaron decays into $\Phi_X/Z_X$); (c) dark-sector loop shifts to gravitational counterterms $(C_0, C_1)$ are $\mathcal{O}(10^{-5})$.} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At $\MHD = (1\text{--}2)\times 10^{14}\,\mathrm{GeV}$, the first dark fermion fakeon sits well above the Starobinsky scalaron ($M_{\mathrm{fk},1}/M_\phi = 5.49\text{--}10.99$), the Yukawa off-diagonal sensitivity drops below unity ($0.0558\text{--}0.223$), and the static corrected CP source retains $99.4\text{--}99.99\%$ of the original production amplitude. Nevertheless, the gravitational diagonal threshold ($\sim 283\,M_1^2$) and the $\mathbb{Z}_{10}$-allowed symmetry-breaking portal $\Sigma_1^\dagger\Sigma_2|\Phi_X|^2$ ($\Lambda_{X12} \le 5.52\times 10^{-10}$ at $V_X = \Mstar$) remain unresolved without further UV structure. Consequently, \texttt{CB7} returns the definite verdict \textbf{\texttt{PARTIAL\_YUKAWA\_SECTOR\_IMPROVEMENT\_WITH\_UNRESOLVED\_THRESHOLDS}}, and \textbf{KANON-CB80} retains its honest status as a calibrated EFT.
+
+% ==============================================================================
+\section{Velocity-Dependent Scattering and Non-Perturbative Transport Moments}
+\label{sec:scattering}
+% ==============================================================================
+
+In the charge-balanced dark plasma ($\psi_+$ and $\psi_-$ with equal abundances), identical-charge ($\psi_\pm\psi_\pm$) scattering proceeds via a repulsive Yukawa potential $V_+(r) = +\alpha_D e^{-m_V r}/r$ while opposite-charge ($\psi_+\psi_-$) scattering experiences an attractive Yukawa potential $V_-(r) = -\alpha_D e^{-m_V r}/r$ (both spin-averaged with identical-particle interference for $\psi_\pm\psi_\pm$). At the frozen benchmark ($m_D = 30.0\,\mathrm{GeV}$, $m_V = 23.435159\,\mathrm{MeV}$, $\alpha_D = 0.0015623439$), the dimensionless couplings are $\alpha_D m_D / m_V = 2.000$ (placing the system in the non-perturbative resonant/classical transition regime where the Born approximation fails by an order of magnitude).
+
+We compute exact partial-wave phase shifts $\delta_\ell(v_{\mathrm{rel}})$ by integrating the radial Schr\"odinger equation with a dense $80$-point Numerov grid across $v_{\mathrm{rel}} \in [3, 6000]\,\mathrm{km\,s}^{-1}$ (cached in \texttt{cb6d\_dense\_transport\_cache.npz}), obtaining both the momentum-transfer cross section $\sigma_T(v_{\mathrm{rel}})$ and the viscosity cross section $\sigma_V(v_{\mathrm{rel}})$~\cite{TulinYu2018}. The charge-balanced thermal transport moments entering the gravothermal heat flux are then integrated over Maxwell--Boltzmann pair velocities for $100$ values of the 1D velocity dispersion $\sigma_{1D}$:
+\begin{equation}
+  \sigma_{\mathrm{LMFP}}(\sigma_{1D}) = \frac{\langle \sigma_V v_{\mathrm{rel}}^5 \rangle}{24\,\sqrt{\pi}\,\sigma_{1D}^5}, \qquad
+  \sigma_{\mathrm{SMFP}}(\sigma_{1D}) = \frac{\langle \sigma_V v_{\mathrm{rel}}^3 \rangle}{8\,\sqrt{\pi}\,\sigma_{1D}^3},
+  \label{eq:transport_moments}
+\end{equation}
+yielding $\sigV \sim 2\text{--}4\,\mathrm{cm}^2\,\mathrm{g}^{-1}$ at dwarf-galaxy velocities ($v \sim 30\text{--}60\,\mathrm{km\,s}^{-1}$), $\sim 0.3\text{--}0.8\,\mathrm{cm}^2\,\mathrm{g}^{-1}$ at massive spiral scales ($v \sim 150\text{--}250\,\mathrm{km\,s}^{-1}$), and $\lesssim 0.01\,\mathrm{cm}^2\,\mathrm{g}^{-1}$ at cluster velocities ($v \sim 1000\text{--}1500\,\mathrm{km\,s}^{-1}$).
+
+% ==============================================================================
+\section{Coupled Two-Component Gravothermal Halo Solver and Numerical Certification}
+\label{sec:solver}
+% ==============================================================================
+
+Every galactic, dwarf-spheroidal, group, and cluster dark-matter profile in this study is evolved dynamically for $t_{\mathrm{age}} = 10.0\,\mathrm{Gyr}$ using the certified \texttt{CB6D} coupled two-component Lagrangian gravothermal fluid solver~\cite{Balberg2002,Outmezguine2023}. The total enclosed mass splits into the interacting component ($\fSIDM$, evolving via conductive heat transport with calibrated coefficient $C_{\mathrm{cond}} = 0.50$ and hydrostatic readjustment), the collisionless PeV CDM component ($\fPeV = 1 - \fSIDM$), and the static observed baryonic potential $M_{\mathrm{bar}}(r) = r V_{\mathrm{bar}}^2(r)/G$.
+
+To quantify sensitivity to collisionless dark-matter adiabatic contraction, every primary dataset is evaluated under \emph{both}:
+\begin{enumerate}
+  \item \textbf{Circular-action adiabatic response (\texttt{CB80\_circ}):} preserving $r M_{\mathrm{tot}}(r) = r_i M_{\mathrm{tot},i}(r_i)$ shell by shell for the $\fPeV$ collisionless component;
+  \item \textbf{Gnedin et al.~(2004) modified contraction (\texttt{CB80\_Gnedin04}):} replacing $r$ by the orbit-averaged radius $\bar{r} = A_0 (r/r_{200})^{w}$ ($A_0 = 0.85$, $w = 0.80$)~\cite{Gnedin2004}.
+\end{enumerate}
+
+\paragraph{Fail-Closed Certification and Resolution Convergence.}
+Every halo integration uses $N = 112$ logarithmic radial shells and $\Delta t_{\mathrm{factor}} = 0.5$ and is accepted as numerically certified only if $\mathrm{status} == 0$, $|t_{\mathrm{reached}} - 10.0|/10.0 < 10^{-6}$, all densities and enclosed masses are strictly positive, hydrostatic equilibrium residual $< 10^{-4}$, and relative total energy error $|\Delta E/E| < 10^{-3}$. No failed object is silently dropped; every failure is counted and reported. An independent $N = 224$ convergence audit on $10$ representative SPARC galaxies and $10$ external LITTLE THINGS + GHASP galaxies confirms $20/20$ $\mathrm{status} = 0$, maximum relative circular-velocity shift $\max |\Delta V/V| = 8.53\times 10^{-4}$ (SPARC) and $8.04\times 10^{-4}$ (external), and $\max |\Delta E/E|_{224} \le 3.0\times 10^{-5}$.
+
+% ==============================================================================
+\section{Native Mixed Dark Matter Cosmology (\textsc{CLASS} \textsc{ETHOS} + Live \textsc{Cobaya})}
+\label{sec:cosmology}
+% ==============================================================================
+
+Rather than reusing Paper~II's pure-CDM cosmological likelihood ($\chi^2 = 2973.5906$), we implement \textbf{KANON-CB80} natively in \textsc{CLASS}~v3.2.3~\cite{Blas2011_CLASS} using its \textsc{ETHOS} interacting dark matter--dark radiation (\texttt{idm\_dr}) module~\cite{CyrRacine2016_ETHOS,Archidiacono2019_ETHOS}:
+\begin{itemize}
+  \item $20\%$ collisionless PeV CDM (\texttt{omega\_cdm} $= 0.024000$);
+  \item $80\%$ interacting DM (\texttt{omega\_idm} $= 0.096000$, $m_{\mathrm{idm}} = 30\,\mathrm{GeV}$);
+  \item Charged Dirac dark radiation $f$ (\texttt{stat\_f\_idr} $= 1.75$, $\xi_{\mathrm{idr},0} = 0.134359 \implies \dNeff^{(f)} = 0.002511$, tested under both \texttt{free\_streaming} and \texttt{fluid} \texttt{idr\_nature});
+  \item Neutral free-streaming Weyl $\nu_L$ ($\dNeff^{(\nu)} = 0.001601$ added to \texttt{N\_ur}) alongside Paper~II's exact three-generation normal-ordering SM neutrino masses ($0.002500, 0.008969, 0.050202\,\mathrm{eV}$);
+  \item Microscopically derived massive-vector $t$-channel scattering parameter $a_{\mathrm{idm\text{-}dr}} = 8.8949\times 10^{-6}\,\mathrm{Mpc}^{-1}$ with temperature index $n_{\mathrm{index}} = 4$ (matching $\Gamma_{\mathrm{mom}} \propto T_D^6$ identically in \textsc{CLASS}'s \texttt{dmu\_idm\_dr} normalization).
+\end{itemize}
+
+\subsection{Six Limit and Convergence Validations (6/6 PASS)}
+Direct \textsc{CLASS}~v3.2.3 validation (\texttt{P4\_NATIVE\_MIXED\_DM\_COSMOLOGY.json}) passes all six tests:
+(1)~\emph{CDM recovery} ($\fSIDM = 10^{-6}$, $\xi_{\mathrm{idr}} = 10^{-4}$, $a_{\mathrm{idm\text{-}dr}} = 0$): $|\Delta\sigma_8/\sigma_8| = 3.06\times 10^{-8}$, $\max|\Delta C_\ell^{TT}/C_\ell^{TT}| = 1.51\times 10^{-5}$;
+(2)~\emph{Zero-dark-radiation limit} (full $80/20$ split at $\xi_{\mathrm{idr}} = 10^{-4}$): $|\Delta\sigma_8/\sigma_8| = 4.78\times 10^{-7}$;
+(3)~\emph{Vanishing interaction limit} ($a_{\mathrm{idm\text{-}dr}} = 0$ vs.\ \texttt{CB80}): isolates pure $\dNeff$ shift cleanly;
+(4)~\emph{Tight-coupling DAO stress test}: boosting $a_{\mathrm{idm\text{-}dr}} \to 10^6\,\mathrm{Mpc}^{-1}$ ($n=4$) suppresses $P(k=10\,\mathrm{Mpc}^{-1})/P_{\mathrm{CDM}} = 0.5270$, whereas physical \texttt{CB80} ($a_{\mathrm{idm\text{-}dr}} = 8.89\times 10^{-6}\,\mathrm{Mpc}^{-1}$) yields $P(k=10\,\mathrm{Mpc}^{-1})/P_{\mathrm{CDM}} = 0.9992$;
+(5)~\emph{High-precision convergence} (\texttt{tol\_perturbations\_integration} $= 10^{-6}$, \texttt{tol\_background} $= 10^{-8}$): $|\Delta\sigma_8/\sigma_8| = 3.80\times 10^{-8}$;
+(6)~\emph{Background conservation}: $|\sum\Omega_i(z=0) - 1| < 10^{-4}$ and $N_{\mathrm{eff}} = 3.04812$ (vs.\ Paper~II $3.04400$).
+
+\subsection{Live Seven-Dataset \textsc{Cobaya}~3.5.7 Likelihood Comparison}
+We evaluate live seven-dataset likelihoods (\textsc{Planck}~2018 low-$\ell$ $TT$/$EE$, high-$\ell$ \texttt{plik} $TTTEEE$, CMB lensing~\cite{Planck2018_Params}, \textsc{BICEP/Keck}~2018~\cite{BICEPKeck2021}, \textsc{DESI~DR2} BAO~\cite{DESI2025_DR2}, and \textsc{Pantheon+}~\cite{Brout2022_PantheonPlus}) via \textsc{Cobaya}~3.5.7~\cite{TorradoLewis2021_Cobaya}. Because \textsc{CLASS}~v3.2.3 segfaults in \texttt{perturbations\_sources} when \texttt{idm\_dr} and tensor modes (\texttt{modes='s,t'}) are enabled simultaneously, all six scalar/lensing/BAO/SN likelihoods are evaluated with native \textsc{CLASS} \textsc{ETHOS} (\texttt{modes='s'}, \texttt{non linear='hmcode'}), while \textsc{BICEP/Keck}~2018 (and tensor-inclusive low-$\ell$ $TT$) is evaluated at the identical $(H_0,\omega_b,\OmDM,N_{\mathrm{ur}}+\dNeff,A_s,n_s,r,\tau)$ with \texttt{modes='s,t'}; scalar lensing $C_\ell^{BB}$ parity between native \textsc{ETHOS} and matched-$\dNeff$ is verified to $5.37\times 10^{-5}$. All ``refit'' rows in Table~\ref{tab:cosmo} represent a \emph{partial three-parameter profile} over $(H_0, \tau_{\mathrm{reio}}, A_{\mathrm{Planck}})$ holding Paper~II's inflationary $(A_s, n_s, r)$, $\omega_b$, and \textsc{BK18} foreground nuisances frozen, rather than an unconstrained full-parameter MCMC refit. Table~\ref{tab:cosmo} reports the exact results.
+
+\begin{table}[ht]
+\centering
+\caption{Live seven-dataset \textsc{Cobaya}~3.5.7 + native \textsc{CLASS}~v3.2.3 \textsc{ETHOS} likelihood comparison (holding inflationary $(A_s,n_s,r)$ and $\omega_b$ frozen to Paper~II). The split evaluator reproduces Paper~II's reference ($2973.59$) within $0.25$ (constant $A_{\mathrm{Planck}}$ offset on \texttt{lowl.TT}, canceling identically in $\Delta\chi^2$).}
+\label{tab:cosmo}
+\begin{adjustbox}{max width=\textwidth}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Scenario & $\OmDM$ & $\dNeff$ & $H_0$ & $S_8$ & $\chi^2_{\mathrm{data}}$ & $\Delta\chi^2_{\mathrm{vs\,P2}}$ & Key Driver (\textsc{DESI~DR2} / \textsc{Planck}) \\
+\midrule
+Paper~II (\texttt{S135-Z2-EQ} ref.) & $0.118985$ & $0.00000$ & $67.834$ & $0.8207$ & $2973.84$ & $0.00$ & Baseline (\texttt{DESI}: $18.03$, \texttt{plik}: $586.99$) \\
+\textbf{\texttt{CB80} matched $\OmDM$ ($p=1$)} & $\mathbf{0.118985}$ & $\mathbf{+0.00411}$ & $\mathbf{67.834}$ & $\mathbf{0.8204}$ & $\mathbf{2973.37}$ & $\mathbf{-0.47}$ & \textbf{Pure ETHOS improves (\texttt{plik}: $-0.73$, \texttt{DESI}: $+0.26$)} \\
+\texttt{CB80} forward ($p=1$, free-str.) & $0.120000$ & $+0.00411$ & $67.834$ & $0.8279$ & $2997.67$ & $+23.83$ & Fixed $H_0$ shifts $\theta_*$ at $+0.85\%$ $\OmDM$ \\
+\texttt{CB80} forward ($p=1$, fluid DR) & $0.120000$ & $+0.00411$ & $67.834$ & $0.8279$ & $2997.00$ & $+23.16$ & Tiny DR shear sensitivity ($-0.67$) \\
+\textbf{\texttt{CB80} refit ($p=1$, free-str.)} & $\mathbf{0.120000}$ & $\mathbf{+0.00411}$ & $\mathbf{67.498}$ & $\mathbf{0.8310}$ & $\mathbf{2981.53}$ & $\mathbf{+7.69}$ & \textbf{\texttt{DESI~DR2} $+8.31$ (higher $\Omega_m$); other 6 datasets $-0.62$} \\
+\texttt{CB80} refit ($p=0.80$ control) & $0.120000$ & $+0.04886$ & $67.954$ & $0.8239$ & $2974.56$ & $+0.71$ & Extra $\dNeff$ restores $H_0$ (\texttt{DESI}: $+2.03$, \texttt{plik}: $-1.00$) \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+This live evaluation reveals a clean physical decomposition that reusing Paper~II's $\chi^2$ would have concealed:
+(i)~The microscopic \texttt{CB80} mixed-DM \textsc{ETHOS} physics itself (at Paper~II's $\OmDM = 0.118985$) slightly \emph{improves} the seven-dataset fit ($\Delta\chi^2 = -0.47$, $S_8 = 0.8204$).
+(ii)~Freezing the rounded exploratory Paper~III relic target $\OmDM = 0.120000$ ($+0.85\%$ above Paper~II) shifts $H_0 \to 67.498\,\mathrm{km\,s}^{-1}\,\mathrm{Mpc}^{-1}$ and incurs $\Delta\chi^2 = +7.69$ vs.\ Paper~II ($+10.40$ vs.\ $\Lambda\mathrm{CDM}_{6p}$), of which $+8.31$ comes solely from \textsc{DESI~DR2} BAO's preference for lower $\Omega_m$ (while the other six datasets improve by $-0.62$).
+(iii)~Finite conformal dressing ($p=0.80$, $\dNeff = +0.04886$) lifts $H_0 \to 67.954$ and reduces the penalty at $\OmDM = 0.120000$ to $\Delta\chi^2 = +0.71$. Joint Paper~I+II+III gravity--matter threshold rematching (accounting for $\mathcal{O}(10^{-5})$ dark-sector shifts to $C_0, C_1$) remains an explicitly documented obligation.
+
+% ==============================================================================
+\section{Historical Exposure Audit and Locked Pre-Registration}
+\label{sec:prereg}
+% ==============================================================================
+
+Before evaluating any external astrophysical dataset, we conducted an exhaustive historical exposure audit across both the KANON archive and earlier pre-KANON repositories, deduplicated all external catalogs by galaxy name, NGC/UGC alias, and sky coordinates, and cryptographically locked \texttt{PAPER3\_PREREGISTRATION.json} (SHA-256: \texttt{e1d9fdb99cedb1a5fed33db0d1c37eded7f5158e751625fcd61f807522b18aa4}). For full transparency of the lock history, \texttt{PAPER3\_PREREGISTRATION.json} was re-locked once during Phase~2 prior to final Class~2 evaluation solely to repair three raw VizieR catalog unit/parsing defects (LITTLE THINGS dimensionless $R/R_{0.3}$ and $V/V_{0.3}$ scaling, GHASP duplicate approaching/receding radial rows, and Korsaga et al.~2019 $10^8\,L_\odot$ luminosity units), with zero modifications to frozen microphysics, branch selection, or pre-registered acceptance thresholds. We enforce a strict three-class dataset taxonomy without manufacturing ``blind'' status for public catalogs:
+\begin{itemize}
+  \item \textbf{Class~1 (Historical Calibration / Regression):} SPARC ($175$ total / $131$ quality disk galaxies~\cite{Lelli2016_SPARC}), SLACS lenses, Milky Way dSphs $\{\mathrm{Draco, Sculptor, Carina, Fornax}\}$, and pre-KANON/K17 clusters (including \texttt{A383} and \texttt{A2390}).
+  \item \textbf{Class~2 (External Validation, Zero Known Prior Fitting):}
+  (a)~$17$ disjoint LITTLE THINGS dwarf irregulars~\cite{Oh2015_LITTLETHINGS} (VizieR \texttt{J/AJ/149/180}; $3$ SPARC overlaps \texttt{DDO\_154}, \texttt{DDO\_168}, \texttt{NGC\_2366} excluded);
+  (b)~$44$ disjoint GHASP massive spirals ($V_{\max}\ge 80\,\mathrm{km\,s}^{-1}$, $30^\circ \le i \le 80^\circ$, $N\ge 8$; Epinat et al.~2008~\cite{Epinat2008_GHASP} + Korsaga et al.~2019~\cite{Korsaga2019_GHASP}; $4$ SPARC/NGC aliases excluded);
+  (c)~$8$ disjoint Milky Way dSphs (\texttt{Ursa Minor}, \texttt{Sextans}, \texttt{Leo I}, \texttt{Leo II}, \texttt{Canes Venatici I}, \texttt{Ursa Major I}, \texttt{Bo\"otes I}, \texttt{Hercules}; McConnachie~2012~\cite{McConnachie2012} + Battaglia et al.~2022 Gaia eDR3 orbits~\cite{Battaglia2022_Gaia});
+  (d)~$5$ disjoint Newman et al.~(2013) relaxed massive clusters (\texttt{MS2137}, \texttt{A963}, \texttt{A611}, \texttt{A2537}, \texttt{A2667}~\cite{Newman2013_II}; \texttt{A383} and \texttt{A2390} separated as Class~1);
+  (e)~$10$ disjoint Newman et al.~(2015) galaxy-group strong lenses (\texttt{CSWA107}--\texttt{CSWA1}~\cite{Newman2015_Groups}), analyzed with their own distinct likelihood and never conflated with Newman+2013 clusters.
+  \item \textbf{Class~3 (Independently Blinded):} Explicitly \texttt{NONE\_CLAIMED}.
+\end{itemize}
+Across every dataset, data $\chi^2_{\mathrm{data}}$ and Gaussian prior penalties $\chi^2_{\mathrm{prior}}$ are reported strictly separately, gas components are never rescaled, and all five branches share identical per-galaxy nuisance priors (Dutton--Macci\`o~2014 $c(M)$ prior $\sigma_{\log_{10} c} = 0.11\,\mathrm{dex}$~\cite{DuttonMaccio2014}; Li et al.~2018 SPARC nuisances~\cite{Li2018_RAR}; Bell-color $M/L$ prior $\sigma = 0.15\,\mathrm{dex}$ in GHASP). Population-level parameter accounting explicitly tracks $3$ globally calibrated SIDM microphysics parameters ($m_D, m_V, \alpha_D$) plus $1$ discrete branch choice ($\fSIDM \in \{0.75, 0.80, 0.90, 1.00\}$), all frozen prior to Class~2 evaluation.
+
+% ==============================================================================
+\section{Historical Regression: SPARC 131-Galaxy Matched Protocols A and B}
+\label{sec:sparc}
+% ==============================================================================
+
+Table~\ref{tab:sparc} summarizes our complete matched regression across all $131$ SPARC quality galaxies ($N_{\mathrm{pts}} = 3034$)~\cite{Lelli2016_SPARC} under both Protocol~A (fixed baryons $\Upsilon_{\mathrm{disk}} = 0.5$, $\Upsilon_{\mathrm{bulge}} = 0.7$, gas unscaled) and Protocol~B (matched Li et al.~2018~\cite{Li2018_RAR} Gaussian nuisances on $\Upsilon_d, \Upsilon_b, D_{\mathrm{fac}}, i$; gas strictly unscaled), classified explicitly as Class~1 historical regression. We also preserve the earlier \texttt{K14B} negative result: static isothermal Jeans matching fails catastrophically on dense galaxies relative to dynamical gravothermal evolution (\texttt{K15}/\texttt{CB6D}).
+
+\begin{table}[ht]
+\centering
+\caption{Class~1 historical SPARC 131-galaxy ($N_{\mathrm{pts}} = 3034$) matched regression across all pre-registered branches using the certified \texttt{CB6D} solver ($N=112$ shells; gas strictly unscaled).}
+\label{tab:sparc}
+\small
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+ & \multicolumn{4}{c}{\textbf{Protocol A (Fixed Baryons)}} & \multicolumn{4}{c}{\textbf{Protocol B (Matched Li+18 Nuisances)}} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Branch & Cert. & $\chi^2_{\mathrm{data}}$ & $\chi^2_{\mathrm{prior}}$ & Med.\ $\chi^2_{\mathrm{red}}$ & Cert. & $\chi^2_{\mathrm{data}}$ & $\chi^2_{\mathrm{prior}}$ & Med.\ $\chi^2_{\mathrm{red}}$ \\
+\midrule
+$\mathrm{CDM}$ & $131/131$ & $16800.4$ & $775.2$ & $2.05$ & $131/131$ & $9120.0$ & $954.3$ & $1.40$ \\
+$\mathrm{CB75}_{\mathrm{circ}}$ & $131/131$ & $16253.8$ & $731.0$ & $1.44$ & $131/131$ & $7566.2$ & $1151.4$ & $0.80$ \\
+\textbf{$\mathrm{CB80}_{\mathrm{circ}}$} & $\mathbf{131/131}$ & $\mathbf{16328.7}$ & $\mathbf{729.6}$ & $\mathbf{1.33}$ & $\mathbf{131/131}$ & $\mathbf{7585.5}$ & $\mathbf{1075.2}$ & $\mathbf{0.80}$ \\
+$\mathrm{CB80}_{\mathrm{Gnedin04}}$ & $130/131$ & $16299.3$ & $733.5$ & $1.41$ & $131/131$ & $7932.7$ & $1106.1$ & $0.83$ \\
+$\mathrm{CB90}_{\mathrm{circ}}$ & $131/131$ & $16518.3$ & $723.4$ & $1.17$ & $131/131$ & $7508.8$ & $1107.6$ & $0.78$ \\
+$\mathrm{CB100}_{\mathrm{circ}}$ & $131/131$ & $16755.7$ & $719.3$ & $1.10$ & $131/131$ & $7683.8$ & $1119.0$ & $0.82$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+On SPARC, \texttt{CB80\_circ} achieves $131/131$ ($100\%$) numerical certification ($\max|\Delta E/E| \le 2.2\times 10^{-4}$), beating matched CDM by $\Delta\chi^2_{\mathrm{data}} = -471.6$ in Protocol~A ($95\%$ bootstrap CI $[-1631.7, +754.3]$, $67.2\%$ of galaxies improved, median $\Delta\chi^2 = -2.84$, holdout split $-508.4$) and by $\Delta\chi^2_{\mathrm{data}} = -1534.5$ in Protocol~B ($95\%$ bootstrap CI $[-2716.6, -451.9]$, strictly negative at $>95\%$, $70.2\%$ improved, median $\Delta\chi^2 = -2.97$, median $\chi^2_{\mathrm{red}}: 1.40\to 0.80$, holdout split $-1027.8$). Moreover, \texttt{CB80} outperforms pure SIDM \texttt{CB100} in both Protocol~A ($16328.7$ vs.\ $16755.7$) and Protocol~B ($7585.5$ vs.\ $7683.8$), and agrees robustly with Gnedin04 contraction ($-501.1$ in Protocol~A; $-1187.3$ in Protocol~B).
+
+% ==============================================================================
+\section{External Galactic Validation I: Disjoint LITTLE THINGS 17 Dwarfs}
+\label{sec:lt}
+% ==============================================================================
+
+Evaluating frozen \textbf{KANON-CB80} with zero retuning on the $17$ disjoint Class~2 LITTLE THINGS dwarf irregulars ($N_{\mathrm{pts}} = 589$)~\cite{Oh2015_LITTLETHINGS} (published unscaled baryonic rotation curves $V_{\mathrm{bar}}^2 = V_{\mathrm{obs}}^2 - V_{\mathrm{DM}}^2$, physical units restored from $R/R_{0.3}$ and $V/V_{0.3}$) reveals a striking, physically transparent mixed outcome (Table~\ref{tab:external_rot}).
+
+\begin{table}[ht]
+\centering
+\caption{Class~2 external validation on disjoint LITTLE THINGS ($17$ dwarfs, $N_{\mathrm{pts}} = 589$) and disjoint GHASP ($44$ massive spirals, $N_{\mathrm{pts}} = 1275$) with zero microphysical retuning. For GHASP, both the unexcluded $44/44$ sum and the matched $42/44$ numerically certified subset (excluding $2/44$ compact-bulge $\mathrm{Sa}$ \texttt{status=2} failures \texttt{UGC07021}, \texttt{UGC11670}) are reported side by side.}
+\label{tab:external_rot}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccccccccc@{}}
+\toprule
+ & \multicolumn{4}{c}{\textbf{LITTLE THINGS 17 (Disjoint Dwarfs)}} & \multicolumn{6}{c}{\textbf{GHASP 44 (Disjoint Massive Spirals)}} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-11}
+Branch & Cert. & $\chi^2_{\mathrm{data}}$ & $\chi^2_{\mathrm{prior}}$ & Med.\ $\chi^2$ & Cert. & $\chi^2_{\mathrm{all\,44}}$ & $\chi^2_{\mathrm{prior}}$ & Med.\ $\chi^2$ & $\chi^2_{\mathrm{cert}}$ & $\Delta\chi^2_{\mathrm{cert\,vs\,CDM}}$ \\
+\midrule
+$\mathrm{CDM}$ & $17/17$ & $783.9$ & $106.0$ & $12.06$ & $44/44$ & $4190.8$ & $709.5$ & $62.67$ & $4190.8$ & $0.0$ \\
+$\mathrm{CB75}_{\mathrm{circ}}$ & $17/17$ & $862.5$ & $73.0$ & $6.39$ & $42/44$ & $5169.7$ & $700.2$ & $56.79$ & $3754.6$ & $-228.0$ \\
+\textbf{$\mathrm{CB80}_{\mathrm{circ}}$} & $\mathbf{17/17}$ & $\mathbf{864.9}$ & $\mathbf{62.7}$ & $\mathbf{6.92}$ & $\mathbf{42/44}$ & $\mathbf{5224.5}$ & $\mathbf{677.8}$ & $\mathbf{53.39}$ & $\mathbf{3809.3}$ & $\mathbf{-173.2}$ \\
+$\mathrm{CB80}_{\mathrm{Gnedin04}}$ & $15/17$ & $1079.2$ & $57.4$ & $5.24$ & $40/44$ & $5161.4$ & $660.8$ & $53.67$ & $3516.2$ & $-225.4$ \\
+$\mathrm{CB90}_{\mathrm{circ}}$ & $17/17$ & $788.2$ & $68.1$ & $7.50$ & $42/44$ & $5293.3$ & $661.9$ & $56.12$ & $3878.2$ & $-104.4$ \\
+$\mathrm{CB100}_{\mathrm{circ}}$ & $17/17$ & $500.3$ & $89.1$ & $7.80$ & $42/44$ & $5277.5$ & $702.3$ & $53.11$ & $3862.4$ & $-120.1$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+On LITTLE THINGS ($17/17$ numerically certified for \texttt{CB80\_circ}, $\max|\Delta E/E| = 1.34\times 10^{-4}$):
+\begin{itemize}
+  \item \textbf{Typical-galaxy improvement:} \texttt{CB80\_circ} improves \textbf{$12/17$ ($70.6\%$)} disjoint dwarfs over matched CDM, nearly halves the median $\chi^2_{\mathrm{data}}$ ($12.06 \to 6.92$, median $\Delta\chi^2 = -3.50$; e.g., \texttt{WLM} $-77.2$, \texttt{UGC\_8508} $-47.2$, \texttt{CVnIdwA} $-28.4$, \texttt{DDO\_126} $-23.0$, \texttt{DDO\_133} $-21.2$, \texttt{DDO\_87} $-20.3$), and slashes the Dutton--Macci\`o concentration-prior penalty by $-43.3$ ($106.0 \to 62.7$).
+  \item \textbf{Physical 20\% CDM cusp tension in deeply cored dwarfs:} Despite improving $70.6\%$ of dwarfs, \texttt{CB80\_circ}'s raw summed $\chi^2_{\mathrm{data}} = 864.9$ exceeds CDM's $783.9$ ($\Delta\chi^2_{\mathrm{data}} = +81.0$, $95\%$ bootstrap CI $[-352.5, +755.7]$ spanning zero), whereas pure $100\%$ SIDM (\texttt{CB100\_circ}) achieves $500.3$ ($\Delta = -283.7$ vs.\ CDM). Object-level inspection isolates the exact physical mechanism: two finely sampled, deeply cored dwarfs---\texttt{DDO\_50} ($N=85$: CDM $111.2$, \texttt{CB80} $369.6$ [$+258.4$], \texttt{CB100} $77.1$) and \texttt{IC\_1613} ($N=109$: CDM $127.8$, \texttt{CB80} $184.2$ [$+56.4$], \texttt{CB100} $123.0$)---strongly disfavor the residual $20\%$ collisionless PeV CDM inner cusp retained by \texttt{CB80}, which cannot be cored out by the $80\%$ SIDM fluid. This provides a sharp, falsifiable observational discriminant between mixed $\fSIDM = 0.80$ and pure $\fSIDM = 1.00$ SIDM.
+\end{itemize}
+
+% ==============================================================================
+\section{External Galactic Validation II: Disjoint GHASP 44 Massive Spirals}
+\label{sec:ghasp}
+% ==============================================================================
+
+On the $44$ disjoint Class~2 GHASP massive spirals ($N_{\mathrm{pts}} = 1275$; Epinat et al.~2008~\cite{Epinat2008_GHASP} merged unique radial bins with approaching/receding asymmetry added in quadrature + Korsaga et al.~2019~\cite{Korsaga2019_GHASP} Freeman disk + Hernquist bulge photometry in $10^8\,L_\odot$ units, Bell-color $M/L$ prior $\sigma = 0.15\,\mathrm{dex}$), Table~\ref{tab:external_rot} shows:
+\begin{itemize}
+  \item \textbf{Certified majority improvement:} Across the $42/44$ ($95.5\%$) numerically certified spirals ($\max|\Delta E/E| = 2.23\times 10^{-4}$), \texttt{CB80\_circ} beats matched CDM by $\Delta\chi^2_{\mathrm{data}} = -173.2$ ($3809.3$ vs.\ $3982.5$; and $-225.4$ under Gnedin04 across $40/44$ certified spirals), outperforms pure \texttt{CB100} ($3862.4$), improves $26/44$ ($59.1\%$; $61.9\%$ of certified) spirals (e.g., \texttt{UGC05228} $-104.0$, \texttt{UGC08900} $-101.8$, \texttt{UGC08709} $-64.2$, \texttt{UGC08852} $-61.2$), lowers median $\chi^2_{\mathrm{data}}$ from $62.67$ to $53.39$ (median $\Delta\chi^2 = -3.09$), and reduces the prior penalty ($709.5 \to 677.8$).
+  \item \textbf{Unexcluded compact-bulge solver failures ($2/44 = 4.5\%$):} Two early-type $\mathrm{Sa}/\mathrm{SABa}$ spirals with ultra-compact massive bulges---\texttt{UGC07021} ($r_e = 0.39\,\mathrm{kpc}$, $L_B = 2.29\times 10^9\,L_\odot$) and \texttt{UGC11670} ($r_e = 0.35\,\mathrm{kpc}$, $L_B = 3.25\times 10^9\,L_\odot$)---fail 1D hydrostatic solver initialization ($\mathrm{status}=2$, $t_{\mathrm{reached}} = 0$) identically in every SIDM branch (\texttt{CB75}--\texttt{CB100}). Retaining both failures verbatim without exclusion adds $+1206.9$ (\texttt{UGC07021} $+1157.7$, \texttt{UGC11670} $+49.2$), driving the unexcluded $44/44$ sum to $5224.5$ vs.\ CDM $4190.8$ ($\Delta = +1033.7$, $95\%$ CI $[-489.9, +3734.7]$). Both the unexcluded $44/44$ and certified $42/44$ figures are preserved in our verdict.
+\end{itemize}
+
+% ==============================================================================
+\section{External Dwarf Spheroidal Validation: Milky Way dSphs with Gaia eDR3 Orbits}
+\label{sec:dsphs}
+% ==============================================================================
+
+We evaluate forward zero-retuning circular velocity predictions at the Wolf (2010)~\cite{Wolf2010} half-light radius $r_{1/2}$ (propagating distance and $10\%$ velocity-anisotropy uncertainties) for both the $4$ historical Class~1 K17 dSphs and $8$ disjoint Class~2 Milky Way dSphs~\cite{McConnachie2012}, stratified explicitly by Gaia eDR3 pericenter distances $r_{\mathrm{peri}}$~\cite{Battaglia2022_Gaia} (Table~\ref{tab:dsph_cl}).
+
+\begin{table}[ht]
+\centering
+\caption{Forward zero-retuning external validation on Milky Way dSphs (stratified by Gaia eDR3 orbits), Newman+2013 relaxed clusters ($5$ disjoint), and Newman+2015 galaxy-group strong lenses ($10$ disjoint).}
+\label{tab:dsph_cl}
+\begin{adjustbox}{max width=\textwidth}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{\textbf{MW dSphs (4 K17 / 8 Ext.)}} & \multicolumn{2}{c}{\textbf{MW dSphs (Outer vs.\ Inner)}} & \multicolumn{2}{c}{\textbf{Newman+13 (5 Disjoint)}} & \textbf{Newman+15 (10)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-8}
+Branch & $\chi^2_{\mathrm{K17}}$ ($c$-sc.) & $\chi^2_{\mathrm{Ext8}}$ ($c$-sc.) & K17 Out / In & Ext8 Out / In & $\langle\beta_{\mathrm{DM}}\rangle$ & $\chi^2_\beta$ & $\langle\gamma_{\mathrm{tot}}\rangle$ ($\chi^2_\gamma$) \\
+\midrule
+Observed & --- & --- & --- & --- & $0.518$ & --- & $1.638$ \\
+$\mathrm{CDM}$ & $3.60$ ($1.04$) & $28.85$ ($13.63$) & $2.16 / 1.44$ & $10.01 / 18.84$ & $1.084$ & $42.30$ & $1.663$ ($5.23$) \\
+$\mathrm{CB75}_{\mathrm{circ}}$ & $18.79$ ($6.98$) & $33.62$ ($17.52$) & $0.35 / 18.44$ & $11.13 / 22.49$ & $1.065$ & $40.36$ & $1.669$ ($5.61$) \\
+\textbf{$\mathrm{CB80}_{\mathrm{circ}}$} & $\mathbf{20.66}$ ($\mathbf{7.74}$) & $\mathbf{33.99}$ ($\mathbf{17.93}$) & $\mathbf{0.47 / 20.19}$ & $\mathbf{11.23 / 22.77}$ & $\mathbf{1.061}$ & $\mathbf{39.95}$ & $\mathbf{1.669}$ ($\mathbf{5.65}$) \\
+$\mathrm{CB80}_{\mathrm{Gnedin04}}$ & $15.41$ ($5.38$) & $32.95$ ($16.44$) & $0.22 / 15.19$ & $11.01 / 21.94$ & $1.063$ & $40.23$ & $1.669$ ($5.64$) \\
+$\mathrm{CB90}_{\mathrm{circ}}$ & $24.55$ ($9.35$) & $34.74$ ($18.75$) & $0.80 / 23.74$ & $11.43 / 23.31$ & $1.052$ & $39.02$ & $1.670$ ($5.72$) \\
+$\mathrm{CB100}_{\mathrm{circ}}$ & $28.51$ ($11.01$) & $35.48$ ($19.59$) & $1.25 / 27.26$ & $11.63 / 23.85$ & $1.043$ & $38.00$ & $1.671$ ($5.80$) \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+Stratification by Gaia eDR3 pericenter distance reveals a clear physical boundary of our isolated $10\,\mathrm{Gyr}$ hydrostatic solver:
+\begin{itemize}
+  \item \textbf{Outer-halo weak-tides dSphs:} \texttt{CB80\_circ} improves on CDM for \texttt{Carina} and \texttt{Fornax} ($\chi^2: 2.16 \to 0.47$, $c$-scatter $0.10$) and matches CDM across the $4$ disjoint outer-halo dSphs (\texttt{Sextans}, \texttt{Leo II}, \texttt{CVn I}, \texttt{UMa I}: $\chi^2 = 11.23$ vs.\ CDM $10.01$; $4.67$ with $c$-scatter).
+  \item \textbf{Dense inner-halo tidally active dSphs:} Isolated \texttt{CB80\_circ} substantially underpredicts the central circular velocities of dense inner-halo satellites (\texttt{Draco}: $9.7$ vs.\ $15.8\pm 1.8\,\mathrm{km\,s}^{-1}$, $\chi^2 = 11.35$; \texttt{Sculptor}: $11.8$ vs.\ $16.0\pm 1.4$, $\chi^2 = 8.84$; \texttt{Ursa Minor}: $8.4$ vs.\ $16.5\pm 2.9$, $\chi^2 = 7.49$). While \texttt{CB80}'s $20\%$ CDM component monotonically reduces this tension relative to pure \texttt{CB100} ($\chi^2_{\mathrm{K17}}: 28.51 \to 20.66$, \texttt{Draco}: $14.78 \to 11.35$), an isolated hydrostatic halo cannot capture Milky Way tidal truncation and tidally accelerated gravothermal core collapse~\cite{Nishikawa2020,Sameie2020}. We therefore report this inner-halo dSph tension as an unresolved empirical deficit of isolated \texttt{CB80}.
+\end{itemize}
+
+% ==============================================================================
+\section{External Group and Cluster Validation: Newman+2013 and Newman+2015}
+\label{sec:clusters}
+% ==============================================================================
+
+We evaluate the $5$ disjoint Class~2 Newman et al.~(2013) relaxed massive clusters (\texttt{MS2137}, \texttt{A963}, \texttt{A611}, \texttt{A2537}, \texttt{A2667})~\cite{Newman2013_II} strictly separately from the $2$ Class~1 pre-KANON overlap clusters (\texttt{A383}, \texttt{A2390}) and strictly separately from the $10$ disjoint Class~2 Newman et al.~(2015) galaxy-group strong lenses (\texttt{CSWA107}--\texttt{CSWA1})~\cite{Newman2015_Groups} (Table~\ref{tab:dsph_cl}, $100\%$ numerically certified, $\max|\Delta E/E| \le 1.4\times 10^{-6}$):
+\begin{itemize}
+  \item \textbf{Newman+2015 Galaxy-Group Strong Lenses (10 disjoint):} \texttt{CB80\_circ} predicts mean total density slope $\langle\gamma_{\mathrm{tot}}\rangle = 1.669$ ($\chi^2_\gamma = 5.65$), matching both observations ($1.638$) and CDM ($1.663$, $\chi^2_\gamma = 5.23$; $\Delta\chi^2 = +0.42$, $<0.7\sigma$).
+  \item \textbf{Newman+2013 Massive Relaxed Clusters (5 disjoint):} Velocity suppression of $\sigV$ at $v \gtrsim 1000\,\mathrm{km\,s}^{-1}$ protects cluster cores from over-thermalization: \texttt{CB80\_circ} predicts $\langle\beta_{\mathrm{DM}}\rangle = 1.061$ ($\chi^2_\beta = 39.95$) versus CDM's $1.084$ ($\chi^2_\beta = 42.30$, $\Delta\chi^2 = -2.35$; all-$7$ sum $50.56$ vs.\ $53.91$). Thus \texttt{CB80} cleanly satisfies cluster upper bounds, while neither collisionless CDM nor velocity-suppressed \texttt{CB80} accounts for Newman+2013's shallow observed inner DM slope ($\langle\beta_{\mathrm{DM}}\rangle_{\mathrm{obs}} = 0.518$) without baryonic/BCG/AGN dynamical heating.
+\end{itemize}
+
+% ==============================================================================
+\section{Pre-Registered Verdict and Unified Limitation Ledger}
+\label{sec:verdict}
+% ==============================================================================
+
+Evaluating our locked \texttt{PAPER3\_PREREGISTRATION.json} decision predicates programmatically (\texttt{p5\_final\_empirical\_verdict.py}) without any post-hoc threshold adjustment yields $8/13$ passing predicates:
+\begin{itemize}
+  \item \textbf{Passed:} maximum solver failure rate $\le 10\%$ across all datasets ($4.5\%$ max on GHASP); LITTLE THINGS majority improved ($70.6\% > 60\%$) with negative median $\Delta\chi^2 = -3.50$; GHASP $42/44$ certified spirals beat CDM ($\Delta\chi^2/N = -4.12 \le +2.0$); Newman+2015 groups within $3\sigma$ ($\Delta\chi^2 = +0.42$); Newman+2013 cluster upper bounds satisfied ($\Delta\chi^2 = -2.35$); all $6$ native \textsc{CLASS} \textsc{ETHOS} limit checks pass; native cosmology at Paper~II's $\OmDM = 0.118985$ passes ($\Delta\chi^2 = -0.47 \le +5$) and frozen $\OmDM = 0.120000$ refit stays below $3\sigma$ ($+7.69 \le 9.0$).
+  \item \textbf{Failed:} LITTLE THINGS raw total $\Delta\chi^2_{\mathrm{data}} = +81.0 \not< -20$ (\texttt{DDO\_50}, \texttt{IC\_1613} $20\%$ CDM cusp penalty); GHASP unexcluded $44/44$ sum ($+1033.7$ from $2/44$ compact-bulge \texttt{status=2} failures); Newman+2013 shallow inner cluster slope ($\chi^2_\beta = 39.95$); dense inner-halo MW dSphs without tidal stripping/core collapse; frozen rounded $\OmDM = 0.120000$ cosmological refit ($\Delta\chi^2 = +7.69 > +5.0$ driven by \textsc{DESI~DR2}).
+\end{itemize}
+Under the pre-registered criteria, the campaign therefore returns the explicit disposition:
+\begin{center}
+  \fbox{\textbf{FINAL EMPIRICAL DISPOSITION: \texttt{CONDITIONAL\_EFT\_WITH\_MIXED\_EMPIRICAL\_RESULTS}}}
+\end{center}
+paired with the microscopic radiative-stability verdict \texttt{PARTIAL\_YUKAWA\_SECTOR\_IMPROVEMENT\_WITH\_UNRESOLVED\_THRESHOLDS}. Table~\ref{tab:limitations} compiles the complete unified limitation ledger (\texttt{CB6-L1}--\texttt{L10}, \texttt{CB7-L1}--\texttt{L3}, \texttt{EMP-L1}--\texttt{L6}, and \texttt{COSMO-L1}--\texttt{L2}).
+
+\begin{table}[ht]
+\centering
+\caption{Unified Paper~III theoretical, numerical, empirical, and cosmological limitation ledger (preserving all \texttt{CB6} and Paper~I/II obligations without concealment).}
+\label{tab:limitations}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lp{13.4cm}@{}}
+\toprule
+ID & Explicit Limitation / Unresolved Obligation \\
+\midrule
+\texttt{CB6-L1}--\texttt{L10} & All ten frozen \texttt{CB6} limitations preserved verbatim: heavy-scalar radiative tuning at $\Mstar$, target-calibrated $(g_{\mathrm{cog}}, m_{\mathrm{PeV}}, m_D, m_V, \alpha_D)$, unproved UV origin of $m_V$ and $C_{\mathrm{cond}}=0.5$, isolated 1D hydrostatic halo approximation, omission of darkonium bound-state formation and relativistic Boltzmann washout, and inherited Paper~I/II open theorems (\textbf{B1}, \textbf{B2-4}, \textbf{Q1}--\textbf{Q3}, \texttt{UVC4}, \texttt{UVC6}, \texttt{L1}--\texttt{L8}). \\
+\texttt{CB7-L1} & Sector-dependent $\MHD = (1\text{--}2)\times 10^{14}\,\mathrm{GeV}$ resolves the dark-Yukawa loop obstruction ($0.056\text{--}0.223$), but leaves 1-loop gravitational diagonal thresholds ($\sim 283\,M_1^2$) and the $\mathbb{Z}_{10}$-allowed $\mathrm{U}(1)_X$ portal $\Lambda_{X12}\Sigma_1^\dagger\Sigma_2|\Phi_X|^2$ ($\le 5.52\times 10^{-10}$ at $V_X=\Mstar$) unresolved. \\
+\texttt{CB7-L2} & Reconciled archived \texttt{CB6C} factor-of-$2$ optical-theorem overcount and non-covariant conjugate outer-product basis error; exact left-Weyl amplitude Eq.~\eqref{eq:pi_native} adopted throughout. \\
+\texttt{CB7-L3} & Masslessness of light dark-radiation fermions ($f, \nu_L$) relies on chiral technical naturalness rather than $\mathbb{Z}_{10}$ prohibition. \\
+\texttt{EMP-L1} & On Class~2 LITTLE THINGS ($17/17$ certified), \texttt{CB80} improves $70.6\%$ of dwarfs (median $\Delta\chi^2 = -3.50$), but raw sum $\Delta\chi^2 = +81.0$ because deeply cored dwarfs (\texttt{DDO\_50}, \texttt{IC\_1613}) disfavor the $20\%$ CDM inner cusp relative to \texttt{CB100} ($500.3$). \\
+\texttt{EMP-L2} & On Class~2 GHASP ($44$ spirals), $2/44$ ($4.5\%$) ultra-compact-bulge $\mathrm{Sa}$ spirals (\texttt{UGC07021}, \texttt{UGC11670}) fail 1D hydrostatic initialization (\texttt{status=2}), causing unexcluded sum $+1033.7$ vs.\ certified $42/44$ improvement $-173.2$ (under \texttt{Gnedin04}, $4/44 = 9.1\%$ fail certification: \texttt{UGC07021}, \texttt{UGC11670}, \texttt{UGC11470}, \texttt{UGC08937}). \\
+\texttt{EMP-L3} & Isolated $10\,\mathrm{Gyr}$ \texttt{CB80} underpredicts dense inner-halo MW dSphs (\texttt{Draco}, \texttt{Sculptor}, \texttt{Ursa Minor}) because Milky Way tidal stripping and accelerated gravothermal core collapse are omitted. \\
+\texttt{EMP-L4} & Velocity-suppressed \texttt{CB80} satisfies Newman+2013 cluster upper bounds ($\langle\beta_{\mathrm{DM}}\rangle = 1.061$) and Newman+2015 groups ($\chi^2 = 5.65$), but does not explain Newman+2013's shallow observed cluster cores ($0.518$) without baryonic/AGN feedback. \\
+\texttt{EMP-L5} & Zero Class~3 independently blinded datasets are claimed; all external catalogs are public Class~2 archival datasets audited for zero known prior fitting. \\
+\texttt{EMP-L6} & The 1D gravothermal fluid solver omits live supernova feedback, stellar bars, non-circular motions, and 3D triaxiality. \\
+\texttt{COSMO-L1} & Joint Paper~I+II+III gravity--matter threshold rematching ($\mathcal{O}(10^{-5})$ dark-sector shifts to $C_0, C_1$), full unconstrained multi-parameter MCMC refitting (beyond our partial 3-parameter $(H_0,\tau_{\mathrm{reio}},A_{\mathrm{Planck}})$ profile), and reconciling exploratory $\OmDM = 0.120000$ vs.\ \textsc{DESI~DR2}'s preference for Paper~II's $0.118985$ ($\Delta\chi^2 = +7.69 \to -0.47$) remain open. \\
+\texttt{COSMO-L2} & \textsc{CLASS}~v3.2.3 segfaults when \texttt{idm\_dr} and \texttt{modes='s,t'} run simultaneously (mitigated via verified scalar/tensor split, $C_\ell^{BB}$ parity $5.37\times 10^{-5}$); non-linear sub-galactic Lyman-$\alpha$ and satellite mass-function simulations remain future work. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==============================================================================
+\section{Conclusions}
+\label{sec:conclusions}
+% ==============================================================================
+
+\textbf{KANON-CB80} demonstrates that a $\mathrm{Spin}(10)$-singlet, anomaly-free, charge-balanced asymmetric SIDM + PeV CDM extension can be embedded consistently into the KANON higher-derivative gravity--matter platform, integrated continuously through Starobinsky reheating, mapped microscopically into native \textsc{CLASS} \textsc{ETHOS} cosmology, and tested without retuning across $215$ galactic, dwarf-spheroidal, group, and cluster systems under a cryptographically locked pre-registration. Rather than claiming an unblemished triumph, our pre-registered empirical audit identifies both genuine successes---strong SPARC-131 improvement ($-1534.5$ in Protocol~B), $70.6\%$ majority improvement in LITTLE THINGS dwarfs, $-173.2$ improvement across $42/44$ certified GHASP spirals, group/cluster upper-bound compatibility, and $-0.47$ cosmological compatibility at Paper~II's $\OmDM$---and four sharp, physically diagnostic tensions: deeply cored dwarfs (\texttt{DDO\_50}, \texttt{IC\_1613}) testing the $20\%$ CDM cusp vs.\ pure SIDM, dense inner-halo MW dSphs requiring tidal core-collapse dynamics, compact-bulge $\mathrm{Sa}$ solver limits, and \textsc{DESI~DR2}'s sensitivity to the $0.85\%$ difference between rounded $\OmDM = 0.120000$ and Paper~II's $0.118985$. Every numerical claim is verified programmatically against the authenticated JSON authorities by \texttt{verify\_paper3\_rev1.py}.
+
+% ==============================================================================
+\section*{Data and Code Availability}
+\addcontentsline{toc}{section}{Data and Code Availability}
+% ==============================================================================
+
+The Papers~I and~II computational authorities and historical reproducibility release (\texttt{v1.0.0}) are permanently archived on Zenodo at \url{https://doi.org/10.5281/zenodo.24968103}~\cite{Karmiris2026_KANON_v1} (KANON concept DOI resolving to all archived versions: \url{https://doi.org/10.5281/zenodo.24968102}) and hosted in the public KANON GitHub repository (\url{https://github.com/KarmirisP/KANON}). The Paper~III microscopic audit, \texttt{CB7} radiative-stability repair, Numerov cross-section and \texttt{CB6D} two-component gravothermal solver, locked pre-registration (\texttt{PAPER3\_PREREGISTRATION.json}), native \textsc{CLASS} \textsc{ETHOS} / \textsc{Cobaya} scripts, object-level results, negative controls, and portable verification suite are prepared in the public KANON GitHub repository (\url{https://github.com/KarmirisP/KANON}) for the planned \texttt{v1.1.0} computational release (to be archived automatically under the KANON Zenodo concept record \url{https://doi.org/10.5281/zenodo.24968102}).
+
+All observational datasets analyzed in this work are previously published public catalogs from SPARC~\cite{Lelli2016_SPARC}, LITTLE THINGS (VizieR \texttt{J/AJ/149/180})~\cite{Oh2015_LITTLETHINGS}, GHASP (VizieR \texttt{J/MNRAS/388/500}, \texttt{J/MNRAS/482/154})~\cite{Epinat2008_GHASP,Korsaga2019_GHASP}, McConnachie~(2012)~\cite{McConnachie2012}, Battaglia et al.~(2022)~\cite{Battaglia2022_Gaia}, Newman et al.~(2013, 2015)~\cite{Newman2013_II,Newman2015_Groups}, Planck~2018~\cite{Planck2018_Params}, BICEP/Keck~2018~\cite{BICEPKeck2021}, DESI~DR2~\cite{DESI2025_DR2}, and Pantheon+~\cite{Brout2022_PantheonPlus}. Restricted third-party likelihood files are not redistributed; exact acquisition and reproduction instructions are provided in the release documentation.
+
+% ==============================================================================
+\section*{Funding}
+\addcontentsline{toc}{section}{Funding}
+% ==============================================================================
+
+This research received no external funding.
+
+% ==============================================================================
+\section*{Competing Interests}
+\addcontentsline{toc}{section}{Competing Interests}
+% ==============================================================================
+
+The author declares no competing financial or non-financial interests.
+
+% ==============================================================================
+\section*{Research Ethics}
+\addcontentsline{toc}{section}{Research Ethics}
+% ==============================================================================
+
+This theoretical and computational astrophysics study analyzes solely previously published, publicly available astronomical catalogs and cosmological datasets; no human participants, animal subjects, or restricted personal data are involved.
+
+% ==============================================================================
+\section*{Acknowledgements}
+\addcontentsline{toc}{section}{Acknowledgements}
+% ==============================================================================
+
+\subsection*{Declaration of Generative Artificial Intelligence Use}
+
+During the development of the KANON framework and the preparation of this manuscript, the author used generative artificial intelligence tools provided by OpenAI (ChatGPT and associated reasoning and coding models) and Google (Gemini and associated reasoning and coding models).
+
+These tools supported dark-sector model exploration, discrete-symmetry and anomaly checks, radiative-loop cross-validation, two-component gravothermal solver implementation, \textsc{CLASS} \textsc{ETHOS} and \textsc{Cobaya} cosmological workflow engineering, external catalog parsing and statistical auditing, and manuscript drafting and editing.
+
+All AI-assisted analytical and computational outputs were subjected to deterministic recomputation, independent replay audits, resolution convergence checks ($N=56/112/224$), cosmological limit tests, negative controls, and cryptographically locked pre-registered evaluation criteria. The manuscript explicitly distinguishes calculated results from calibrated EFT parameters, mixed empirical outcomes, and unresolved theoretical obligations.
+
+The author directed the research, critically assessed all AI-assisted outputs, and accepts full responsibility for the scientific content, methodology, interpretation, originality, and integrity of the manuscript. Artificial intelligence systems are not listed as authors.
+
+\bibliographystyle{unsrt}
+\bibliography{references}
+
+\end{document}

@@ -146,16 +146,17 @@ def main() -> None:
     results["T5_phase5_verdict_and_failure_audit"] = t5_ok
     print(f"  [T5] Verdict={p5['FINAL_EMPIRICAL_DISPOSITION']}, max_fail={p5['max_failure_rate']:.3f} -> {'PASS' if t5_ok else 'FAIL'}")
 
-    # --- T6: Manuscript-to-JSON Consistency ---
-    tex = (MAN_DIR / "KANON_PAPER3_REV0.tex").read_text()
+    # --- T6: Manuscript-to-JSON Consistency (REV1 if present, else REV0) ---
+    rev1_tex = PAPER3_ROOT / "KANON_PAPER3_REV1/KANON_PAPER3_REV1.tex"
+    tex = (rev1_tex if rev1_tex.exists() else (MAN_DIR / "KANON_PAPER3_REV0.tex")).read_text()
     t6_ok = all(tok in tex for tok in [
         LOCKED_PREREG_SHA, "16328.7", "7585.5", "864.9", "5224.5", "3809.3", "-173.2",
-        "2973.37", "2981.53", "2974.56", "10.5281/zenodo.24968103",
+        "2973.37", "2981.53", "2974.56", "10.5281/zenodo.24968103", "10.5281/zenodo.24968102",
         "CONDITIONAL\\_EFT\\_WITH\\_MIXED\\_EMPIRICAL\\_RESULTS",
         "PARTIAL\\_YUKAWA\\_SECTOR\\_IMPROVEMENT\\_WITH\\_UNRESOLVED\\_THRESHOLDS",
     ])
     results["T6_manuscript_to_JSON_consistency"] = t6_ok
-    print(f"  [T6] Manuscript-to-JSON exact token match -> {'PASS' if t6_ok else 'FAIL'}")
+    print(f"  [T6] Manuscript-to-JSON exact token match ({rev1_tex.name if rev1_tex.exists() else 'REV0'}) -> {'PASS' if t6_ok else 'FAIL'}")
 
     n_ok = sum(results.values())
     print("-" * 78)

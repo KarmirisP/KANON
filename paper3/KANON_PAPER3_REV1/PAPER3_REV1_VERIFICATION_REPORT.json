@@ -1,0 +1,19 @@
+{
+  "verifier": "verify_paper3_rev1.py",
+  "equations_checked": 4,
+  "passed": 10,
+  "total": 10,
+  "all_pass": true,
+  "checks": {
+    "V1_display_equations_100pct_identical_to_REV0": true,
+    "V2_zero_placeholder_DOI_strings": true,
+    "V3_confirmed_Funding_COI_Ethics_AI_present": true,
+    "V4_prereg_sha256_and_modification_history_documented": true,
+    "V5_verdicts_and_DOIs_properly_scoped": true,
+    "V6_SPARC_Protocol_A_B_exact": true,
+    "V7_LITTLE_THINGS_and_GHASP_exact": true,
+    "V8_dSph_Clusters_Groups_exact": true,
+    "V9_Native_CLASS_Cobaya_and_partial_refit_clear": true,
+    "V10_zero_latex_errors_or_undefined_refs_and_valid_PDF": true
+  }
+}

@@ -1,8 +1,8 @@
-# Reproducibility Guide — KANON Papers I & II
+# Reproducibility Guide — KANON Papers I, II & III (`v1.1.0`)
 
 - **Public GitHub Repository:** `https://github.com/KarmirisP/KANON`
-- **Immutable Release (`v1.0.0`):** `https://github.com/KarmirisP/KANON/releases/tag/v1.0.0` (commit `27600ea0046b9a39517aa132cb148ce1c7ec4cf0`)
-- **Zenodo Version-Specific DOI (`v1.0.0`):** `https://doi.org/10.5281/zenodo.24968103` (Concept DOI: `https://doi.org/10.5281/zenodo.24968102`)
+- **Current Release (`v1.1.0`, Papers I–III):** `https://github.com/KarmirisP/KANON/releases/tag/v1.1.0` (archived under Zenodo Concept DOI `https://doi.org/10.5281/zenodo.24968102`)
+- **Historical Papers I & II Release (`v1.0.0`, untouched):** `https://github.com/KarmirisP/KANON/releases/tag/v1.0.0` (commit `27600ea0046b9a39517aa132cb148ce1c7ec4cf0`, version-specific Zenodo DOI `https://doi.org/10.5281/zenodo.24968103`)
 
 This repository contains the frozen, checksum-authenticated `v1.0.0` baseline manuscripts (**Paper I Rev. 1** and **Paper II Rev. 2**), the submission-ready administrative revisions (**Paper I Rev. 2** and **Paper II Rev. 3**, scientifically identical to the `v1.0.0` baselines with updated public Data/Code Availability, IOP-compliant Generative AI disclosures, and verified bibliographies), the recovered standalone foundations authorities, the Stage A source-unified JSON authorities, and a **four-tier portable verification suite** (`reproduce/`) using strictly repository-relative paths.
 
@@ -103,3 +103,16 @@ Upstream dataset references (not redistributed; obtain via original providers or
 ## 5. Unavailable Dependencies & Unreproduced Legacy Steps
 
 Every unavailable artifact and every legacy multi-campaign step not re-executed from scratch inside Tiers 1–3 is explicitly documented in [`authorities/historical_authorities/UNAVAILABLE_AUTHORITIES.md`](authorities/historical_authorities/UNAVAILABLE_AUTHORITIES.md).
+
+---
+
+## 6. Paper III (`KANON-CB80`) Portable Verification & External Catalog Acquisition (`v1.1.0`)
+
+Run the self-contained, zero-hardcoded-path Paper III verification suite (`T1`–`T6`):
+```bash
+pip install -r paper3/requirements_paper3.txt
+python paper3/reproduce/verify_paper3_portable.py
+```
+This executes in ~15–20 s and verifies: (T1) locked pre-registration SHA-256 (`e1d9fdb99cedb1a5fed33db0d1c37eded7f5158e751625fcd61f807522b18aa4`) and compiled Paper III PDFs, (T2) dynamic $\mathrm{U}(1)_D \times \mathbb{Z}_{10} \times \mathbb{Z}_2^{\mathrm{ex}}$ anomalies/selection rules and `CB7` covariant basis check, (T3) live `CB6D` two-component gravothermal halo integration (`N=112` vs `N=224` convergence `< 1e-3`), (T4) live native `CLASS v3.2.3` ETHOS `CB80` spot-recomputation (if `classy` is installed), (T5) programmatic Phase 5 pre-registered verdict (`CONDITIONAL_EFT_WITH_MIXED_EMPIRICAL_RESULTS`, `max_failure_rate = 4.5% <= 10%`), and (T6) manuscript-to-JSON consistency.
+
+External galactic catalogs analyzed in Paper III are **not redistributed**; see [`paper3/README_PAPER3.md`](paper3/README_PAPER3.md) for exact VizieR (`J/AJ/149/180`, `J/MNRAS/388/500`, `J/MNRAS/482/154`, `J/AJ/144/4`, `J/A+A/657/A54`), SPARC, and arXiv (Newman et al. 2013, 2015) acquisition instructions.

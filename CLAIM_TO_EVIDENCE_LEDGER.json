@@ -1,10 +1,13 @@
 {
-  "ledger_version": "1.0.0",
-  "release_scope": "KANON Paper I (Rev. 1) & Paper II (Rev. 2) Public Reproducibility Pre-Release (Papers I & II only; Paper III excluded)",
+  "ledger_version": "1.1.0",
+  "release_scope": "KANON Papers I (Rev. 2), II (Rev. 3), and III (Rev. 1) Public Reproducibility Release v1.1.0 (preserving frozen v1.0.0 Papers I & II baseline untouched)",
   "epistemic_governance": {
     "journal_acceptance_claimed": false,
     "unconditional_uv_completion_claimed": false,
-    "paper2_benchmark_status": "CONDITIONAL_MATCHED_PERTURBATIVE_BENCHMARK"
+    "radiative_naturalness_claimed_for_paper3": false,
+    "paper2_benchmark_status": "CONDITIONAL_MATCHED_PERTURBATIVE_BENCHMARK",
+    "paper3_microscopic_cb7_status": "PARTIAL_YUKAWA_SECTOR_IMPROVEMENT_WITH_UNRESOLVED_THRESHOLDS",
+    "paper3_empirical_status": "CONDITIONAL_EFT_WITH_MIXED_EMPIRICAL_RESULTS"
   },
   "claims": [
     {
@@ -144,6 +147,73 @@
       "evidence_artifacts": [
         "authorities/KANON_S135_SAME_ACTION_ACCEPTANCE_REPAIR/results/KANON_S135_Z2_EQ_LIVE_7DATASET_COSMOLOGY.json",
         "reproduce/04_reproduce_cosmology_likelihood.py"
+      ]
+    },
+    {
+      "claim_id": "P3-C01",
+      "manuscript": "Paper III (Rev. 1)",
+      "section": "Sec. 2-4",
+      "statement": "Spin(10)-singlet U(1)_D x Z_10 x Z_2^ex dark sector cancels all gauge/gravitational anomalies, forbids holomorphic Sigma_i Sigma_j (X=4 mod 10) and wrong-chirality conjugate Yukawas, and achieves charge-balanced asymmetric SIDM (Omega_SIDM h^2 = 0.096, m_D = 30 GeV, m_V = 23.435159 MeV, alpha_D = 0.0015623439) + 20% PeV Majorana CDM (Omega_PeV h^2 = 0.024, m_PeV = 9.701 PeV) via continuous reheating (dNeff = +0.00411, k_DAO = 8685.1 h/Mpc).",
+      "epistemic_status": "CONDITIONAL",
+      "reproduction_tier": "Paper III T2",
+      "limitations": ["CB6-L1..L10", "CB7-L3"],
+      "evidence_artifacts": [
+        "paper3/results/P1A_BOUNDED_MICROSCOPIC_AUDIT.json",
+        "paper3/reproduce/verify_paper3_portable.py"
+      ]
+    },
+    {
+      "claim_id": "P3-C02",
+      "manuscript": "Paper III (Rev. 1)",
+      "section": "Sec. 3 & 5",
+      "statement": "CB7 audit reconciles CB6C's 2x optical-theorem overcount and non-covariant conjugate basis bug (residual 5.57e-20; 4D vs Feynman bubble 3.55e-15). Sector-dependent M_HD,D = (1-2)e14 GeV with disjoint Besicovitch roots (3.7, 14.9) lowers 1-loop dark-Yukawa off-diagonal sensitivity to 0.0558-0.223, but leaves 1-loop gravitational diagonal threshold (~283.4 M_1^2) and U(1)_X -> Z_10 portal Lambda_{X12} <= 5.52e-10 at V_X = M_* unresolved (PARTIAL_YUKAWA_SECTOR_IMPROVEMENT_WITH_UNRESOLVED_THRESHOLDS).",
+      "epistemic_status": "CONDITIONAL",
+      "reproduction_tier": "Paper III T2",
+      "limitations": ["CB7-L1", "CB7-L2", "CB7-L3"],
+      "evidence_artifacts": [
+        "paper3/results/CB7_MINIMAL_RADIATIVE_STABILITY_REPAIR.json",
+        "paper3/src/cb7_minimal_radiative_stability_repair.py"
+      ]
+    },
+    {
+      "claim_id": "P3-C03",
+      "manuscript": "Paper III (Rev. 1)",
+      "section": "Sec. 8",
+      "statement": "Native CLASS v3.2.3 ETHOS passes 6/6 limit and convergence checks (<1e-6 CDM/0-DR/HP recovery; DAO stress test 0.5270 vs physical CB80 0.9992). Live 7-dataset Cobaya 3.5.7 (scalar ETHOS + matched-dNeff tensor split, C_ell^BB parity 5.37e-5) yields Delta chi2 = -0.47 vs Paper II at matched Omega_DM h^2 = 0.118985, Delta chi2 = +7.69 at frozen rounded 0.120000 after partial 3-parameter (H0, tau_reio, A_planck) profiling (+8.31 from DESI DR2), and +0.71 under p=0.80 control (dNeff = +0.04886).",
+      "epistemic_status": "CONDITIONAL",
+      "reproduction_tier": "Paper III T4",
+      "limitations": ["COSMO-L1", "COSMO-L2"],
+      "evidence_artifacts": [
+        "paper3/results/P4_NATIVE_MIXED_DM_COSMOLOGY.json",
+        "paper3/src/p4_native_mixed_dm_cosmology.py",
+        "paper3/src/p4b_live_cobaya_comparison.py"
+      ]
+    },
+    {
+      "claim_id": "P3-C04",
+      "manuscript": "Paper III (Rev. 1)",
+      "section": "Sec. 9-15",
+      "statement": "Under locked pre-registration (PAPER3_PREREGISTRATION.json, SHA-256 e1d9fdb9..., re-locked once in Phase 2 for 3 raw VizieR unit/parsing fixes before final Class 2 evaluation; Class 3 NONE_CLAIMED), frozen CB80 achieves CONDITIONAL_EFT_WITH_MIXED_EMPIRICAL_RESULTS: improves historical SPARC-131 (-471.6 Prot. A, -1534.5 Prot. B), improves 12/17 (70.6%) Class 2 LITTLE THINGS dwarfs (median -3.50) yet +81.0 raw sum from DDO_50/IC_1613 disfavoring 20% CDM cusp vs CB100 (500.3), improves 26/44 (59.1%) Class 2 GHASP spirals (-173.2 on 42/44 certified; 2/44 compact-bulge Sa failures give +1033.7 unexcluded; 4/44 fail under Gnedin04), matches Newman+15 groups (5.65 vs 5.23) and Newman+13 cluster upper bounds (<beta>=1.061 vs 1.084, not resolving observed 0.518 without baryonic feedback), and matches outer-halo MW dSphs while underpredicting dense inner-halo dSphs (Draco, Sculptor, Ursa Minor) without tides/core collapse.",
+      "epistemic_status": "CONDITIONAL",
+      "reproduction_tier": "Paper III T1, T3, T5, T6",
+      "limitations": ["EMP-L1", "EMP-L2", "EMP-L3", "EMP-L4", "EMP-L5", "EMP-L6"],
+      "evidence_artifacts": [
+        "paper3/preregistration/PAPER3_PREREGISTRATION.json",
+        "paper3/results/P3A_SPARC_131_MATCHED_REGRESSION.json",
+        "paper3/results/P3B_E_EXTERNAL_VALIDATION_SUITE.json",
+        "paper3/results/P5_FINAL_EMPIRICAL_VERDICT.json"
+      ]
+    },
+    {
+      "claim_id": "P3-O01",
+      "manuscript": "Paper III (Rev. 1)",
+      "section": "Sec. 15",
+      "statement": "Open Paper III theoretical and astrophysical obligations: UV origin of dark photon mass m_V and C_cond=0.5, 1-loop gravitational (~283 M_1^2) and U(1)_X portal (<=5.52e-10) radiative thresholds, joint Paper I+II+III threshold rematching and full multi-parameter cosmological MCMC, tidal subhalo core-collapse modeling for dense inner-halo MW dSphs, compact-bulge Sa non-spherical hydrodynamics, and baryonic/AGN feedback in Newman+13 clusters.",
+      "epistemic_status": "OPEN",
+      "reproduction_tier": "Paper III T5",
+      "evidence_artifacts": [
+        "paper3/results/P5_FINAL_EMPIRICAL_VERDICT.json",
+        "paper3/KANON_PAPER3_REV1/KANON_PAPER3_REV1.tex"
       ]
     }
   ]

@@ -1,9 +1,9 @@
 # Generative Artificial Intelligence Use and Validation Protocol
 
-**Project:** KANON — Factored Decic Gravity and a Coupled Higher-Derivative Quantum Gravity–Matter Framework (Papers I & II)  
+**Project:** KANON — Factored Decic Gravity and a Coupled Higher-Derivative Quantum Gravity–Matter Framework (Papers I, II & III)  
 **Author:** Panagiotis Karmiris (Independent Researcher, Greece)  
 **Policy Reference:** IOP Publishing Generative AI Tools Policy (`https://publishingsupport.iopscience.iop.org/questions/generative-ai-tools/`)  
-**Associated Reproducibility Archive:** `v1.0.0` — Version-specific DOI [`10.5281/zenodo.24968103`](https://doi.org/10.5281/zenodo.24968103) (Concept DOI [`10.5281/zenodo.24968102`](https://doi.org/10.5281/zenodo.24968102)); GitHub [`https://github.com/KarmirisP/KANON`](https://github.com/KarmirisP/KANON).
+**Associated Reproducibility Archives:** `v1.1.0` (Papers I–III, Concept DOI [`10.5281/zenodo.24968102`](https://doi.org/10.5281/zenodo.24968102)); historical `v1.0.0` (Papers I & II only, Version DOI [`10.5281/zenodo.24968103`](https://doi.org/10.5281/zenodo.24968103)); GitHub [`https://github.com/KarmirisP/KANON`](https://github.com/KarmirisP/KANON).
 
 ---
 
@@ -62,6 +62,20 @@ The following epistemic boundaries are strictly enforced across both manuscripts
 
 ---
 
-## 5. Formal Manuscript Declarations (Subject to Author Confirmation)
+### Paper III (`KANON-CB80` Charge-Balanced Asymmetric SIDM Extension)
+AI tools assisted with:
+- Dark-sector gauge/discrete-symmetry exploration ($\mathrm{U}(1)_D \times \mathbb{Z}_{10} \times \mathbb{Z}_2^{\mathrm{ex}}$) and anomaly verification.
+- Radiative-loop cross-validation (`CB6C` factor-of-2 optical-theorem reconciliation, covariant basis repair, and bounded `CB7` dark-scale scan).
+- Coupled two-component gravothermal fluid solver engineering (`CB6D`), dense Numerov scattering transport caching, and `N = 56/112/224` convergence testing.
+- Native `CLASS v3.2.3` ETHOS and `Cobaya 3.5.7` cosmological workflow engineering, external VizieR/arXiv catalog parsing, deduplication, locked pre-registration (`PAPER3_PREREGISTRATION.json`), and manuscript drafting/editing.
 
-The verbatim **Declaration of Generative Artificial Intelligence Use** statements placed in the Acknowledgements of `KANON_PAPER1_REV2.tex` and `KANON_PAPER2_REV3.tex` conform to IOP Publishing's disclosure policy and remain subject to final author confirmation prior to journal submission.
+All Paper III AI-assisted outputs were subjected to deterministic recomputation, independent `CB6` and `CB7` replay audits, six native `CLASS` limit checks, negative controls, and locked pre-registered empirical criteria (`CONDITIONAL_EFT_WITH_MIXED_EMPIRICAL_RESULTS`).
+
+---
+
+## 5. Confirmed Author Declarations (All Three KANON Papers)
+
+The author (Panagiotis Karmiris) has formally confirmed for KANON Papers I (Rev. 2), II (Rev. 3), and III (Rev. 1):
+- **Funding:** This research received no external funding.
+- **Competing Interests:** The author declares no competing financial or non-financial interests.
+- **Generative AI Disclosures:** The verbatim **Declaration of Generative Artificial Intelligence Use** statements placed in the Acknowledgements of all three manuscripts accurately describe the tools used, the deterministic verification and limitation boundaries, and full sole-author responsibility.
