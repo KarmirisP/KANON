@@ -232,7 +232,8 @@ Panagiotis Karmiris.
   v1.0.0).
 \newblock Zenodo software and data archive, December 2026.
 \newblock URL \url{https://doi.org/10.5281/zenodo.24968103}.
-\newblock Concept DOI \texttt{10.5281/zenodo.24968102}; repository
+\newblock Version-specific DOI \url{https://doi.org/10.5281/zenodo.24968103};
+  concept DOI \texttt{10.5281/zenodo.24968102}; repository
   \url{https://github.com/KarmirisP/KANON}.
 
 \bibitem[Zimmermann(1969)]{Zimmermann1969}

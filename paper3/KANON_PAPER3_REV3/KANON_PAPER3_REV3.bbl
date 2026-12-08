@@ -35,7 +35,8 @@ Panagiotis Karmiris.
 \newblock {KANON}: Reproducibility archive for {Papers} {I} and {II} (version
   v1.0.0).
 \newblock Zenodo software and data archive, December 2026.
-\newblock Concept DOI \texttt{10.5281/zenodo.24968102}; repository
+\newblock Version-specific DOI \url{https://doi.org/10.5281/zenodo.24968103};
+  concept DOI \texttt{10.5281/zenodo.24968102}; repository
   \url{https://github.com/KarmirisP/KANON}.
 
 \bibitem{SpergelSteinhardt2000}
@@ -76,7 +77,8 @@ Panagiotis Karmiris.
 \newblock {KANON}: Reproducibility archive for {Papers} {I}--{III} (version
   v1.1.0).
 \newblock Zenodo software and data archive, December 2026.
-\newblock Concept DOI \texttt{10.5281/zenodo.24968102}; release
+\newblock Version-specific DOI \url{https://doi.org/10.5281/zenodo.24972188};
+  concept DOI \texttt{10.5281/zenodo.24968102}; release
   \url{https://github.com/KarmirisP/KANON/releases/tag/v1.1.0}.
 
 \bibitem{PetrakiVolkas2013}

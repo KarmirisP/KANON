@@ -3,6 +3,17 @@
   "all_tests_passed": true,
   "P1_divided_difference_and_longitudinal_Ward": {
     "generic_polynomial_degree_tested": 4,
+    "electroweak_transverse_longitudinal_reconciliation": {
+      "native_scalar_action_gauge_mass_operator": "M_H^{mu nu}(p) = eps_V P_T^{mu nu}(p) + eps_V Q_{2,H}(z) P_L^{mu nu}(p)",
+      "transverse_dispersion_W": "K_{T,W}(z) = z Q_{3,2}(z) + eps_W (NO Q_{2,H} factor)",
+      "transverse_neutral_det": "z [z Q_{3,2}(z) Q_{3,1}(z) + eps_Z (s_W^2 Q_{3,2}(z) + c_W^2 Q_{3,1}(z))]",
+      "leading_pole_shifts_verified_residual": "0",
+      "numerical_authorities_matched": [
+        "paper1/KANON_PAPER1_REV1/companion/verify_kanon_foundations_all.py",
+        "paper1/KANON_PAPER1_REV1/companion/U33D_EXPLICIT_ROOT_BENCHMARK.json"
+      ],
+      "paper2_and_paper3_unaffected": true
+    },
     "gauge_theory_scope": "Abelian or commuting-generator scalar contraction (distinct from the full non-Abelian Slavnov-Taylor identity with gauge self-couplings, ghosts, and generator commutators)",
     "general_identity_residual": "0",
     "z_to_y_limit_residual": "0",

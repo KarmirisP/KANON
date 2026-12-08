@@ -24,14 +24,15 @@
     },
     {
       "claim_id": "P1-C02",
-      "manuscript": "Paper I (Rev. 1)",
-      "section": "Sec. 4-5",
-      "statement": "Vandermonde alternating residues, constructive Besicovitch nonresonance, chiral BV closure via Q_2(-slD^2/M_*^2) endomorphism factorization, and unnormalized YM cut factorization b_00^YM(s) = Q_3(s) F_3(s) with simple on-shell zeros (distinct from non-analytic fakeon projection).",
+      "manuscript": "Paper I (Rev. 4)",
+      "section": "Sec. 3-6",
+      "statement": "Vandermonde alternating residues, reconciled EW transverse/longitudinal quadratic operator M_H^{mu nu} = eps_V P_T + eps_V Q_{2,H}(z) P_L (K_T = z Q_3 + eps_V with no Q_{2,H} factor in transverse shifts, matching numerical authorities), generic dense G_delta full-measure nonresonance domain vs. open finite-multiplicity stability neighborhoods, fixed-order obstruction at M_2 = 2 M_1 for three investigated continuation prescriptions (not a universal no-go theorem), chiral BV closure via Q_2(-slD^2/M_*^2) endomorphism factorization (for anomaly-free matter), and unnormalized YM cut factorization b_00^YM(s) = Q_3(s) F_3(s) with simple on-shell zeros.",
       "epistemic_status": "ESTABLISHED",
       "reproduction_tier": "Tier 2",
       "evidence_artifacts": [
         "paper1/KANON_PAPER1_REV1/companion/verify_kanon_foundations_all.py",
-        "reproduce/02_recompute_paper1_symbolic.py"
+        "reproduce/02_recompute_paper1_symbolic.py",
+        "editorial_v1_1_1_scientific/SCIENTIFIC_REGRESSION_TESTS.json"
       ]
     },
     {
@@ -75,9 +76,9 @@
     },
     {
       "claim_id": "P2-C01",
-      "manuscript": "Paper II (Rev. 2)",
+      "manuscript": "Paper II (Rev. 5)",
       "section": "Sec. 2",
-      "statement": "Unique Z_Phi = 2 common-action normalization (a_tr = a_y = 1/16, b_tr = 2 b_y = 1/8), M_* = 4.81481481e16 GeV, C_0 = 17377547/200, C_1 = -29883/40, and 23/23 pairwise Besicovitch-independent roots loaded from archived_action.json.",
+      "statement": "Unique Z_Phi = 2 common-action normalization (a_tr = a_y = 1/16, b_tr = 2 b_y = 1/8), M_* = 4.81481481e16 GeV, C_0 = 17377547/200, C_1 = -29883/40, and 23/23 Besicovitch-independent rational dimensionless squared-mass parameters r_k = m_k^2/M_*^2 (yielding pairwise Q-linearly independent irrational physical pole masses sqrt(r_k) M_*) loaded from archived_action.json.",
       "epistemic_status": "ESTABLISHED",
       "reproduction_tier": "Tier 3",
       "evidence_artifacts": [
@@ -87,9 +88,9 @@
     },
     {
       "claim_id": "P2-C02",
-      "manuscript": "Paper II (Rev. 2)",
+      "manuscript": "Paper II (Rev. 5)",
       "section": "Sec. 3",
-      "statement": "Single authoritative effective functional V_eff^auth(Y) gives matching-map fixed point g_U(M_*) = 0.50056489 (distinct from UV RG fixed point, L2), positive distinct Hessians H_oct = +0.00250955 M_*^2 and H_trip = +0.00104582 M_*^2 (geodesic match <= 4.12e-8), h_rad^auth = 0.337245, 5D ray barrier min Delta V = +2.893e-5 M_*^4 (+-20% O(I_8) band [+2.626, +3.160]e-5, L3), Sheet-II radial resonance (Gamma/M = 0.0514 bare; 0.0979 selected 1-loop truncation, L4), and local G_3221 admissibility kappa_local = 1.6492 separated from off-vacuum 4.08 deg G_422 cap kappa_unif = 1.3466 (L5).",
+      "statement": "Single authoritative effective functional V_eff^auth(Y) incorporating selected gauge-reconciled two-loop contributions gives matching-map fixed point g_U(M_*) = 0.50056489 (distinct from UV RG fixed point, L2), positive distinct Hessians H_oct = +0.00250955 M_*^2 and H_trip = +0.00104582 M_*^2 (geodesic match <= 4.12e-8), h_rad^auth = 0.337245, 5D ray barrier min Delta V = +2.893e-5 M_*^4 (+-20% O(I_8) band [+2.626, +3.160]e-5, L3), Sheet-II radial resonance (Gamma/M = 0.0514 bare; 0.0979 selected 1-loop truncation, L4), and local G_3221 admissibility kappa_local = 1.6492 separated from off-vacuum 4.08 deg G_422 cap kappa_unif = 1.3466 (L5).",
       "epistemic_status": "CONDITIONAL",
       "reproduction_tier": "Tier 3",
       "limitations": ["L2", "L3", "L4", "L5"],
@@ -196,9 +197,9 @@
     },
     {
       "claim_id": "P3-C04",
-      "manuscript": "Paper III (Rev. 1)",
+      "manuscript": "Paper III (Rev. 3)",
       "section": "Sec. 9-15",
-      "statement": "Under locked pre-registration (PAPER3_PREREGISTRATION.json, SHA-256 e1d9fdb9..., re-locked once in Phase 2 for 3 raw VizieR unit/parsing fixes before final Class 2 evaluation; Class 3 NONE_CLAIMED), frozen CB80 achieves CONDITIONAL_EFT_WITH_MIXED_EMPIRICAL_RESULTS: improves historical SPARC-131 (-471.6 Prot. A, -1534.5 Prot. B), improves 12/17 (70.6%) Class 2 LITTLE THINGS dwarfs (median -3.50) yet +81.0 raw sum from DDO_50/IC_1613 disfavoring 20% CDM cusp vs CB100 (500.3), improves 26/44 (59.1%) Class 2 GHASP spirals (-173.2 on 42/44 certified; 2/44 compact-bulge Sa failures give +1033.7 unexcluded; 4/44 fail under Gnedin04), matches Newman+15 groups (5.65 vs 5.23) and Newman+13 cluster upper bounds (<beta>=1.061 vs 1.084, not resolving observed 0.518 without baryonic feedback), and matches outer-halo MW dSphs while underpredicting dense inner-halo dSphs (Draco, Sculptor, Ursa Minor) without tides/core collapse.",
+      "statement": "Under locked pre-registration (PAPER3_PREREGISTRATION.json, SHA-256 e1d9fdb9..., re-locked once in Phase 2 for 3 raw VizieR unit/parsing fixes before final Class 2 evaluation; Class 3 NONE_CLAIMED), frozen CB80 achieves CONDITIONAL_EFT_WITH_MIXED_EMPIRICAL_RESULTS: improves historical SPARC-131 (-471.6 Prot. A, -1534.5 Prot. B), improves 12/17 (70.6%) Class 2 LITTLE THINGS dwarfs (median -3.50) yet +81.0 raw sum from DDO_50/IC_1613 disfavoring 20% CDM cusp vs CB100 (500.3), improves 26/44 (59.1%) Class 2 GHASP spirals (-173.2 on 42/44 certified; 2/44 compact-bulge Sa failures give +1033.7 unexcluded; 4/44 fail under Gnedin04), matches Newman+15 groups (5.65 vs 5.23), remains compatible with high-velocity cluster scattering constraints (<beta>=1.061 vs CDM 1.084) while failing to fit observed shallow Newman+13 inner cluster slopes (<beta>_obs=0.518, unfavorable chi2_beta=39.95 vs CDM 42.30 without baryonic/AGN heating), and matches outer-halo MW dSphs while underpredicting dense inner-halo dSphs (Draco, Sculptor, Ursa Minor) without tides/core collapse.",
       "epistemic_status": "CONDITIONAL",
       "reproduction_tier": "Paper III T1, T3, T5, T6",
       "limitations": ["EMP-L1", "EMP-L2", "EMP-L3", "EMP-L4", "EMP-L5", "EMP-L6"],
