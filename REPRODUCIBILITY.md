@@ -1,8 +1,12 @@
-# Reproducibility Guide — KANON Papers I (Rev. 1) & II (Rev. 2)
+# Reproducibility Guide — KANON Papers I & II
 
-This repository contains the frozen, checksum-authenticated manuscripts (**Paper I Rev. 1** and **Paper II Rev. 2**), the recovered standalone foundations authorities, the Stage A source-unified JSON authorities, and a **four-tier portable verification suite** (`reproduce/`) using strictly repository-relative paths.
+- **Public GitHub Repository:** `https://github.com/KarmirisP/KANON`
+- **Immutable Release (`v1.0.0`):** `https://github.com/KarmirisP/KANON/releases/tag/v1.0.0` (commit `27600ea0046b9a39517aa132cb148ce1c7ec4cf0`)
+- **Zenodo Version-Specific DOI (`v1.0.0`):** `https://doi.org/10.5281/zenodo.24968103` (Concept DOI: `https://doi.org/10.5281/zenodo.24968102`)
 
-All 54 original baseline files listed in `SHA256SUMS` are preserved bit-for-bit untouched.
+This repository contains the frozen, checksum-authenticated `v1.0.0` baseline manuscripts (**Paper I Rev. 1** and **Paper II Rev. 2**), the submission-ready administrative revisions (**Paper I Rev. 2** and **Paper II Rev. 3**, scientifically identical to the `v1.0.0` baselines with updated public Data/Code Availability, IOP-compliant Generative AI disclosures, and verified bibliographies), the recovered standalone foundations authorities, the Stage A source-unified JSON authorities, and a **four-tier portable verification suite** (`reproduce/`) using strictly repository-relative paths.
+
+All 54 original baseline files listed in `SHA256SUMS` are preserved bit-for-bit untouched. The historical `v1.0.0` manifest (`SHA256SUMS_RELEASE.txt`) is preserved unchanged, and the administrative revision artifacts are authenticated in `SHA256SUMS_ADMIN_REV.txt`. See `AI_USE_AND_VALIDATION.md` for full AI-assisted workflow disclosure and verification governance.
 
 ---
 
@@ -88,11 +92,11 @@ OPENBLAS_NUM_THREADS=1 python reproduce/04_reproduce_cosmology_likelihood.py \
   --eval-bestfit --packages-path "${COBAYA_PACKAGES_PATH}"
 ```
 
-Upstream dataset references:
-- **Planck 2018 PR3:** ESA Planck Legacy Archive (`planck_2018_lowl.TT`, `EE`, `highl_plik.TTTEEE_lite_native`, `lensing.native`).
-- **BICEP/Keck 2018 (BK18):** BICEP/Keck Collaboration (`bicep_keck_2018`).
-- **DESI DR2 BAO:** DESI Collaboration (`bao.desi_dr2`).
-- **Pantheon+ SNe Ia:** Brout et al. 2022 (`sn.pantheonplus`).
+Upstream dataset references (not redistributed; obtain via original providers or `cobaya-install` under upstream licensing terms):
+- **Planck 2018 PR3:** Planck Collaboration, *Astron. Astrophys.* **641**, A6 (2020), `arXiv:1807.06209` (`planck_2018_lowl.TT`, `EE`, `highl_plik.TTTEEE_lite_native`, `lensing.native`).
+- **BICEP/Keck 2018 (BK18):** BICEP/Keck Collaboration, *Phys. Rev. Lett.* **127**, 151301 (2021), `arXiv:2110.00483` (`bicep_keck_2018`).
+- **DESI DR2 BAO:** DESI Collaboration, *Phys. Rev. D* **112**, 083515 (2025), DOI `10.1103/tr6y-kpc6`, `arXiv:2503.14738` (`bao.desi_dr2`).
+- **Pantheon+ SNe Ia:** Brout et al., *Astrophys. J.* **938**, 110 (2022), `arXiv:2202.04077` (`sn.pantheonplus`).
 
 ---
 

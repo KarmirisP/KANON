@@ -1,0 +1,32 @@
+{
+  "publication_id": "KANON_PAPER2_REV2",
+  "benchmark_id": "KANON-ID1-S135-Z2-EQ",
+  "stage_a_master_bundle_sha256": "3f0515663f10efba88efbb4c6bf86f283b8914ec16177a28bed69883985bf892",
+  "prior_checkpoint_bundle_sha256": "ef98aa23fb0d757e7084c879d626311094f4088bb4e38aecef8cab1faef9acc0",
+  "verified_anchors": {
+    "g_U(M*)": "0.50056489",
+    "H_oct": "0.00250955",
+    "H_trip": "0.00104582",
+    "h_rad": "0.337245",
+    "min_ray_dV": "2.893",
+    "kappa_local": "1.6492",
+    "kappa_unif": "1.3466",
+    "Order1_Gamma/M": "0.0514",
+    "Order2_Gamma/M": "0.0979",
+    "tau_p_lo": "1.745",
+    "tau_p_hi": "2.224",
+    "chi2_total": "2973.5906",
+    "Delta_chi2": "2.4623",
+    "H0": "67.834",
+    "S8": "0.8207",
+    "omega_cdm": "0.118985",
+    "StageA_SHA": "3f0515663f10efba88efbb4c6bf86f283b8914ec16177a28bed69883985bf892"
+  },
+  "limitations_count": 8,
+  "wilson_tau_p_prescriptions_yr": {
+    "consistent_same_scale_tree_V_BL_Mstar_fresh_2L_AR": 2.224299755608007e+36,
+    "consistent_same_scale_with_Landau_VEV_running_fresh_2L_AR": 1.745381367948717e+36,
+    "pole_matched_C_phys_fresh_2L_AR": 1.7621339097441557e+36,
+    "naive_pole_mass_proxy_fresh_2L_AR": 1.9458658285133304e+36
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "manuscript": "KANON_PAPER2_REV3",
+  "predecessor": "KANON_PAPER2_REV2",
+  "pdf_size_bytes": 671287,
+  "display_equations_count_rev2": 17,
+  "display_equations_count_rev3": 17,
+  "display_equations_identical": true,
+  "total_diff_hunks": 6,
+  "disallowed_diff_hunks": [],
+  "classified_diff_hunks": [
+    {
+      "tag": "replace",
+      "old_lines": [
+        41,
+        41
+      ],
+      "new_lines": [
+        41,
+        41
+      ],
+      "category": "administrative_header_paper1_ref_and_ai_methodology"
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        50,
+        50
+      ],
+      "new_lines": [
+        50,
+        50
+      ],
+      "category": "administrative_header_paper1_ref_and_ai_methodology"
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        65,
+        67
+      ],
+      "new_lines": [
+        65,
+        67
+      ],
+      "category": "administrative_header_paper1_ref_and_ai_methodology"
+    },
+    {
+      "tag": "insert",
+      "old_lines": [
+        75,
+        74
+      ],
+      "new_lines": [
+        75,
+        77
+      ],
+      "category": "administrative_header_paper1_ref_and_ai_methodology"
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        351,
+        351
+      ],
+      "new_lines": [
+        354,
+        382
+      ],
+      "category": "availability_acknowledgements_ai_disclosure_and_rev_label"
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        375,
+        375
+      ],
+      "new_lines": [
+        406,
+        406
+      ],
+      "category": "availability_acknowledgements_ai_disclosure_and_rev_label"
+    }
+  ],
+  "bibliography_repairs": [
+    "Fixed Dev2014_DMPT arXiv eprint typo 1404.1009 -> verified 1404.1003 and added DOI 10.1016/j.nuclphysb.2014.06.020.",
+    "Updated DESI2025_DR2 to published Phys. Rev. D 112, 083515 (2025), DOI 10.1103/tr6y-kpc6.",
+    "Added verified DOIs for Starobinsky1980, Weinberg1980_Thresholds, Hall1981_Thresholds, Bertolini2009_SO10 and verified proceedings details for DimopoulosWilczek1981.",
+    "Updated Karmiris2026_Paper1 title and linked to Zenodo v1.0.0; added formal Zenodo software citation Karmiris2026_KANON_v1 (version DOI 10.5281/zenodo.24968103)."
+  ],
+  "historical_archive_hashes": {
+    "Paper1_Rev1": "bd368d61aaf2a80a4ee863868444993013fb364f85ad0584ea906ae007b28fef",
+    "Paper2_Rev2": "351d86baa28824ae25598ea0c353a829d982ddede0d42fbc4e76f11943736f27",
+    "StageA": "3f0515663f10efba88efbb4c6bf86f283b8914ec16177a28bed69883985bf892"
+  },
+  "checks": {
+    "C1_zero_latex_errors_and_pdf_compiled": true,
+    "C2_zero_undefined_refs_citations_bibtex_errors": true,
+    "C3_display_equations_100pct_identical_to_Rev2": true,
+    "C4_all_tex_diff_hunks_strictly_administrative": true,
+    "C5_limitations_L1_L8_and_all_19_StageA_anchors_preserved": true,
+    "C6_public_GitHub_Zenodo_DOI_links_bib_repairs_and_zero_gdrive": true,
+    "C7_IOP_AI_disclosure_present_and_zero_Paper3_content": true,
+    "C8_all_historical_master_archives_untouched": true
+  },
+  "elapsed_s": 0.015
+}

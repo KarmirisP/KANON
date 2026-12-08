@@ -1,0 +1,438 @@
+{
+  "benchmark_id": "B_U33D_NONRESONANT_RATIONAL_MATCHED_V1",
+  "purpose": "Explicit concrete reproducible generalized nonresonant heavy-root configuration for the KANON Universal UV Platform (leaves frozen RC8 untouched).",
+  "M_star_GeV": "352242123414314.8",
+  "M_phi_GeV": "35013539404895.63",
+  "M_Pl_GeV": "2.435e+18",
+  "a_Mphi2_over_Mstar2": "0.00988073946052434689506960431881",
+  "total_sectors": 9,
+  "total_heavy_roots": 25,
+  "besicovitch_rational_squarefree_kernel_audit": {
+    "total_rational_roots": 21,
+    "unique_squarefree_kernels": 21,
+    "all_21_rational_roots_Q_linearly_independent_by_Besicovitch_theorem": true,
+    "important_caveat": "Besicovitch independence certifies nominal massless-limit roots ONLY; actual coupled poles receive O(m_IR^2/M_*^2) and O(m_f/M_*) shifts and are independently certified with 60-digit interval arithmetic in Stage 3 (U33D_COUPLED_SPECTRUM.json)."
+  },
+  "nominal_mass_spectrum_summary": {
+    "min_nominal_heavy_mass_over_Mstar": "0.93519948178960719483",
+    "max_nominal_heavy_mass_over_Mstar": "12.685940544842453523",
+    "max_over_min_heavy_ratio": "13.5649567732507",
+    "min_pairwise_nominal_gap_over_Mstar": "0.00364084940811959",
+    "closest_nominal_pair": [
+      "u1_hypercharge_r1",
+      "sm_leptons_r1"
+    ]
+  },
+  "broken_ew_dipole_free_alpha_at_xi_1": {
+    "alpha_W_xi1": "0.99999999999999999999999999674567426",
+    "alpha_Z_xi1": "0.99999999999999999999999999581139885",
+    "strictly_positive": true
+  },
+  "sectors": {
+    "gravity_spin2": {
+      "N": 4,
+      "shifted_by_a": false,
+      "shape_rho_exact": [
+        "3",
+        "13",
+        "59",
+        "241"
+      ],
+      "A_scale_exact_rational": "15309056/47135985",
+      "roots_U33D_exact_rational": [
+        "15309056/15711995",
+        "15309056/3625845",
+        "15309056/798915",
+        "15309056/195585"
+      ],
+      "roots_U33D_60dps": [
+        "0.974354688885784395934443716409023806334",
+        "4.22220365183839904904925610443910316078",
+        "19.16230888142042645337739308937746819123",
+        "78.27316000715801314006697855152491244216"
+      ],
+      "squarefree_kernels": [
+        939593012995,
+        216829156845,
+        47775915915,
+        11696178585
+      ],
+      "nominal_masses_GeV": [
+        "347696108702962.7780702923",
+        "723787167633638.1438682335",
+        "1541931954445868.535499593",
+        "3116360737876312.490887766"
+      ],
+      "adjacent_root_ratios": [
+        "4.33333333333333",
+        "4.53846153846154",
+        "4.08474576271186"
+      ],
+      "rolle_boson_eps_crit": "0.2100674304529407004344786",
+      "rc8_roots": [
+        "1",
+        "4",
+        "16",
+        "64"
+      ]
+    },
+    "scalaron_spin0": {
+      "N": 4,
+      "shifted_by_a": true,
+      "a_Mphi2_over_Mstar2": "0.00988073946052434689506960431881",
+      "shape_rho_shifted_exact": [
+        "5",
+        "29",
+        "131",
+        "439"
+      ],
+      "A_scale_60dps": "0.3665676691749820550920073359413652735632",
+      "roots_U33D_60dps": [
+        "1.842719085335434622355106284025640228545",
+        "10.64034314553500394456328234661840679406",
+        "48.0302454013831735639480306126376646975",
+        "160.933087507277646532286290082578168955"
+      ],
+      "nominal_masses_GeV": [
+        "478157373721081.4173993815",
+        "1148997562806085.280397242",
+        "2441173761086840.832852442",
+        "4468522635023055.448950015"
+      ],
+      "adjacent_root_ratios": [
+        "5.77426219232874",
+        "4.51397523035129",
+        "3.35066136269716"
+      ],
+      "rc8_roots": [
+        "2",
+        "8",
+        "32",
+        "128"
+      ]
+    },
+    "su3_gluon": {
+      "N": 3,
+      "shifted_by_a": false,
+      "shape_rho_exact": [
+        "7",
+        "23",
+        "79"
+      ],
+      "A_scale_exact_rational": "40496/267099",
+      "roots_U33D_exact_rational": [
+        "40496/38157",
+        "40496/11613",
+        "40496/3381"
+      ],
+      "roots_U33D_60dps": [
+        "1.061299368398983148570380270985664491443",
+        "3.487126496168087488159820890381469043314",
+        "11.97752144335995267672286305826678497486"
+      ],
+      "squarefree_kernels": [
+        96575367,
+        599847,
+        174639
+      ],
+      "nominal_masses_GeV": [
+        "362877669221793.8859754243",
+        "657771634802617.7268470715",
+        "1219059123303558.876994736"
+      ],
+      "adjacent_root_ratios": [
+        "3.28571428571429",
+        "3.43478260869565"
+      ],
+      "rolle_boson_eps_crit": "0.2176795037429235350578486",
+      "rc8_roots": [
+        "1",
+        "4",
+        "16"
+      ]
+    },
+    "su2_weak": {
+      "N": 3,
+      "shifted_by_a": false,
+      "shape_rho_exact": [
+        "11",
+        "53",
+        "229"
+      ],
+      "A_scale_exact_rational": "34832/400521",
+      "roots_U33D_exact_rational": [
+        "34832/36411",
+        "34832/7557",
+        "34832/1749"
+      ],
+      "roots_U33D_60dps": [
+        "0.9566339842355332179835763917497459558925",
+        "4.609236469498478232102686251157866878391",
+        "19.91538021726700971983990851915380217267"
+      ],
+      "squarefree_kernels": [
+        79266747,
+        16451589,
+        3807573
+      ],
+      "nominal_masses_GeV": [
+        "344519805234320.0530197781",
+        "756233279215948.418143001",
+        "1571938647585460.877864494"
+      ],
+      "adjacent_root_ratios": [
+        "4.81818181818182",
+        "4.32075471698113"
+      ],
+      "rolle_boson_eps_crit": "0.2102160382789165877800143",
+      "rc8_roots": [
+        "1",
+        "4",
+        "16"
+      ]
+    },
+    "u1_hypercharge": {
+      "N": 3,
+      "shifted_by_a": false,
+      "shape_rho_exact": [
+        "13",
+        "83",
+        "401"
+      ],
+      "A_scale_exact_rational": "633200/9086259",
+      "roots_U33D_exact_rational": [
+        "633200/698943",
+        "633200/109473",
+        "633200/22659"
+      ],
+      "roots_U33D_60dps": [
+        "0.9059393970609906673362491648102921125185",
+        "5.78407461200478656837759082148109579531",
+        "27.94474601703517366167968577607131823999"
+      ],
+      "squarefree_kernels": [
+        1106426769,
+        173295759,
+        35869197
+      ],
+      "nominal_masses_GeV": [
+        "335267042754805.6652864937",
+        "847145939950811.6023732448",
+        "1862050151621110.930461102"
+      ],
+      "adjacent_root_ratios": [
+        "6.38461538461538",
+        "4.83132530120482"
+      ],
+      "rolle_boson_eps_crit": "0.2058907708964030286704047",
+      "rc8_roots": [
+        "1",
+        "4",
+        "16"
+      ]
+    },
+    "higgs_scalar": {
+      "N": 2,
+      "shifted_by_a": false,
+      "shape_rho_exact": [
+        "17",
+        "47"
+      ],
+      "A_scale_exact_rational": "256/3995",
+      "roots_U33D_exact_rational": [
+        "256/235",
+        "256/85"
+      ],
+      "roots_U33D_60dps": [
+        "1.089361702127659574468085106382978723404",
+        "3.011764705882352941176470588235294117647"
+      ],
+      "squarefree_kernels": [
+        235,
+        85
+      ],
+      "nominal_masses_GeV": [
+        "367643880984180.3959297518",
+        "611296360762263.1862191758"
+      ],
+      "adjacent_root_ratios": [
+        "2.76470588235294"
+      ],
+      "rolle_boson_eps_crit": "0.2257430160587213977817029",
+      "rc8_roots": [
+        "1",
+        "4"
+      ],
+      "fermion_eps_f_crit": "0.3573752145221342863082748"
+    },
+    "sm_quarks": {
+      "N": 2,
+      "shifted_by_a": false,
+      "shape_rho_exact": [
+        "19",
+        "83"
+      ],
+      "A_scale_exact_rational": "408/7885",
+      "roots_U33D_exact_rational": [
+        "408/415",
+        "408/95"
+      ],
+      "roots_U33D_60dps": [
+        "0.9831325301204819277108433734939759036145",
+        "4.294736842105263157894736842105263157895"
+      ],
+      "squarefree_kernels": [
+        42330,
+        9690
+      ],
+      "nominal_masses_GeV": [
+        "349258772814689.6854576558",
+        "729977660155861.8173073635"
+      ],
+      "adjacent_root_ratios": [
+        "4.36842105263158"
+      ],
+      "rolle_boson_eps_crit": "0.2185528952709867332843714",
+      "rc8_roots": [
+        "1",
+        "4"
+      ],
+      "fermion_eps_f_crit": "0.3540525946557473729091579"
+    },
+    "sm_leptons": {
+      "N": 2,
+      "shifted_by_a": false,
+      "shape_rho_exact": [
+        "23",
+        "163"
+      ],
+      "A_scale_exact_rational": "744/18745",
+      "roots_U33D_exact_rational": [
+        "744/815",
+        "744/115"
+      ],
+      "roots_U33D_60dps": [
+        "0.9128834355828220858895705521472392638037",
+        "6.469565217391304347826086956521739130435"
+      ],
+      "squarefree_kernels": [
+        151590,
+        21390
+      ],
+      "nominal_masses_GeV": [
+        "336549503281353.461637571",
+        "895939817706740.1649301949"
+      ],
+      "adjacent_root_ratios": [
+        "7.08695652173913"
+      ],
+      "rolle_boson_eps_crit": "0.2124240685922320039250182",
+      "rc8_roots": [
+        "1",
+        "4"
+      ],
+      "fermion_eps_f_crit": "0.351010580491582191606647"
+    },
+    "dark_majorana_chi": {
+      "N": 2,
+      "shifted_by_a": false,
+      "shape_rho_exact": [
+        "29",
+        "311"
+      ],
+      "A_scale_exact_rational": "272/9019",
+      "roots_U33D_exact_rational": [
+        "272/311",
+        "272/29"
+      ],
+      "roots_U33D_60dps": [
+        "0.874598070739549839228295819935691318328",
+        "9.379310344827586206896551724137931034483"
+      ],
+      "squarefree_kernels": [
+        5287,
+        493
+      ],
+      "nominal_masses_GeV": [
+        "329416651281538.0639020867",
+        "1078764741762375.607372607"
+      ],
+      "adjacent_root_ratios": [
+        "10.7241379310345"
+      ],
+      "rolle_boson_eps_crit": "0.2085797337666455343297128",
+      "rc8_roots": [
+        "1",
+        "4"
+      ],
+      "fermion_eps_f_crit": "0.3490056140264927851828218"
+    }
+  },
+  "symbolic_family_theorems_verified": {
+    "Q_2": {
+      "Q_at_0": 1,
+      "EOM_square_factorization_exact": true,
+      "leading_UV_coeff": "prod_{j=1}^2 r_j^(-1)",
+      "propagator_falloff_boson": "p^(-6)",
+      "partial_fraction_identity_residual": 0,
+      "superconvergence_rules_verified": 2,
+      "superconvergence_N_moment_residual": 0,
+      "alternating_residue_signs_proven": [
+        -1,
+        1
+      ]
+    },
+    "Q_3": {
+      "Q_at_0": 1,
+      "EOM_square_factorization_exact": true,
+      "leading_UV_coeff": "prod_{j=1}^3 r_j^(-1)",
+      "propagator_falloff_boson": "p^(-8)",
+      "partial_fraction_identity_residual": 0,
+      "superconvergence_rules_verified": 3,
+      "superconvergence_N_moment_residual": 0,
+      "alternating_residue_signs_proven": [
+        -1,
+        1,
+        -1
+      ]
+    },
+    "Q_4": {
+      "Q_at_0": 1,
+      "EOM_square_factorization_exact": true,
+      "leading_UV_coeff": "prod_{j=1}^4 r_j^(-1)",
+      "propagator_falloff_boson": "p^(-10)",
+      "partial_fraction_identity_residual": 0,
+      "superconvergence_rules_verified": 4,
+      "superconvergence_N_moment_residual": 0,
+      "alternating_residue_signs_proven": [
+        -1,
+        1,
+        -1,
+        1
+      ]
+    },
+    "Q_s_scalaron": {
+      "Q_s_at_minus_a": 1,
+      "EOM_square_factorization_exact": true,
+      "partial_fraction_identity_residual": 0,
+      "superconvergence_rules_verified": 4
+    },
+    "U31D_exact_broken_EW_dipole_free": {
+      "det_K_2x2_exact": "(Q2(z)*Q3(z)/alpha) * (z + xi*eps)^2",
+      "inverse_identity_residual": 0,
+      "dipole_numerator_at_minus_xi_eps": 0,
+      "alpha_exact": "xi * Q3(-xi*eps) / Q2(-xi*eps)"
+    },
+    "coupled_Z_photon_distinct_Q32_Q31": {
+      "det_K_ZA_T_exact": "z * [z * Q_{3,2}(z) * Q_{3,1}(z) + eps_Z * (s_W^2 * Q_{3,2}(z) + c_W^2 * Q_{3,1}(z))]",
+      "photon_massless_exact": true,
+      "photon_residue_at_z0": 1,
+      "Z_photon_mixing_at_z0": 0,
+      "Z_transverse_inverse_at_z0": "1/eps_Z (matches K_{ZZ,L}^{-1}(0), zero spurious 1/p^2 pole)"
+    },
+    "U31D_exact_scalaron_Higgs_congruence": {
+      "det_K_E_minus_Fphi_FH": 0,
+      "detuning_from_field_redefinition": 0
+    }
+  }
+}

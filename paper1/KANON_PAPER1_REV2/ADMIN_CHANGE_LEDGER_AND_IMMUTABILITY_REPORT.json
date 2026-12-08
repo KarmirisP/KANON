@@ -1,0 +1,236 @@
+{
+  "manuscript": "KANON_PAPER1_REV2",
+  "predecessor": "KANON_PAPER1_REV1",
+  "pdf_size_bytes": 1137182,
+  "display_equations_count_rev1": 122,
+  "display_equations_count_rev2": 122,
+  "display_equations_identical": true,
+  "total_diff_hunks": 17,
+  "disallowed_diff_hunks": [],
+  "classified_diff_hunks": [
+    {
+      "tag": "replace",
+      "old_lines": [
+        69,
+        69
+      ],
+      "new_lines": [
+        69,
+        69
+      ],
+      "category": "administrative_title_revision"
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        94,
+        94
+      ],
+      "new_lines": [
+        94,
+        94
+      ],
+      "category": "verified_bibliography_citation_repair"
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        101,
+        101
+      ],
+      "new_lines": [
+        101,
+        101
+      ],
+      "category": "verified_bibliography_citation_repair"
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        104,
+        104
+      ],
+      "new_lines": [
+        104,
+        107
+      ],
+      "category": "ai_assisted_methodology_and_v1_archive_citation"
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        633,
+        633
+      ],
+      "new_lines": [
+        636,
+        636
+      ],
+      "category": "verified_bibliography_citation_repair"
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        656,
+        656
+      ],
+      "new_lines": [
+        659,
+        659
+      ],
+      "category": "verified_bibliography_citation_repair"
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        659,
+        659
+      ],
+      "new_lines": [
+        662,
+        662
+      ],
+      "category": "verified_bibliography_citation_repair"
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        722,
+        722
+      ],
+      "new_lines": [
+        725,
+        725
+      ],
+      "category": "verified_bibliography_citation_repair"
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        734,
+        734
+      ],
+      "new_lines": [
+        737,
+        737
+      ],
+      "category": "verified_bibliography_citation_repair"
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        746,
+        746
+      ],
+      "new_lines": [
+        749,
+        749
+      ],
+      "category": "verified_bibliography_citation_repair"
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        753,
+        753
+      ],
+      "new_lines": [
+        756,
+        756
+      ],
+      "category": "verified_bibliography_citation_repair"
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        1785,
+        1785
+      ],
+      "new_lines": [
+        1788,
+        1788
+      ],
+      "category": "verified_bibliography_citation_repair"
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        1839,
+        1839
+      ],
+      "new_lines": [
+        1842,
+        1842
+      ],
+      "category": "verified_bibliography_citation_repair"
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        1928,
+        1928
+      ],
+      "new_lines": [
+        1931,
+        1931
+      ],
+      "category": "availability_provenance_and_acknowledgements_ai_disclosure"
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        1938,
+        1947
+      ],
+      "new_lines": [
+        1941,
+        1950
+      ],
+      "category": "availability_provenance_and_acknowledgements_ai_disclosure"
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        1954,
+        1954
+      ],
+      "new_lines": [
+        1957,
+        1957
+      ],
+      "category": "availability_provenance_and_acknowledgements_ai_disclosure"
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        1958,
+        1958
+      ],
+      "new_lines": [
+        1961,
+        1985
+      ],
+      "category": "ai_assisted_methodology_and_v1_archive_citation"
+    }
+  ],
+  "bibliography_repairs": [
+    "Replaced mis-titled Anselmi2026FakeonRenorm (arXiv:2604.23215 was 'Fractions and Fakeons in QFT') with verified Anselmi2023PVExtQG (Eur. Phys. J. C 83, 1066 (2023), arXiv:2207.12401, doi:10.1140/epjc/s10052-023-12220-4).",
+    "Added formal Zenodo v1.0.0 software citation Karmiris2026_KANON_v1 (version DOI 10.5281/zenodo.24968103, concept DOI 10.5281/zenodo.24968102, GitHub commit 27600ea0046b9a39517aa132cb148ce1c7ec4cf0)."
+  ],
+  "historical_archive_hashes": {
+    "Paper1_Rev1": "bd368d61aaf2a80a4ee863868444993013fb364f85ad0584ea906ae007b28fef",
+    "Paper2_Rev2": "351d86baa28824ae25598ea0c353a829d982ddede0d42fbc4e76f11943736f27",
+    "StageA": "3f0515663f10efba88efbb4c6bf86f283b8914ec16177a28bed69883985bf892"
+  },
+  "checks": {
+    "C1_zero_latex_errors_and_pdf_compiled": true,
+    "C2_zero_undefined_refs_citations_bibtex_errors": true,
+    "C3_display_equations_100pct_identical_to_Rev1": true,
+    "C4_all_tex_diff_hunks_strictly_administrative": true,
+    "C5_obligations_B1_B24_Q1_Q3_UVC4_UVC6_and_etymology_preserved": true,
+    "C6_public_GitHub_Zenodo_DOI_links_and_zero_gdrive": true,
+    "C7_IOP_AI_disclosure_present_and_zero_Paper3_content": true,
+    "C8_all_historical_master_archives_untouched": true
+  },
+  "elapsed_s": 0.043
+}

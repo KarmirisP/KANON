@@ -1,0 +1,231 @@
+{
+  "ledger_id": "KANON_MATHEMATICAL_FOUNDATIONS_PROOF_DEPENDENCY_LEDGER_V2_FINAL",
+  "manuscript": "KANON_PAPER1_FINAL.tex",
+  "epistemic_taxonomy": [
+    "PROVEN",
+    "CONDITIONAL",
+    "NUMERICAL_BENCHMARK",
+    "OPEN",
+    "PENDING_ORIGINAL_SOURCE_AUDIT"
+  ],
+  "theorems": [
+    {
+      "id": "Thm-1",
+      "manuscript_section": "Section 2 (Weighted UV Power Counting)",
+      "title": "Weighted UV Superrenormalizability, Depth-1 Forest Collapse, and Operator Weight Taxonomy",
+      "status": "PROVEN",
+      "domain": "All connected 1PI graphs in Euclidean/dimensional-regularized KANON with local vertices W_v <= 10 and propagator falloff d_e = 10 - W_{e,1} - W_{e,2}",
+      "published_dependencies": [
+        "Zimmermann (1969) forest formula",
+        "Anselmi (2014/2015) weighted dimensional regularization [arXiv:1405.3110, 1501.07014]"
+      ],
+      "internal_authorities": [
+        "KANON_U19F (KANON_U19F_POWER_COUNTING_LEDGER.json)",
+        "KANON_U33D (U33D_RENORMALIZATION_THEOREM.tex)",
+        "KANON_U48A (SM+Yukawa bound)"
+      ],
+      "independent_verification": "companion/verify_kanon_foundations_all.py Block 1 (symbolic Euler topological identity, 12 propagator blocks, Higgs W=4 vs W=6/7/8 audit)",
+      "exceptional_or_degenerate_cases": "Overlapping 1-loop subdivergences inside L >= 2 graphs (e.g. 2-loop pure-graviton sunrise) are NOT disjoint; handled by complete Zimmermann forest sum with Depth-1 non-nesting (U19F withdrawal of U19E disjointness claim)."
+    },
+    {
+      "id": "Thm-2",
+      "manuscript_section": "Section 3 (Spectrum and Constructive Nonresonance)",
+      "title": "Admissible Polynomial Family, Vandermonde Sum Rules, Broken-Phase Coupled Hessians, and Constructive Nonresonance",
+      "status": "PROVEN",
+      "domain": "Open-dense nonresonant domain Theta_gen of admissible roots 0 < r_{s,1} < ... < r_{s,N} (and a < r_{sc,1} < ... < r_{sc,4}) below exact Rolle/IVT critical thresholds eps_crit",
+      "published_dependencies": [
+        "Besicovitch (1940) Q-linear independence of square roots of distinct square-free integers",
+        "Rolle's theorem / Intermediate Value Theorem"
+      ],
+      "internal_authorities": [
+        "KANON_U33D (U33D_ADMISSIBLE_POLYNOMIAL_THEOREM.tex, U33D_COUPLED_SPECTRUM.json)",
+        "KANON_NR1 (NR1_PRIORITY1_BV_SPECIALIZATION.json)"
+      ],
+      "independent_verification": "companion/verify_kanon_foundations_all.py Block 2 (symbolic N=2,3,4 partial fractions & sum rules, broken-EW neutral determinant, scalaron-Higgs congruence); B_U33D 60-digit interval certification is NUMERICAL_BENCHMARK",
+      "exceptional_or_degenerate_cases": "Measure-zero rational/dyadic resonant locus (e.g. frozen RC8 M_2 = 2 M_1 = sqrt(8) M_*) violates M3 and triggers Theorem 6 obstruction; ultra-high multiplicity L >= 10^10 light-SM combinations excluded at finite precision (HYP-U33D-HIGH-MULTIPLICITY-ULTRALIGHT)."
+    },
+    {
+      "id": "Thm-3",
+      "manuscript_section": "Section 4 (Gauge and BV Structure)",
+      "title": "Classical BV Master Equation, Broken-Phase Dipole-Free R_xi Gauge Fixing, and Spatial Special-Gauge Transfer",
+      "status": "CONDITIONAL",
+      "condition_scope": "Classical (S_BV, S_BV) = 0, dipole-free broken-phase alpha_V(xi_V) > 0, and Euclidean BMHV 1-loop constructive restoration X_1 are PROVEN; full higher-derivative (W_v <= 10) curved-space spatial special-gauge transfer and explicit all-orders-in-(phi, h) closed-form tabulation of X_1 are tracked under Qualification Q2",
+      "published_dependencies": [
+        "Batalin-Vilkovisky (1981/1983)",
+        "Barnich-Brandt-Henneaux (1995/2000) local BRST cohomology",
+        "Piguet-Sorella (1995) Algebraic Renormalization",
+        "Anselmi (2015, 2019, 2026) [arXiv:1501.06692, 1909.04955, 2604.23215]"
+      ],
+      "internal_authorities": [
+        "KANON_U19F",
+        "KANON_U24",
+        "KANON_U33D",
+        "KANON_U48A",
+        "KANON_NR1"
+      ],
+      "independent_verification": "Block 2 (algebraic gauge-fixing determinant & congruence); U48A/NR1 4D continuum broken-phase (t,b) ST checks (~1e-11) are NUMERICAL_BENCHMARK",
+      "exceptional_or_degenerate_cases": "When Q_{3,2} != Q_{3,1} (as in NR1), R_xi gauge fixing must weight W^3 and B in the unbroken basis to preserve dipole-free positivity; O(z^3) UV gamma-Z kinetic mixing vanishes at z=0."
+    },
+    {
+      "id": "Thm-4",
+      "manuscript_section": "Section 5 (Chiral Anomaly Cancellation)",
+      "title": "Q_2 Endomorphism Factorization, All-Order Chiral Anomaly Cancellation, and Yukawa Non-Renormalization of H^1(s|d)",
+      "status": "PROVEN",
+      "domain": "Any chiral gauge+Yukawa+Majorana matter sector satisfying AD1 (vanishing gauge/mixed-grav/Witten anomalies) and AD2 (W_v <= 10) with Euclidean-positive Q_{2,f}(z) >= 1",
+      "published_dependencies": [
+        "Adler-Bardeen (1969)",
+        "Fujikawa (1979)",
+        "Witten (1982) global SU(2) anomaly",
+        "Breitenlohner-Maison (1977) dimensional regularization",
+        "Barnich-Brandt-Henneaux (2000)"
+      ],
+      "internal_authorities": [
+        "KANON_U48A (Part 1)",
+        "KANON_NR1 (Priority 1)",
+        "KANON_U33D (Audit #2 CP anomaly counterexample)"
+      ],
+      "independent_verification": "companion/verify_kanon_foundations_all.py Block 3 (all 6 perturbative anomaly traces, Witten 12 doublets, global B+L = +1/gen, Q_2 positivity)",
+      "exceptional_or_degenerate_cases": "Replaceable IR models with W_v = 8 CP-odd scalar quartics (e.g. complex 2HDM Im(lambda_5)) break naive CP-counting exclusion (U33D Audit #2), requiring AD1 + unbroken Ward identities rather than global C/CP invariance."
+    },
+    {
+      "id": "Thm-5",
+      "manuscript_section": "Section 6 (Spectral Optical Identities & Fakeon Prescription)",
+      "title": "Proper Graph-Labelled Fakeon Projection, Algebraic Spectral Optical Identities, and Resonant Obstruction Dichotomy",
+      "status": "PROVEN",
+      "domain": "Nonresonant simple-pole spectrum (M3) for algebraic spectral optical identities; exact frozen RC8 M_2 = 2 M_1 for the three-prescription obstruction theorem",
+      "published_dependencies": [
+        "Anselmi (2018, 2021, 2022, 2026) [arXiv:1801.00915, 2109.06889, 2202.10483, 2604.23215]",
+        "Melis-Piva (2023) [arXiv:2209.05547]"
+      ],
+      "internal_authorities": [
+        "KANON_GATE01_CONSOLIDATED",
+        "KANON_GATE01_ADDENDUM",
+        "KANON_U44D",
+        "KANON_U45D",
+        "KANON_U45A"
+      ],
+      "independent_verification": "companion/verify_kanon_foundations_all.py Block 4 (RC8 P1/P2/P3 obstruction quadrature & symbolic identities); U45A 64-entry cut-local ledger is NUMERICAL_BENCHMARK",
+      "exceptional_or_degenerate_cases": "Exact resonance M_2 = 2 M_1 (frozen RC8 under Scheme II locked poles) is genuinely obstructed across all three prescriptions P1 (O(eps^{-1/2}) delta), P2 (open-set L=3 Cutkosky defect), and P3 (O(eps^{-3/2}), O(eps^{-2}) divergences)."
+    },
+    {
+      "id": "Thm-6",
+      "manuscript_section": "Section 7 (Distributional Threshold Lemmas)",
+      "title": "Relativistic Kinematic Exclusion, Convex Transversality, Hilbert Interchange Counterexample, and Microlocal Joint-Limit Criterion",
+      "status": "CONDITIONAL",
+      "condition_scope": "Kinematic exclusion (sub-threshold), convex transversality (single/edge-disjoint super-threshold), Hilbert counterexample (+pi^2 contact term), U45S (pi/2)delta(x) obstruction, and Poincare-Bertrand contact theorem are PROVEN; coupled k >= 2 multi-vertex positive-cone collinear spatial pinches at L >= 3 remain OPEN (Boundary B1) and non-compact spatial fiber pushforward decay estimates are tracked under Qualification Q3",
+      "published_dependencies": [
+        "Hormander (1983) Theorems 8.2.10 (wavefront product) and 8.2.12 (pushforward)",
+        "Gel'fand-Shilov tempered distributions"
+      ],
+      "internal_authorities": [
+        "KANON_GATE01_CONSOLIDATED",
+        "KANON_U39D_ADDENDUM",
+        "KANON_U44D",
+        "KANON_U45D",
+        "MF-REC-04 (reconstructing unrecovered U45S identities)"
+      ],
+      "independent_verification": "companion/verify_kanon_foundations_all.py Block 4 (exact Cauchy-Schwarz, flipped G_{2L,5} gradient, exact Hilbert contour residues, U45S exact residue)",
+      "exceptional_or_degenerate_cases": "U45D Stage 3's finite-momentum crossing claim for G_{2L,5} is formally retracted; coupled k >= 2 collinear spatial pinches at L >= 3 lie outside Hormander's first-order criterion (Boundary B1)."
+    },
+    {
+      "id": "Thm-7",
+      "manuscript_section": "Section 8 (Tree-Level Low-Energy Matching)",
+      "title": "EOM-Square Tree-Level On-Shell Universality and Vieta N-1 Maximum Low-Energy Matching Bound",
+      "status": "PROVEN",
+      "domain": "Arbitrary admissible EOM-square UV polynomials Q_N(z) = 1 + z P_{N-1}(z) and shifted scalaron Q_s(z)",
+      "published_dependencies": [
+        "Vieta's elementary symmetric polynomial bijection"
+      ],
+      "internal_authorities": [
+        "KANON_U33D (Vieta N-1 theorem)",
+        "MF-REC-01 (independent tree-level universality proof; historical U34 not recovered)"
+      ],
+      "independent_verification": "companion/verify_kanon_foundations_all.py Block 2 (symbolic Vieta/Vandermonde identities)",
+      "exceptional_or_degenerate_cases": "Matching all N Taylor derivatives Q_N^{(k)}(0) uniquely locks the root multiset (collapsing back to frozen RC8 if RC8 derivatives are matched); off-shell Green's functions differ at O(p^2/M_*^2)."
+    },
+    {
+      "id": "Thm-8",
+      "manuscript_section": "Section 9 (Explicit One-Loop Gravitational Counterterms)",
+      "title": "One-Loop Pure-Gravity Logarithmic Counterterms — Source-Audited Four-Level Classification",
+      "status": "CONDITIONAL",
+      "condition_scope": "Four-level audit complete: (1) Source authentication: standalone U42 (8fff9299..., 39/39 checks), U44G (b0747dda..., 26/26 checks + 12 65-digit quadratures), and U46G (0bc04afa..., exact peer digest match, 16/16 checks + 10 harmonic sums) recovered and live-executed; (2) Algebraic reproduction: Ricci-flat 254/45 - 63/8 = -803/360 and S^1 x S^3 exact TT + vector-orbit + 2D scalar-DeWitt quotient = 3(b^2-2c)+6Kb-107K^2 => c_R = -107/36; (3) Independent spectral cross-check: U46G equal-radius S^2 x S^2 Schur-complement compressed determinant with low-angular strips yields 406/45 - 54 = -2024/45, reproducing c_C + c_E = -803/360 with U43 without U42; (4) General-background mathematical proof remains OPEN under Boundary B2 (U46G adopts U43's common high-frequency gauge quotient on an Einstein manifold and does NOT close general non-Einstein nabla_alpha R_{mu nu} != 0 Hessians or independent curved-space BV measure normalization).",
+      "published_dependencies": [
+        "Vassilevich (2003) heat-kernel expansion",
+        "Christensen-Duff (1979/1980) S^4 spectrum",
+        "Barvinsky-Vilkovisky (1985) generalized Schwinger-DeWitt technique",
+        "Asorey-Lopez-Shapiro (1997) higher-derivative gravity"
+      ],
+      "internal_authorities": [
+        "KANON_U42 (recovered 8fff9299..., 39/39 PASS)",
+        "KANON_U44G (recovered b0747dda..., 26/26 PASS)",
+        "KANON_U46G (recovered 0bc04afa..., 16/16 PASS)",
+        "KANON_U42D / U45D / GATE01_CONSOLIDATED / U48A"
+      ],
+      "independent_verification": "companion/verify_kanon_foundations_all.py Blocks 6 & 8 + live execution of U42, U44G, U46G verifiers",
+      "exceptional_or_degenerate_cases": "General non-Einstein curved-space Hessian (nabla_alpha R_{mu nu} != 0) and independent curved-space BV measure normalization remain OPEN under Boundary B2."
+    },
+    {
+      "id": "Thm-9",
+      "manuscript_section": "Section 10 (Scalaron, Gauge, Higgs & Matter Counterterms)",
+      "title": "Reconciled General-N EOM-Square Yang-Mills Beta Function, Exact Gauge-Independent Higgs W=4 Residue, and Coupled Matter-Scalaron Curved-Space Counterterms",
+      "status": "PROVEN",
+      "condition_scope": "General-N EOM-square Yang-Mills b_YM(N) = (34+15N-6N^2)/6 C_A (N=3 -> 25/6 C_A), exact W=4 Higgs mass residue, scalaron factorization [2 Tr log D + Tr log P]_UV, matter (C_0, C_1) = (3384, -143) on RC8, and exact curvature-squared matter+scalaron triple (+419/120, -797/180, -91/72) are PROVEN. The previously open non-Einstein longitudinal rough-Laplacian mathring{R}_{mu nu}^2 ambiguity (+2 mathring{R}_{mu nu}^2) is RESOLVED by recovered U41 Section 3 (exact S^1 x S^3 Hodge-transverse compressed operator Pi_T L^2 Pi_T = t^2 - 4k^2 + 4k^2/t, 25/25 symbolic + 50-digit quadrature => B_4(Q_3 gauge) = (-1/5, -13/180, -1/8)).",
+      "published_dependencies": [
+        "Gross-Wilczek / Politzer (1973) N=0 control",
+        "Grinstein-O'Connell-Wise (2008) N=1 Lee-Wick control",
+        "Asorey-Falceto-Rachwal (2021) [arXiv:2012.15693] operator comparison",
+        "Vassilevich (2003) 4D Seeley-DeWitt a_0, a_2, a_4"
+      ],
+      "internal_authorities": [
+        "KANON_U40 (recovered c2f78cb2..., 43/43 PASS)",
+        "KANON_U41 (recovered 76694b62..., 25/25 PASS + 50-digit integrals)",
+        "KANON_U47 (recovered 8c5b8a47..., 23/23 PASS)",
+        "MF-CORR-NR1-01 (superseding NR1 37/6 C_A)",
+        "MF-REC-02 / MF-REC-03",
+        "KANON_GATE03A / DAWN_GRAVAUDIT_BARYOGENESIS / KANON_U39D_ADDENDUM"
+      ],
+      "independent_verification": "companion/verify_kanon_foundations_all.py Blocks 5, 6 & 8 + live execution of U40, U41, U47 verifiers",
+      "exceptional_or_degenerate_cases": "NR1's commuting approximation (46-3N)/6 C_A agrees accidentally at N=1,2 and fails by -(N-1)(N-2) C_A = -2 C_A at N=3; pure EOM-square YM loses AF at N >= 4; ununified SM loses AF in all 3 couplings above M_*."
+    },
+    {
+      "id": "Thm-10",
+      "manuscript_section": "Section 11 (Parameter Nonclosure & Sufficient Subtraction)",
+      "title": "Four-Codimension Parameter Tangent Obstruction and Sufficient Local W <= 4 Subtraction Architecture",
+      "status": "PROVEN",
+      "domain": "Bare finite-parameter KANON action space M_bare inside local invariant W <= 4 counterterm space V_{W<=4}^{inv} and broken-phase physical normalization map",
+      "published_dependencies": [
+        "Implicit function theorem / Jacobian rank criterion",
+        "Zimmermann BPHZ subtraction scheme"
+      ],
+      "internal_authorities": [
+        "KANON_U33D (U33D_RENORMALIZATION_THEOREM.tex, exact 5x5 Jacobian det = 2 v^2)",
+        "KANON_U39D_ADDENDUM (Laurent R/y, R y^2 Proposition 1)",
+        "MF-REC-05 (complete 4-codimension obstruction synthesis; historical U48 not recovered)"
+      ],
+      "independent_verification": "companion/verify_kanon_foundations_all.py Block 7 (exact symbolic Laurent expansion, bare vs 1-loop curvature-squared sum, exact 5x5 Jacobian & 5x4 rank)",
+      "exceptional_or_degenerate_cases": "Strict W <= 4 renormalization (Architecture A) achieves exact 1-loop UV termination S_{ct,div}^{(L>=2)} = 0 but leaves m_H^2, m_f as finite radiative functions of bare (lambda_H, Y_f); locking both Z_{H,phys}=1 and m_H^2 requires Architecture B (finite W in {6,7,8} locks), preserving Depth-1 superrenormalizability."
+    },
+    {
+      "id": "Thm-11",
+      "manuscript_section": "Section 12 (Conditional Master Theorem & Residual Obligations)",
+      "title": "Conditional All-Order Perturbative Consistency Theorem for the KANON Universal UV Platform",
+      "status": "CONDITIONAL",
+      "condition_scope": "Closed within flat-space perturbative scope under Anselmi's external-invariant average continuation (R1-R4) and Microscopic Assumptions M1-M6, explicitly conditional on: (B1) L >= 3 unintegrated coupled collinear spatial pinches, (B2) off-shell non-Einstein curved-space counterterms & original U44G/U46G source audit, (Q1-Q3) BPHZL/IR subtraction, special-gauge BV transfer, and non-compact spatial pushforward decay estimates, plus non-perturbative/UV-RG obligations (HYP-UV-RG-LANDAU, HYP-MASSLESS-SOFT-FK, HYP-NONPERT-GRAVITY).",
+      "published_dependencies": [
+        "Anselmi [1801.00915, 1909.04955, 2109.06889, 2202.10483, 2604.23215, 1501.06692]",
+        "Breitenlohner-Maison (1977)",
+        "Lowenstein-Zimmermann-Speer (1975/1976)",
+        "KLN (1962/1964), Weinberg (1965), Kulish-Faddeev (1970)"
+      ],
+      "internal_authorities": [
+        "KANON_GATE01_CONSOLIDATED",
+        "KANON_GATE01_ADDENDUM",
+        "KANON_U33D",
+        "KANON_U48A",
+        "MF-CORR-NR1-01"
+      ],
+      "independent_verification": "Integrated verification across companion/verify_kanon_foundations_all.py Blocks 0-7",
+      "exceptional_or_degenerate_cases": "Explicitly does NOT claim unconditional all-loop Lorentzian constructive closure, does NOT claim unconditional full UV completion (Abelian U(1)_Y Landau pole requires non-Abelian UV embedding such as Spin(10)), and does NOT cover non-perturbative quantum gravity."
+    }
+  ]
+}
