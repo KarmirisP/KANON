@@ -1,0 +1,207 @@
+{
+  "document": "PAPER3_PREREGISTRATION",
+  "timestamp_utc": "2026-12-08T09:20:53.816508+00:00",
+  "primary_hypothesis": "Frozen KANON-CB80 (80% charge-balanced asymmetric SIDM at m_D=30 GeV, m_V=23.435159 MeV, alpha_D=0.0015623439, C_cond=0.50 + 20% PeV Majorana CDM, ZERO retuning of microphysics) improves matched-nuisance rotation-curve fits over pure collisionless CDM in external dwarf irregulars without violating massive spiral, galaxy-group, or massive-cluster density profiles, while maintaining consistent native mixed-DM cosmology.",
+  "frozen_microphysics_CB80": {
+    "f_SIDM": 0.8,
+    "f_PeV": 0.2,
+    "m_D_GeV": 30.0,
+    "m_V_MeV": 23.435159186074507,
+    "alpha_D": 0.0015623439457383005,
+    "C_cond": 0.5,
+    "g_cog": 0.011661043935064796,
+    "sin_phi_CP": 0.5,
+    "m_PeV_PeV": 9.701082876220921,
+    "Omega_SIDM_h2": 0.096,
+    "Omega_PeV_h2": 0.024,
+    "CB7_status": "PARTIAL_YUKAWA_SECTOR_IMPROVEMENT_WITH_UNRESOLVED_THRESHOLDS (CB6 calibrated EFT preserved)"
+  },
+  "predefined_comparison_branches": [
+    "CDM (f=0.00)",
+    "CB75 (f=0.75)",
+    "CB80 (f=0.80, primary)",
+    "CB90 (f=0.90)",
+    "CB100 (f=1.00)"
+  ],
+  "historical_exposure_ledger_and_dataset_classification": {
+    "CLASS_1_HISTORICAL_CALIBRATION_REGRESSION": [
+      {
+        "dataset": "SPARC (Lelli+2016c, 175 total / 131 quality)",
+        "prior_exposure": "KANON K14B/K15/K16 + pre-KANON MODEL184/PROGRAMME_U/RFP/NF3"
+      },
+      {
+        "dataset": "SLACS strong lenses (Auger+2009)",
+        "prior_exposure": "KANON K17 + pre-KANON MODEL184/GATE60R"
+      },
+      {
+        "dataset": "MW dSphs {Draco, Sculptor, Carina, Fornax}",
+        "prior_exposure": "KANON K17 + pre-KANON GATE60_STAGE4B"
+      },
+      {
+        "dataset": "Clusters {Abell 1689, Abell 520, El Gordo, Bullet, A383, A2390, Vikhlinin-10}",
+        "prior_exposure": "KANON K17 + pre-KANON GATE60_STAGE4D & IND_V38/V40"
+      }
+    ],
+    "CLASS_2_EXTERNAL_VALIDATION_NO_KNOWN_PRIOR_FITTING": [
+      {
+        "dataset": "LITTLE THINGS (Oh+2015, AJ 149, 180; VizieR J/AJ/149/180)",
+        "n_objects": 17,
+        "objects": [
+          "CVnIdwA",
+          "DDO_101",
+          "DDO_126",
+          "DDO_133",
+          "DDO_210",
+          "DDO_216",
+          "DDO_43",
+          "DDO_50",
+          "DDO_52",
+          "DDO_70",
+          "DDO_87",
+          "HARO_36",
+          "IC_10",
+          "IC_1613",
+          "NGC_1569",
+          "UGC_8508",
+          "WLM"
+        ],
+        "excluded_SPARC_overlap": [
+          "DDO_154",
+          "DDO_168",
+          "NGC_2366"
+        ]
+      },
+      {
+        "dataset": "GHASP Massive Spirals (Epinat+2008 J/MNRAS/388/500 + Korsaga+2019 J/MNRAS/482/154)",
+        "n_objects": 44,
+        "objects": [
+          "UGC10075",
+          "UGC10521",
+          "UGC10757",
+          "UGC11300",
+          "UGC11470",
+          "UGC11670",
+          "UGC01317",
+          "UGC01437",
+          "UGC01655",
+          "UGC03334",
+          "UGC03463",
+          "UGC03521",
+          "UGC03528",
+          "UGC03740",
+          "UGC03876",
+          "UGC03915",
+          "UGC04026",
+          "UGC04256",
+          "UGC04820",
+          "UGC05045",
+          "UGC05228",
+          "UGC05251",
+          "UGC05510",
+          "UGC05842",
+          "UGC06521",
+          "UGC07021",
+          "UGC07045",
+          "UGC07154",
+          "UGC07876",
+          "UGC07901",
+          "UGC08709",
+          "UGC08852",
+          "UGC00089",
+          "UGC08900",
+          "UGC08937",
+          "UGC09179",
+          "UGC09248",
+          "UGC09358",
+          "UGC09363",
+          "UGC00094",
+          "UGC09576",
+          "UGC09736",
+          "UGC09866",
+          "UGC09943"
+        ],
+        "excluded_SPARC_aliases": [
+          "UGC11597",
+          "UGC7766",
+          "UGC8334",
+          "UGC8403"
+        ]
+      },
+      {
+        "dataset": "Disjoint MW dSphs (McConnachie+2012 + Battaglia+2022 Gaia eDR3 orbits)",
+        "n_objects": 8,
+        "objects": [
+          "Ursa_Minor",
+          "Sextans",
+          "Leo_I",
+          "Leo_II",
+          "Canes_Venatici_I",
+          "Ursa_Major_I",
+          "Bootes_I",
+          "Hercules"
+        ]
+      },
+      {
+        "dataset": "Newman+2013 Relaxed Clusters (ApJ 765, 25; disjoint subset excluding A383 & A2390)",
+        "n_objects": 5,
+        "objects": [
+          "MS2137",
+          "A963",
+          "A611",
+          "A2537",
+          "A2667"
+        ]
+      },
+      {
+        "dataset": "Newman+2015 Galaxy-Group Strong Lenses (ApJ 814, 26; all 10 disjoint)",
+        "n_objects": 10,
+        "objects": [
+          "CSWA107",
+          "CSWA141",
+          "CSWA164",
+          "CSWA165",
+          "CSWA6",
+          "CSWA7",
+          "EOCL",
+          "J09413",
+          "CSWA163",
+          "CSWA1"
+        ]
+      }
+    ],
+    "CLASS_3_INDEPENDENTLY_BLINDED": "NONE_CLAIMED (all datasets are public published catalogs; blind status is not manufactured)"
+  },
+  "matched_nuisance_priors_and_likelihoods": {
+    "SPARC_Protocol_A_fixed_baryons": "Ups_disk=0.5, Ups_bulge=0.7, gas=1.0 (strictly unscaled); free halo (log10 M200, log10 c200) with Dutton-Maccio (2014) lognormal c(M) prior sigma_log10c = 0.11 dex.",
+    "SPARC_Protocol_B_matched_nuisances": "Free (log10 M200, log10 c200, Ups_disk, Ups_bulge[if present], D_fac, Inc_deg) with IDENTICAL Li+18 Gaussian priors (Ups_d=0.5+-0.125, Ups_b=0.7+-0.175, D_fac=1.0+-eD/D, Inc=Inc_obs+-eInc, DM14 c(M) 0.11 dex); gas STRICTLY UNSCALED.",
+    "LITTLE_THINGS_external": "Fixed published unscaled baryon curve V_bar^2(R) = V_obs^2(R) - V_DM^2(R) (no gas rescaling); free halo (log10 M200, log10 c200) with identical DM14 c(M) prior (sigma = 0.11 dex) across all 5 branches; circular & Gnedin04 CDM responses both evaluated.",
+    "GHASP_external": "Exponential Freeman disk V_disk(r; h, L_D) + Hernquist bulge V_bul(r; r_e, L_B) with identical Bell-color M/L prior (sigma_log10_ML = 0.15 dex) + DM14 c(M) prior (0.11 dex); free (log10 M200, log10 c200, M/L_disk); circular & Gnedin04 CDM responses both evaluated.",
+    "MW_dSphs_external": "Forward zero-retuning prediction at DM14 median c200(M200) AND concentration-prior marginalized (+/-0.11 dex); Wolf (2010) V_1/2 with propagated distance + 10% anisotropy systematic; stratified by Gaia eDR3 r_peri (explicitly noting isolated halo != full tidal satellite evolution).",
+    "Newman2013_clusters_and_Newman2015_groups": "Separate dataset-specific likelihoods on inner DM slope beta_DM (0.003-0.03 r_200, Newman+13) and total slope gamma_tot / f_* (Newman+15) at observed M200 & BCG/BGG (R_e, M_*); never conflated.",
+    "data_vs_prior_reporting": "Data chi^2 and Gaussian prior penalties reported strictly separately for every object and population.",
+    "global_parameter_accounting": "3 globally calibrated SIDM microphysics parameters (m_D, m_V, alpha_D) + 1 discrete fraction family choice (f_SIDM in {0.75,0.80,0.90,1.00}) accounted explicitly in population-level comparisons; BIC used only where N_eff is defensible."
+  },
+  "numerical_failure_rules": {
+    "solver": "CB6D coupled two-component gravothermal solver (dense 80-pt Numerov table -> 100-pt LMFP/SMFP moments, N=112 shells, dt_factor=0.5, t_age=10.0 Gyr, both circular-action and Gnedin04 CDM responses).",
+    "fail_closed_criteria": "Require STATUS_OK == 0, |t_reached - t_target|/t_target < 1e-6, strictly positive densities/masses, HSE residual < 1e-4, and relative total energy error < 1e-3 (with N=224 convergence subset audit).",
+    "no_silent_exclusion": "Every failed object or likelihood evaluation is counted, logged, and reported in failure-rate tables."
+  },
+  "pre_registered_acceptance_and_falsification_criteria": {
+    "SUPPORTED": "CB80 beats matched CDM on Class 2 LITTLE THINGS dwarfs (median/total delta chi^2_data < -20 AND >60% of galaxies improved) AND does not significantly worsen Class 2 GHASP massive spirals (delta chi^2_data / N_gal <= +2.0) AND stays within 3 sigma on Class 2 Newman+13/15 clusters/groups AND native mixed-DM cosmology passes Planck+BK18+DESI+Pantheon+ within Delta chi^2 <= +5 vs Paper II.",
+    "MIXED": "CB80 improves Class 2 dwarfs or clusters/cosmology in some regimes while showing significant empirical tension (>3 sigma or worse fit than CDM) in another regime (e.g., compact dSphs, high-density spirals, or cluster inner slopes).",
+    "DISFAVORED": "CB80 fails to beat matched CDM on Class 2 LITTLE THINGS dwarfs OR is ruled out at >3 sigma by external clusters/groups or native mixed-DM cosmology.",
+    "INCOMPLETE": "Solver failure rate >10% or missing required validation phase."
+  },
+  "source_and_raw_data_sha256": {
+    "cb6d_solver": "43f87b81c321084e0a05d8a31f441d268f03ebd9d6380f6e0d7527326665ea63",
+    "p1a_audit": "53f11ef53444d9f4b599ff41cdb77653d5d19fb43525043a8f0c41392a8fe6ad",
+    "cb7_repair": "12f0e954cc247dc0f98a976af0290284f5a74e9ec1eecf595a08de282b16072c",
+    "lt_raw_rotdmbar": "011520bd5fb40cf5f73b57de1a019a1ea06acf5aabdb764aac1dce46d4342e4d",
+    "ghasp_raw_rc": "b9b7526bb6db343090ee7b847ba4dd7cd6bf2cb23c5860bcdfbb0fc94c9d1533",
+    "ghasp_raw_korsaga": "4a33c10cee4286647f232839b68215a78f1820600ba51d6bc0ae15e5e605d041",
+    "newman13_raw": "3c5a386a3f4fe6f43fc8cf91a2c35c75b0d0b724daec4d6957988affac200faf",
+    "newman15_raw": "fbf2883d1a025f2a838c0b2635f8303a80a148ddb99479f9897a99206098bc0d",
+    "battaglia22_raw": "16185402c026d128cda307b689a9a003819b92c24b303a913c44ddcf0fd42d86",
+    "mcconnachie12_raw": "3410f64ca8cc0dd6c77bc8147f32f048539273f7e1b034a3c9ff5480e2564f58"
+  }
+}

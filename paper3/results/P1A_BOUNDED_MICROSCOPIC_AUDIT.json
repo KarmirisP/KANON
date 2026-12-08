@@ -1,0 +1,284 @@
+{
+  "phase": "PHASE_0_AND_1A_BOUNDED_FINAL_MICROSCOPIC_AUDIT",
+  "authenticated_authorities": {
+    "CB6_master": {
+      "path": "/home/unbinder/projects/GRAVAUDIT_TOURNAMENT/KANON_UNIFIED_FRAMEWORK/research/KANON_PAPER3_CB6_CLOSURE/archives/KANON_PAPER3_CB6_CLOSURE_MASTER_BUNDLE.tar.gz",
+      "sha256": "3692c743e940456f787d4a30de2b28f1f8c649cb59ebf8297a7b49f3581b1c03",
+      "ok": true
+    },
+    "Paper1_Rev1": {
+      "path": "/home/unbinder/projects/GRAVAUDIT_TOURNAMENT/KANON_UNIFIED_FRAMEWORK/publications/KANON_PAPER1_REV1/KANON_PAPER1_REV1_MASTER_BUNDLE.tar.gz",
+      "sha256": "bd368d61aaf2a80a4ee863868444993013fb364f85ad0584ea906ae007b28fef",
+      "ok": true
+    },
+    "Paper2_Rev2": {
+      "path": "/home/unbinder/projects/GRAVAUDIT_TOURNAMENT/KANON_UNIFIED_FRAMEWORK/publications/KANON_PAPER2_REV2/KANON_PAPER2_REV2_MASTER_BUNDLE.tar.gz",
+      "sha256": "351d86baa28824ae25598ea0c353a829d982ddede0d42fbc4e76f11943736f27",
+      "ok": true
+    },
+    "Paper1_Rev2": {
+      "path": "/home/unbinder/projects/GRAVAUDIT_TOURNAMENT/KANON_UNIFIED_FRAMEWORK/publications/KANON_PAPER1_REV2/KANON_PAPER1_REV2_MASTER_BUNDLE.tar.gz",
+      "sha256": "f750b12a93b78812d6a1b6f8a93467d50090925f6af4fedbab1c94836961224a",
+      "ok": true
+    },
+    "Paper2_Rev3": {
+      "path": "/home/unbinder/projects/GRAVAUDIT_TOURNAMENT/KANON_UNIFIED_FRAMEWORK/publications/KANON_PAPER2_REV3/KANON_PAPER2_REV3_MASTER_BUNDLE.tar.gz",
+      "sha256": "14a3b601140428bbcc82909aed977ab315ef664108e3bcb53d4b45c40e12ef6e",
+      "ok": true
+    },
+    "StageA": {
+      "path": "/home/unbinder/projects/GRAVAUDIT_TOURNAMENT/KANON_UNIFIED_FRAMEWORK/research/KANON_S135_EQ_SOURCE_UNIFIED_CLOSURE/archives/KANON_S135_EQ_SOURCE_UNIFIED_CLOSURE_MASTER_BUNDLE.tar.gz",
+      "sha256": "3f0515663f10efba88efbb4c6bf86f283b8914ec16177a28bed69883985bf892",
+      "ok": true
+    }
+  },
+  "github_v1_0_0_commit": "27600ea0046b9a39517aa132cb148ce1c7ec4cf0",
+  "frozen_CB80_primary_benchmark": {
+    "f_SIDM": 0.8,
+    "f_PeV": 0.2,
+    "m_D_GeV": 30.0,
+    "m_V_MeV": 23.435159186074507,
+    "alpha_D": 0.0015623439457383005,
+    "C_cond": 0.5,
+    "g_cog": 0.011661043935064796,
+    "sin_phi_CP": 0.5,
+    "m_PeV_PeV": 9.701082876220921,
+    "Omega_SIDM_h2": 0.096,
+    "Omega_PeV_h2": 0.024
+  },
+  "predefined_comparison_branches": [
+    {
+      "f_SIDM": 0.75,
+      "f_PeV": 0.25,
+      "g_cog_calibrated": 0.011661043935064796,
+      "sin_phi_CP_calibrated": 0.4687481807450289,
+      "m_chi_PeV_PeV": 10.45017473970257,
+      "eta_each_from_common_ODE": 5.470422047637075e-12,
+      "fractional_hard_washout": 1.1161337076792677e-08,
+      "hard_ID_tau": 4.419218009948265e-08,
+      "hard_RIS_tau": 9.447670514591074e-13,
+      "Omega_PeV_h2": 0.029999999999999815,
+      "Omega_SIDM_h2_1200": 0.08999999999955736,
+      "Omega_SIDM_h2_2400": 0.09000000001447823,
+      "Omega_SIDM_h2_with_thermal_Sommerfeld": 0.08999987767844139,
+      "Omega_total_h2_2400": 0.12000000001447805,
+      "minority_r_2400": 3.424926405430838e-06,
+      "minority_r_with_Sommerfeld": 2.7452854881007347e-06,
+      "xi_RH_dark_charged": 0.25799320608445775,
+      "Delta_Neff_total": 0.004111984742479975
+    },
+    {
+      "f_SIDM": 0.8,
+      "f_PeV": 0.2,
+      "g_cog_calibrated": 0.011661043935064796,
+      "sin_phi_CP_calibrated": 0.5000000000037139,
+      "m_chi_PeV_PeV": 9.701082876220921,
+      "eta_each_from_common_ODE": 5.8351394974834765e-12,
+      "fractional_hard_washout": 1.1161340296439448e-08,
+      "hard_ID_tau": 4.419218009963542e-08,
+      "hard_RIS_tau": 9.447669471126084e-13,
+      "Omega_PeV_h2": 0.023999999999999834,
+      "Omega_SIDM_h2_1200": 0.09599999999973892,
+      "Omega_SIDM_h2_2400": 0.09600000000761143,
+      "Omega_SIDM_h2_with_thermal_Sommerfeld": 0.0959999401279805,
+      "Omega_total_h2_2400": 0.12000000000761127,
+      "minority_r_2400": 1.4843490273016405e-06,
+      "minority_r_with_Sommerfeld": 1.1724766809466077e-06,
+      "xi_RH_dark_charged": 0.2579932060844581,
+      "Delta_Neff_total": 0.004111984742479994
+    },
+    {
+      "f_SIDM": 0.9,
+      "f_PeV": 0.1,
+      "g_cog_calibrated": 0.011661043935064796,
+      "sin_phi_CP_calibrated": 0.5625013556238487,
+      "m_chi_PeV_PeV": 7.699754581471462,
+      "eta_each_from_common_ODE": 6.564547755128644e-12,
+      "fractional_hard_washout": 1.116134173972938e-08,
+      "hard_ID_tau": 4.4192180101594456e-08,
+      "hard_RIS_tau": 9.4476688949922e-13,
+      "Omega_PeV_h2": 0.011999999999999922,
+      "Omega_SIDM_h2_1200": 0.107999999999949,
+      "Omega_SIDM_h2_2400": 0.10800000000176277,
+      "Omega_SIDM_h2_with_thermal_Sommerfeld": 0.1079999859504755,
+      "Omega_total_h2_2400": 0.1200000000017627,
+      "minority_r_2400": 2.793258625881092e-07,
+      "minority_r_with_Sommerfeld": 2.142736345734522e-07,
+      "xi_RH_dark_charged": 0.25799320608445786,
+      "Delta_Neff_total": 0.004111984742479983
+    },
+    {
+      "f_SIDM": 1.0,
+      "f_PeV": 0.0,
+      "g_cog_calibrated": 0.011661043935064796,
+      "sin_phi_CP_calibrated": 0.6250017894947527,
+      "m_chi_PeV_PeV": 0.0,
+      "eta_each_from_common_ODE": 7.293945255703129e-12,
+      "fractional_hard_washout": 0.0,
+      "hard_ID_tau": 4.419218010042132e-08,
+      "hard_RIS_tau": 9.447671690107527e-13,
+      "Omega_PeV_h2": 0.0,
+      "Omega_SIDM_h2_1200": 0.11999999999605339,
+      "Omega_SIDM_h2_2400": 0.11999999999646271,
+      "Omega_SIDM_h2_with_thermal_Sommerfeld": 0.11999999677136493,
+      "Omega_total_h2_2400": 0.11999999999646271,
+      "minority_r_2400": 5.270681180922162e-08,
+      "minority_r_with_Sommerfeld": 3.9268905449863584e-08,
+      "xi_RH_dark_charged": 0.2579932060844581,
+      "Delta_Neff_total": 0.004111984742480002
+    }
+  ],
+  "dynamic_Z10_operator_charge_audit": {
+    "Sigma_i_Sigma_j_holomorphic": {
+      "Q_D": 0,
+      "X_sum": 4,
+      "X_mod_10": 4,
+      "allowed": false
+    },
+    "Sigma_i_Sigma_j_Z4_comparison": {
+      "Q_D": 0,
+      "X_sum": 4,
+      "X_mod_4": 0,
+      "allowed": true
+    },
+    "Sigma_4_holomorphic": {
+      "Q_D": 0,
+      "X_sum": 8,
+      "X_mod_10": 8,
+      "allowed": false
+    },
+    "Sigma_psiPlus_psiMinus_wrong_conj": {
+      "Q_D": 0,
+      "X_sum": 4,
+      "X_mod_10": 4,
+      "allowed": false
+    },
+    "Sigma_dag_psiPlus_psiMinus_desired": {
+      "Q_D": 0,
+      "X_sum": 0,
+      "X_mod_10": 0,
+      "allowed": true
+    },
+    "Sigma_nu_nu_wrong_conj": {
+      "Q_D": 0,
+      "X_sum": 4,
+      "X_mod_10": 4,
+      "allowed": false
+    },
+    "Sigma_dag_nu_nu_desired": {
+      "Q_D": 0,
+      "X_sum": 0,
+      "X_mod_10": 0,
+      "allowed": true
+    },
+    "Sigma_dag_Sigma_Hermitian_mass": {
+      "Q_D": 0,
+      "X_sum": 0,
+      "X_mod_10": 0,
+      "allowed": true
+    },
+    "m_f_fL_fRc_light_Dirac_mass": {
+      "Q_D": 0,
+      "X_sum": 0,
+      "X_mod_10": 0,
+      "allowed": true
+    },
+    "m_nu_nuL_nuRc_light_Dirac_mass": {
+      "Q_D": 0,
+      "X_sum": 0,
+      "X_mod_10": 0,
+      "allowed": true
+    }
+  },
+  "verification_count_reconciliation_19_vs_20": {
+    "frozen_CB6_actual_check_counts": {
+      "CB6A": 5,
+      "CB6B": 5,
+      "CB6C": 4,
+      "CB6D": 5
+    },
+    "frozen_CB6_total_passed": 19,
+    "explanation": "The frozen CB6 campaign executed 5 (CB6A) + 5 (CB6B) + 4 (CB6C) + 5 (CB6D) = 19/19 computed gate checks (plus 7/7 upstream integrity checks and 5/5 cross-gate invariants = 31/31 total). A preliminary draft note prior to finalizing CB6C had anticipated 5 checks per gate (20/20). Here we reconcile the exact frozen CB6 count to 19/19, replace CB6C's literal True Z10 predicate with the dynamically computed charge audit above, and add the exact phase-only lower-bound verification as an independent Phase 1A check."
+  },
+  "radiative_tuning_and_phase_lower_bound": {
+    "T_Sigma_CB80_Q2_4p1_13p7": 27056.954536405592,
+    "alignment_proxy_CB80": 3.695907455713403e-05,
+    "phase_only_infimum_phi_to_pi": 7002.855136494813,
+    "phase_only_perturbative_cap_g_sqrt4pi": 7002.8551365204385,
+    "classification": "NOT_RADIATIVELY_NATURAL_CALIBRATED_EFT"
+  },
+  "preserved_CB6_limitations_L1_to_L10": [
+    {
+      "id": "CB6-L1",
+      "category": "RADIATIVE_STABILITY_OBSTRUCTION",
+      "severity": "CRITICAL_THEORETICAL_OBSTRUCTION",
+      "summary": "2x2 Hermitian scalar-parent radiative mass matrix yields diagonal |delta M^2|/M^2 = 1770.05 and off-diagonal |delta M_12^2|/(M_2^2 - M_1^2) = 27056.95 (required counterterm alignment tuning = 3.696e-05; without alignment pole masses jump to (3.525e+13, 2.655e+14) GeV and splitting blows up 54113.9x; at Q2=(1.7,7.3) off-diagonal ratio is still 12123.3). Proven splitting-invariant under widening M_2 - M_1 at fixed (M_*, M_Sigma, eta_each). Must NOT be called mild or radiatively natural; requires UV protection (e.g., SUSY/compositeness or fermionic parents)."
+    },
+    {
+      "id": "CB6-L2",
+      "category": "CALIBRATED_EFT_PROVENANCE",
+      "severity": "PROVENANCE_CLASSIFICATION",
+      "summary": "Microscopic dark-sector parameters (g_cog = 0.01166104, sin(phi_CP) = 0.50, M_1 = 4.50e12 GeV, M_2 = 4.64e12 GeV, m_PeV = 9.701 PeV, m_D = 30 GeV, m_V = 23.435 MeV, alpha_D = 0.0015623) are explicitly calibrated EFT parameters, NOT blind first-principles ID1 predictions from Paper I."
+    },
+    {
+      "id": "CB6-L3",
+      "category": "DISCRETE_GAUGE_UV_ORIGIN",
+      "severity": "OPEN_UV_COMPLETION",
+      "summary": "The Z_10 symmetry resolves Z_4 holomorphic Sigma_i Sigma_j and wrong-conjugation Yukawa operators and passes all discrete U(1)_D x Z_10 x Gravity anomaly checks, but is implemented as an exploratory vectorlike U(1)_X remnant (broken by a charge-10 Higgs) rather than derived from Paper I's SO(10) gauge group."
+    },
+    {
+      "id": "CB6-L4",
+      "category": "CONFORMAL_DRESSING_BOUNDARY",
+      "severity": "OPEN_CURVED_SPACE_DERIVATION",
+      "summary": "While exact p = 1 is NOT observationally mandatory (joint Planck+r+DAO window |p-1| <= 0.30 and CMB-S4+r+DAO window |p-1| <= 0.10, both >25x wider than 1-loop running delta p = 0.00360), choosing p near 1 (suppressing direct scalaron -> dark radiation decay) remains an EFT boundary condition rather than a derived native curved-space theorem."
+    },
+    {
+      "id": "CB6-L5",
+      "category": "LIGHT_SPECIES_MASS_PROTECTION",
+      "severity": "MODEL_ASSUMPTION",
+      "summary": "Dirac fermion f is protected by its chiral flavor symmetry and Weyl nu_L by Z_10 (forbidding nu_L nu_L at dim <= 4 and dim-5 Weinberg-like operators without Z_10 breaking), but dim-6+ Planck-suppressed operators after Z_10 breaking must remain below ~eV to keep f and nu_L relativistic."
+    },
+    {
+      "id": "CB6-L6",
+      "category": "T_MAX_INITIAL_CONDITION_DEPENDENCE",
+      "severity": "RESOLVED_CONVENTION",
+      "summary": "Visible maximum temperature T_max depends on H_end/M_phi (2.774e12 GeV at H_0=0.50 M_phi vs 2.035e12 GeV at H_0=0.145 M_phi vs Stage A 3.540e11 GeV), though final comoving yields Y_phi, Y_PeV, and eta_each are verified H_end-insensitive to 4.5e-12."
+    },
+    {
+      "id": "CB6-L7",
+      "category": "SPHERICAL_FLUID_HALO_APPROXIMATION",
+      "severity": "ASTROPHYSICAL_SYSTEMATIC",
+      "summary": "The two-component halo solver uses spherical conducting-fluid HSE coupled to an adiabatic CDM shell response (circular-action vs Gnedin et al. 2004). Although verified against K15 (0.66%), exact uniform sphere (0.00), and N=56..224 energy conservation (<=4.5e-5), it does not replace full 3D cosmological N-body+hydrodynamic simulations with baryonic feedback and tidal stripping."
+    },
+    {
+      "id": "CB6-L8",
+      "category": "DSPH_RESIDUAL_TENSION_PRESERVED",
+      "severity": "PRESERVED_NEGATIVE_EMPIRICAL_TENSION",
+      "summary": "Isolated CB80 forward predictions underpredict Milky Way classical dSphs Draco (obs 15.8+-1.8 km/s vs 9.74 circular / 10.47 Gnedin04; chi2 = 11.35 / 8.77) and Sculptor (obs 16.0+-1.4 km/s vs 11.84 / 12.45; chi2 = 8.84 / 6.42) under BOTH CDM prescriptions, while matching Carina and Fornax. Whether tidal stripping + gravothermal core contraction resolves Draco/Sculptor remains an open test."
+    },
+    {
+      "id": "CB6-L9",
+      "category": "K14B_STATIC_MODEL_FAILURE_PRESERVED",
+      "severity": "PRESERVED_NEGATIVE_RESULT",
+      "summary": "Static K14B isothermal-matching profiles remain decisively disfavored relative to dynamical gravothermal evolution (K15/CB6D); static-profile approximations must not be revived."
+    },
+    {
+      "id": "CB6-L10",
+      "category": "SPARC_HOLDOUT_NON_BLIND",
+      "severity": "STATISTICAL_HYGIENE_MANDATE",
+      "summary": "Because the historical 65-galaxy SPARC holdout was examined during K14B/K15/K16 development, SPARC MUST be classified as non-blind. Any future blind statistical test of KANON-CB80 requires untouched external kinematic/lensing datasets under a locked pre-registered protocol."
+    }
+  ],
+  "additional_microscopic_caveats": {
+    "allowed_light_Dirac_masses_and_chiral_protection": "Both m_f f_L f_R^c and m_nu nu_L nu_R^c carry Q_D = 0 and X = 0 mod 10, so they are ALLOWED by U(1)_D x Z_10 x Z_2^ex. Keeping f and nu_L effectively massless (<< eV) relies on technical naturalness (chiral symmetry restored at m_f = m_nu = 0, giving multiplicative radiative corrections delta m ~ m) or an additional assumed chiral symmetry (not derived from Paper I).",
+    "approximate_hard_primary_washout": "CB6B's hard-primary inverse-decay (tau_ID = 4.42e-8) and RIS-subtracted 2->2 (tau_RIS = 9.45e-13) washout rates use a monochromatic/thermalized approximation to the nonthermal primary distribution rather than solving the full momentum-resolved Boltzmann collision integral; because tau ~ 1e-8 << 1, O(1) spectral shape corrections remain negligible unless resonant kinematic enhancements arise.",
+    "dimensionally_checked_bound_state_capture_limitations": "CB6D's off-shell dipole capture formula sigma_off v = (16 alpha_D^2 / 45 pi) a_eff^5 omega^7 / m_V^4 has exact mass dimension GeV^-2 and yields 10-Gyr dwarf f_bound = 9.55e-34, but uses a single-effective-radius hydrogenic/Yukawa dipole matrix element without full distorted-wave continuum Sommerfeld wavefunctions or multi-photon/higher-multipole channels; even a 10^10 enhancement would leave f_bound << 1e-20."
+  },
+  "checks": {
+    "P1A_C1_all_frozen_authorities_authenticated": true,
+    "P1A_C2_all_frozen_CB80_params_match_CB6_JSONs": true,
+    "P1A_C3_dynamic_Z10_charge_audit_PASS": true,
+    "P1A_C4_19_vs_20_count_reconciled": true,
+    "P1A_C5_radiative_tuning_27056_and_phase_lower_bound_7003_verified": true
+  }
+}

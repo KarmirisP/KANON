@@ -1,0 +1,723 @@
+{
+  "campaign": "CB7_COMPLETE_BOUNDED_RADIATIVE_STABILITY_CLOSURE",
+  "definite_verdict": "PARTIAL_YUKAWA_SECTOR_IMPROVEMENT_WITH_UNRESOLVED_THRESHOLDS",
+  "upstream_CB7_audit_authenticated": true,
+  "optical_theorem_reconciliation": {
+    "native_left_Weyl_self_energy": "Pi_native(p^2) = -(L^2 / (8 pi^2)) * B(-p^2/L^2 - i0) * H",
+    "H_covariant_definition": "H = lam lam^dag + (1/2) eta eta^dag (transforms as U^dag H U)",
+    "archived_CB6C_overcount_factor": 2.0,
+    "fixed_covariance_residual": 5.569455159851422e-20,
+    "archived_CB6C_conjugate_covariance_error": 0.35962729833820173,
+    "CP_trace_invariant_basis_rel_err": 3.550220505689187e-15,
+    "critical_scale_opt_diag_4p1_13p7_GeV": 413956903854060.56,
+    "critical_scale_opt_native_3p7_14p9_GeV": 423203303052311.2
+  },
+  "dynamic_Z10_charge_verification": {
+    "Sigma1_Sigma2_holomorphic_Xmod10": 4,
+    "Sigma1dag_Sigma2_PhiXdag_PhiX_portal_Xmod10": 0,
+    "Sigma1dag_psiP_psiM_Xmod10": 0,
+    "Sigma1dag_nu_nu_Xmod10": 0
+  },
+  "native_disjoint_roots_and_Ward": {
+    "new_roots_MHD_units": {
+      "Q2_dark_fermions": [
+        3.7,
+        14.9
+      ],
+      "Q3_dark_U1D_gauge": [
+        2.9,
+        8.3,
+        19.7
+      ],
+      "Q2_dark_Sigma": [
+        4.3,
+        16.3
+      ],
+      "Q2_U1X_PhiX": [
+        5.3,
+        17.9
+      ]
+    },
+    "square_free_kernels": {
+      "Q2_dark_fermions": [
+        370,
+        1490
+      ],
+      "Q3_dark_U1D_gauge": [
+        290,
+        830,
+        1970
+      ],
+      "Q2_dark_Sigma": [
+        430,
+        1630
+      ],
+      "Q2_U1X_PhiX": [
+        530,
+        1790
+      ]
+    },
+    "disjoint_from_StageA_and_diagnostic_4p1_13p7": true,
+    "ward_residual": "0",
+    "ward_q0_residual": "0",
+    "spacelike_4D_vs_Feynman_diag_absdiff": 1.0658141036401503e-14,
+    "spacelike_4D_vs_Feynman_new_absdiff": 3.552713678800501e-15
+  },
+  "diagnostic_4p1_13p7_scale_scan": [
+    {
+      "roots_label": "DIAGNOSTIC_BORROWED_4p1_13p7",
+      "L_GeV": 100000000000000.0,
+      "first_dark_fakeon_GeV": 202484567313165.84,
+      "first_fakeon_over_Mphi": 5.783036241256268,
+      "finite_real_ratio_B_over_I0": [
+        1.0035799900227795,
+        1.0037768116152153
+      ],
+      "optical_cut_ratio_opt": [
+        1.0,
+        0.9999999999999999
+      ],
+      "optical_cut_ratio_archived_CB6C": [
+        2.0,
+        1.9999999999999998
+      ],
+      "opt_norm_offdiag_ratio": 0.05835656762437786,
+      "opt_norm_diag_ratio": 0.0038176416991209067,
+      "archived_CB6C_offdiag_ratio": 0.11671313524875572,
+      "archived_CB6C_diag_ratio": 0.007635283398241813,
+      "wavefunction_max_dPi_dp2": 1.194434657138281e-05,
+      "signed_on_shell_diagnostics": {
+        "fermion_loop_minus": {
+          "min_eig_GeV2": 2.016804202732884e+25,
+          "masses_GeV": [
+            4490884325756.882,
+            4632104269716.889
+          ],
+          "mixing_deg": 3.3403344353442277,
+          "CP_source_ratio": 0.9983434808231907
+        },
+        "archived_plus": {
+          "min_eig_GeV2": 2.0323210034470575e+25,
+          "masses_GeV": [
+            4508127109395.9375,
+            4648823289034.674
+          ],
+          "mixing_deg": 3.3403344353442277,
+          "CP_source_ratio": 0.9998254366820002
+        }
+      },
+      "non_Yukawa_thresholds": {
+        "grav_1L_universal_diag_over_M1sq": 283.44948084781134,
+        "grav_2L_Yukawa_offdiag_over_DM2": 0.0074620021704770185,
+        "scalar_quartic_floor_diag_over_M1sq": 0.0010418420126240022,
+        "dark_U1D_1L": 0.0,
+        "dark_U1D_2L_offdiag_over_DM2": 2.176595763087731e-05,
+        "portal_ceiling_VX_eq_Mstar": 5.519694674556221e-10,
+        "portal_ceiling_VX_eq_L": 0.00012796000000000018
+      },
+      "gravity_counterterm_shifts": {
+        "delta_C0_over_C0": 2.501022478824424e-08,
+        "delta_C1_over_C1": 1.7452719877051678e-05
+      }
+    },
+    {
+      "roots_label": "DIAGNOSTIC_BORROWED_4p1_13p7",
+      "L_GeV": 200000000000000.0,
+      "first_dark_fakeon_GeV": 404969134626331.7,
+      "first_fakeon_over_Mphi": 11.566072482512537,
+      "finite_real_ratio_B_over_I0": [
+        1.0010513708376063,
+        1.001110459354997
+      ],
+      "optical_cut_ratio_opt": [
+        1.0,
+        0.9999999999999999
+      ],
+      "optical_cut_ratio_archived_CB6C": [
+        2.0,
+        1.9999999999999998
+      ],
+      "opt_norm_offdiag_ratio": 0.23342627049751144,
+      "opt_norm_diag_ratio": 0.015270566796483627,
+      "archived_CB6C_offdiag_ratio": 0.4668525409950229,
+      "archived_CB6C_diag_ratio": 0.030541133592967253,
+      "wavefunction_max_dPi_dp2": 1.4332681122179553e-05,
+      "signed_on_shell_diagnostics": {
+        "fermion_loop_minus": {
+          "min_eig_GeV2": 1.9874024411138284e+25,
+          "masses_GeV": [
+            4458029207075.508,
+            4613725978528.168
+          ],
+          "mixing_deg": 12.524362015875912,
+          "CP_source_ratio": 0.982705194589628
+        },
+        "archived_plus": {
+          "min_eig_GeV2": 2.0493132595054316e+25,
+          "masses_GeV": [
+            4526934127536.463,
+            4680339260017.562
+          ],
+          "mixing_deg": 12.524362015875912,
+          "CP_source_ratio": 0.988538864983716
+        }
+      },
+      "non_Yukawa_thresholds": {
+        "grav_1L_universal_diag_over_M1sq": 283.44948084781134,
+        "grav_2L_Yukawa_offdiag_over_DM2": 0.0074620021704770185,
+        "scalar_quartic_floor_diag_over_M1sq": 0.004167368050496009,
+        "dark_U1D_1L": 0.0,
+        "dark_U1D_2L_offdiag_over_DM2": 8.706383052350924e-05,
+        "portal_ceiling_VX_eq_Mstar": 5.519694674556221e-10,
+        "portal_ceiling_VX_eq_L": 3.1990000000000044e-05
+      },
+      "gravity_counterterm_shifts": {
+        "delta_C0_over_C0": 2.2203662070469098e-08,
+        "delta_C1_over_C1": 1.5494234763645984e-05
+      }
+    },
+    {
+      "roots_label": "DIAGNOSTIC_BORROWED_4p1_13p7",
+      "L_GeV": 300000000000000.0,
+      "first_dark_fakeon_GeV": 607453701939497.5,
+      "first_fakeon_over_Mphi": 17.349108723768804,
+      "finite_real_ratio_B_over_I0": [
+        1.000507925445362,
+        1.0005367558104687
+      ],
+      "optical_cut_ratio_opt": [
+        1.0,
+        0.9999999999999999
+      ],
+      "optical_cut_ratio_archived_CB6C": [
+        2.0,
+        1.9999999999999998
+      ],
+      "opt_norm_offdiag_ratio": 0.5252091086194008,
+      "opt_norm_diag_ratio": 0.03435877529208816,
+      "archived_CB6C_offdiag_ratio": 1.0504182172388017,
+      "archived_CB6C_diag_ratio": 0.06871755058417632,
+      "wavefunction_max_dPi_dp2": 1.5729427120756652e-05,
+      "signed_on_shell_diagnostics": {
+        "fermion_loop_minus": {
+          "min_eig_GeV2": 1.9265530358784272e+25,
+          "masses_GeV": [
+            4389251685513.6333,
+            4595849480584.451
+          ],
+          "mixing_deg": 23.211552565136767,
+          "CP_source_ratio": 0.9251090452742355
+        },
+        "archived_plus": {
+          "min_eig_GeV2": 2.0657767551811654e+25,
+          "masses_GeV": [
+            4545081688134.07,
+            4744899328881.04
+          ],
+          "mixing_deg": 23.211552565136767,
+          "CP_source_ratio": 0.9375089818997637
+        }
+      },
+      "non_Yukawa_thresholds": {
+        "grav_1L_universal_diag_over_M1sq": 283.44948084781134,
+        "grav_2L_Yukawa_offdiag_over_DM2": 0.0074620021704770185,
+        "scalar_quartic_floor_diag_over_M1sq": 0.00937657811361602,
+        "dark_U1D_1L": 0.0,
+        "dark_U1D_2L_offdiag_over_DM2": 0.0001958936186778958,
+        "portal_ceiling_VX_eq_Mstar": 5.519694674556221e-10,
+        "portal_ceiling_VX_eq_L": 1.4217777777777799e-05
+      },
+      "gravity_counterterm_shifts": {
+        "delta_C0_over_C0": 2.0561928124648584e-08,
+        "delta_C1_over_C1": 1.4348594414083027e-05
+      }
+    },
+    {
+      "roots_label": "DIAGNOSTIC_BORROWED_4p1_13p7",
+      "L_GeV": 1000000000000000.0,
+      "first_dark_fakeon_GeV": 2024845673131658.5,
+      "first_fakeon_over_Mphi": 57.83036241256268,
+      "finite_real_ratio_B_over_I0": [
+        1.0000565761113438,
+        1.0000598572772965
+      ],
+      "optical_cut_ratio_opt": [
+        0.9999999999999999,
+        1.0000000000000002
+      ],
+      "optical_cut_ratio_archived_CB6C": [
+        1.9999999999999998,
+        2.0000000000000004
+      ],
+      "opt_norm_offdiag_ratio": 5.835656762437786,
+      "opt_norm_diag_ratio": 0.38176416991209067,
+      "archived_CB6C_offdiag_ratio": 11.671313524875572,
+      "archived_CB6C_diag_ratio": 0.7635283398241813,
+      "wavefunction_max_dPi_dp2": 1.987652754339246e-05,
+      "signed_on_shell_diagnostics": {
+        "fermion_loop_minus": {
+          "min_eig_GeV2": 5.663551899139599e+24,
+          "masses_GeV": [
+            2379821820880.6304,
+            4544636890970.2
+          ],
+          "mixing_deg": 42.55156214978591,
+          "CP_source_ratio": 0.0934740847891749
+        },
+        "archived_plus": {
+          "min_eig_GeV2": 2.112587552923272e+25,
+          "masses_GeV": [
+            4596289321749.962,
+            6009662894111.484
+          ],
+          "mixing_deg": 42.55156214978589,
+          "CP_source_ratio": 0.10921900513675846
+        }
+      },
+      "non_Yukawa_thresholds": {
+        "grav_1L_universal_diag_over_M1sq": 283.44948084781134,
+        "grav_2L_Yukawa_offdiag_over_DM2": 0.0074620021704770185,
+        "scalar_quartic_floor_diag_over_M1sq": 0.10418420126240023,
+        "dark_U1D_1L": 0.0,
+        "dark_U1D_2L_offdiag_over_DM2": 0.002176595763087731,
+        "portal_ceiling_VX_eq_Mstar": 5.519694674556221e-10,
+        "portal_ceiling_VX_eq_L": 1.2796000000000017e-06
+      },
+      "gravity_counterterm_shifts": {
+        "delta_C0_over_C0": 1.5687025246003555e-08,
+        "delta_C1_over_C1": 1.0946773155410635e-05
+      }
+    },
+    {
+      "roots_label": "DIAGNOSTIC_BORROWED_4p1_13p7",
+      "L_GeV": 4.814814814814814e+16,
+      "first_dark_fakeon_GeV": 9.749256944707984e+16,
+      "first_fakeon_over_Mphi": 2784.4248569011656,
+      "finite_real_ratio_B_over_I0": [
+        1.0000000394830177,
+        1.000000041851191
+      ],
+      "optical_cut_ratio_opt": [
+        1.0,
+        1.0
+      ],
+      "optical_cut_ratio_archived_CB6C": [
+        2.0,
+        2.0
+      ],
+      "opt_norm_offdiag_ratio": 13528.477268202822,
+      "opt_norm_diag_ratio": 885.0225612502512,
+      "archived_CB6C_offdiag_ratio": 27056.954536405643,
+      "archived_CB6C_diag_ratio": 1770.0451225005024,
+      "wavefunction_max_dPi_dp2": 3.0738348084750154e-05,
+      "signed_on_shell_diagnostics": {
+        "fermion_loop_minus": {
+          "min_eig_GeV2": -3.52118579806283e+28,
+          "masses_GeV": null,
+          "mixing_deg": 44.99894120054888,
+          "CP_source_ratio": null
+        },
+        "archived_plus": {
+          "min_eig_GeV2": 6.31557165213015e+26,
+          "masses_GeV": [
+            25130801125571.285,
+            187759520612480.0
+          ],
+          "mixing_deg": 44.99894120054888,
+          "CP_source_ratio": null
+        }
+      },
+      "non_Yukawa_thresholds": {
+        "grav_1L_universal_diag_over_M1sq": 283.44948084781134,
+        "grav_2L_Yukawa_offdiag_over_DM2": 0.0074620021704770185,
+        "scalar_quartic_floor_diag_over_M1sq": 241.52441719266992,
+        "dark_U1D_1L": 0.0,
+        "dark_U1D_2L_offdiag_over_DM2": 5.045880438433834,
+        "portal_ceiling_VX_eq_Mstar": 5.519694674556221e-10,
+        "portal_ceiling_VX_eq_L": 5.519694674556221e-10
+      },
+      "gravity_counterterm_shifts": {
+        "delta_C0_over_C0": 0.0,
+        "delta_C1_over_C1": 0.0
+      }
+    }
+  ],
+  "certified_native_3p7_14p9_scale_scan": [
+    {
+      "roots_label": "CERTIFIED_NEW_DISJOINT_3p7_14p9",
+      "L_GeV": 100000000000000.0,
+      "first_dark_fakeon_GeV": 192353840616713.47,
+      "first_fakeon_over_Mphi": 5.493698834394856,
+      "finite_real_ratio_B_over_I0": [
+        1.0037152941329843,
+        1.0039193369024675
+      ],
+      "optical_cut_ratio_opt": [
+        1.0,
+        0.9999999999999999
+      ],
+      "optical_cut_ratio_archived_CB6C": [
+        2.0,
+        1.9999999999999998
+      ],
+      "opt_norm_offdiag_ratio": 0.05583440631771148,
+      "opt_norm_diag_ratio": 0.0036526438493807416,
+      "archived_CB6C_offdiag_ratio": 0.11166881263542296,
+      "archived_CB6C_diag_ratio": 0.007305287698761483,
+      "wavefunction_max_dPi_dp2": 1.1847834844639913e-05,
+      "signed_on_shell_diagnostics": {
+        "fermion_loop_minus": {
+          "min_eig_GeV2": 2.0171752874444127e+25,
+          "masses_GeV": [
+            4491297460026.905,
+            4632425437984.113
+          ],
+          "mixing_deg": 3.1976156199641577,
+          "CP_source_ratio": 0.9984524937305383
+        },
+        "archived_plus": {
+          "min_eig_GeV2": 2.032023456151772e+25,
+          "masses_GeV": [
+            4507797085219.977,
+            4648424155082.654
+          ],
+          "mixing_deg": 3.1976156199641577,
+          "CP_source_ratio": 0.9998706997246565
+        }
+      },
+      "non_Yukawa_thresholds": {
+        "grav_1L_universal_diag_over_M1sq": 283.44948084781134,
+        "grav_2L_Yukawa_offdiag_over_DM2": 0.0074620021704770185,
+        "scalar_quartic_floor_diag_over_M1sq": 0.0010418420126240022,
+        "dark_U1D_1L": 0.0,
+        "dark_U1D_2L_offdiag_over_DM2": 2.0825236502580416e-05,
+        "portal_ceiling_VX_eq_Mstar": 5.519694674556221e-10,
+        "portal_ceiling_VX_eq_L": 0.00012796000000000018
+      },
+      "gravity_counterterm_shifts": {
+        "delta_C0_over_C0": 2.501022478824424e-08,
+        "delta_C1_over_C1": 1.7452719877051678e-05
+      }
+    },
+    {
+      "roots_label": "CERTIFIED_NEW_DISJOINT_3p7_14p9",
+      "L_GeV": 200000000000000.0,
+      "first_dark_fakeon_GeV": 384707681233426.94,
+      "first_fakeon_over_Mphi": 10.987397668789711,
+      "finite_real_ratio_B_over_I0": [
+        1.0010922625855863,
+        1.0011536030996935
+      ],
+      "optical_cut_ratio_opt": [
+        1.0,
+        0.9999999999999999
+      ],
+      "optical_cut_ratio_archived_CB6C": [
+        2.0,
+        1.9999999999999998
+      ],
+      "opt_norm_offdiag_ratio": 0.2233376252708459,
+      "opt_norm_diag_ratio": 0.014610575397522967,
+      "archived_CB6C_offdiag_ratio": 0.4466752505416918,
+      "archived_CB6C_diag_ratio": 0.029221150795045933,
+      "wavefunction_max_dPi_dp2": 1.4236227505940536e-05,
+      "signed_on_shell_diagnostics": {
+        "fermion_loop_minus": {
+          "min_eig_GeV2": 1.9892760081221514e+25,
+          "masses_GeV": [
+            4460130052052.464,
+            4614592646430.665
+          ],
+          "mixing_deg": 12.046216650362197,
+          "CP_source_ratio": 0.9840266074202014
+        },
+        "archived_plus": {
+          "min_eig_GeV2": 2.0485134707508047e+25,
+          "masses_GeV": [
+            4526050674429.977,
+            4678337302800.909
+          ],
+          "mixing_deg": 12.046216650362343,
+          "CP_source_ratio": 0.9896151252541591
+        }
+      },
+      "non_Yukawa_thresholds": {
+        "grav_1L_universal_diag_over_M1sq": 283.44948084781134,
+        "grav_2L_Yukawa_offdiag_over_DM2": 0.0074620021704770185,
+        "scalar_quartic_floor_diag_over_M1sq": 0.004167368050496009,
+        "dark_U1D_1L": 0.0,
+        "dark_U1D_2L_offdiag_over_DM2": 8.330094601032167e-05,
+        "portal_ceiling_VX_eq_Mstar": 5.519694674556221e-10,
+        "portal_ceiling_VX_eq_L": 3.1990000000000044e-05
+      },
+      "gravity_counterterm_shifts": {
+        "delta_C0_over_C0": 2.2203662070469098e-08,
+        "delta_C1_over_C1": 1.5494234763645984e-05
+      }
+    },
+    {
+      "roots_label": "CERTIFIED_NEW_DISJOINT_3p7_14p9",
+      "L_GeV": 300000000000000.0,
+      "first_dark_fakeon_GeV": 577061521850140.4,
+      "first_fakeon_over_Mphi": 16.481096503184567,
+      "finite_real_ratio_B_over_I0": [
+        1.0005279359468624,
+        1.0005578832591895
+      ],
+      "optical_cut_ratio_opt": [
+        1.0,
+        0.9999999999999999
+      ],
+      "optical_cut_ratio_archived_CB6C": [
+        2.0,
+        1.9999999999999998
+      ],
+      "opt_norm_offdiag_ratio": 0.5025096568594033,
+      "opt_norm_diag_ratio": 0.03287379464442667,
+      "archived_CB6C_offdiag_ratio": 1.0050193137188066,
+      "archived_CB6C_diag_ratio": 0.06574758928885334,
+      "wavefunction_max_dPi_dp2": 1.563298467078977e-05,
+      "signed_on_shell_diagnostics": {
+        "fermion_loop_minus": {
+          "min_eig_GeV2": 1.9316426090278315e+25,
+          "masses_GeV": [
+            4395045630056.452,
+            4596855701311.209
+          ],
+          "mixing_deg": 22.57927626454311,
+          "CP_source_ratio": 0.9307808995207176
+        },
+        "archived_plus": {
+          "min_eig_GeV2": 2.064851766132265e+25,
+          "masses_GeV": [
+            4544064002775.78,
+            4739533089843.524
+          ],
+          "mixing_deg": 22.57927626454311,
+          "CP_source_ratio": 0.9427140052677854
+        }
+      },
+      "non_Yukawa_thresholds": {
+        "grav_1L_universal_diag_over_M1sq": 283.44948084781134,
+        "grav_2L_Yukawa_offdiag_over_DM2": 0.0074620021704770185,
+        "scalar_quartic_floor_diag_over_M1sq": 0.00937657811361602,
+        "dark_U1D_1L": 0.0,
+        "dark_U1D_2L_offdiag_over_DM2": 0.00018742712852322374,
+        "portal_ceiling_VX_eq_Mstar": 5.519694674556221e-10,
+        "portal_ceiling_VX_eq_L": 1.4217777777777799e-05
+      },
+      "gravity_counterterm_shifts": {
+        "delta_C0_over_C0": 2.0561928124648584e-08,
+        "delta_C1_over_C1": 1.4348594414083027e-05
+      }
+    },
+    {
+      "roots_label": "CERTIFIED_NEW_DISJOINT_3p7_14p9",
+      "L_GeV": 1000000000000000.0,
+      "first_dark_fakeon_GeV": 1923538406167134.5,
+      "first_fakeon_over_Mphi": 54.93698834394855,
+      "finite_real_ratio_B_over_I0": [
+        1.0000588677644597,
+        1.0000622804647403
+      ],
+      "optical_cut_ratio_opt": [
+        0.9999999999999999,
+        1.0000000000000002
+      ],
+      "optical_cut_ratio_archived_CB6C": [
+        1.9999999999999998,
+        2.0000000000000004
+      ],
+      "opt_norm_offdiag_ratio": 5.583440631771149,
+      "opt_norm_diag_ratio": 0.36526438493807417,
+      "archived_CB6C_offdiag_ratio": 11.166881263542297,
+      "archived_CB6C_diag_ratio": 0.7305287698761483,
+      "wavefunction_max_dPi_dp2": 1.9780092481520702e-05,
+      "signed_on_shell_diagnostics": {
+        "fermion_loop_minus": {
+          "min_eig_GeV2": 6.319181235192959e+24,
+          "masses_GeV": [
+            2513798169144.245,
+            4546024673465.272
+          ],
+          "mixing_deg": 42.4415412954669,
+          "CP_source_ratio": 0.10136896679506101
+        },
+        "archived_plus": {
+          "min_eig_GeV2": 2.1113259668244973e+25,
+          "masses_GeV": [
+            4594916720490.696,
+            5954865134056.946
+          ],
+          "mixing_deg": 42.44154129546691,
+          "CP_source_ratio": 0.1175758095041094
+        }
+      },
+      "non_Yukawa_thresholds": {
+        "grav_1L_universal_diag_over_M1sq": 283.44948084781134,
+        "grav_2L_Yukawa_offdiag_over_DM2": 0.0074620021704770185,
+        "scalar_quartic_floor_diag_over_M1sq": 0.10418420126240023,
+        "dark_U1D_1L": 0.0,
+        "dark_U1D_2L_offdiag_over_DM2": 0.002082523650258042,
+        "portal_ceiling_VX_eq_Mstar": 5.519694674556221e-10,
+        "portal_ceiling_VX_eq_L": 1.2796000000000017e-06
+      },
+      "gravity_counterterm_shifts": {
+        "delta_C0_over_C0": 1.5687025246003555e-08,
+        "delta_C1_over_C1": 1.0946773155410635e-05
+      }
+    },
+    {
+      "roots_label": "CERTIFIED_NEW_DISJOINT_3p7_14p9",
+      "L_GeV": 4.814814814814814e+16,
+      "first_dark_fakeon_GeV": 9.261481214878795e+16,
+      "first_fakeon_over_Mphi": 2645.1142535975227,
+      "finite_real_ratio_B_over_I0": [
+        1.0000000411526717,
+        1.0000000436206185
+      ],
+      "optical_cut_ratio_opt": [
+        1.0,
+        1.0
+      ],
+      "optical_cut_ratio_archived_CB6C": [
+        2.0,
+        2.0
+      ],
+      "opt_norm_offdiag_ratio": 12943.77869368071,
+      "opt_norm_diag_ratio": 846.7720309263995,
+      "archived_CB6C_offdiag_ratio": 25887.55738736142,
+      "archived_CB6C_diag_ratio": 1693.544061852799,
+      "wavefunction_max_dPi_dp2": 3.06419140171355e-05,
+      "signed_on_shell_diagnostics": {
+        "fermion_loop_minus": {
+          "min_eig_GeV2": -3.3689104442307003e+28,
+          "masses_GeV": null,
+          "mixing_deg": 44.99889337228173,
+          "CP_source_ratio": null
+        },
+        "archived_plus": {
+          "min_eig_GeV2": 6.051642215128975e+26,
+          "masses_GeV": [
+            24600085802958.035,
+            183659696292646.1
+          ],
+          "mixing_deg": 44.99889337228173,
+          "CP_source_ratio": null
+        }
+      },
+      "non_Yukawa_thresholds": {
+        "grav_1L_universal_diag_over_M1sq": 283.44948084781134,
+        "grav_2L_Yukawa_offdiag_over_DM2": 0.0074620021704770185,
+        "scalar_quartic_floor_diag_over_M1sq": 241.52441719266992,
+        "dark_U1D_1L": 0.0,
+        "dark_U1D_2L_offdiag_over_DM2": 4.827798311297791,
+        "portal_ceiling_VX_eq_Mstar": 5.519694674556221e-10,
+        "portal_ceiling_VX_eq_L": 5.519694674556221e-10
+      },
+      "gravity_counterterm_shifts": {
+        "delta_C0_over_C0": 0.0,
+        "delta_C1_over_C1": 0.0
+      }
+    }
+  ],
+  "U1X_to_Z10_completion_threshold_audit": [
+    {
+      "V_X_GeV": 4.814814814814814e+16,
+      "g_X_benchmark": 0.05,
+      "M_ZX_GeV": 2.407407407407407e+16,
+      "M_PhiX_GeV": 2.407407407407407e+16,
+      "tree_portal_ceiling_Lambda_X12": 5.519694674556221e-10,
+      "Z_X_1L_diag_over_M1sq": 5437.20470569625,
+      "radiative_2L_offdiag_floor_over_DM2": 0.14313814650102422,
+      "extra_scalaron_decay_open_PhiX": false,
+      "extra_scalaron_decay_open_ZX": false,
+      "assessment": "UNRESOLVED_HIGH_SCALE_PORTAL_CEILING_5.5e-10"
+    },
+    {
+      "V_X_GeV": 200000000000000.0,
+      "g_X_benchmark": 0.05,
+      "M_ZX_GeV": 100000000000000.0,
+      "M_PhiX_GeV": 100000000000000.0,
+      "tree_portal_ceiling_Lambda_X12": 3.1990000000000044e-05,
+      "Z_X_1L_diag_over_M1sq": 0.0938159107799424,
+      "radiative_2L_offdiag_floor_over_DM2": 2.4697682556034714e-06,
+      "extra_scalaron_decay_open_PhiX": false,
+      "extra_scalaron_decay_open_ZX": false,
+      "assessment": "KINEMATICALLY_CLOSED_AT_REHEATING_BUT_TREE_PORTAL_STILL_REQUIRES_|Lambda_X12|<=3.20e-05"
+    },
+    {
+      "V_X_GeV": 100000000000000.0,
+      "g_X_benchmark": 0.05,
+      "M_ZX_GeV": 50000000000000.0,
+      "M_PhiX_GeV": 50000000000000.0,
+      "tree_portal_ceiling_Lambda_X12": 0.00012796000000000018,
+      "Z_X_1L_diag_over_M1sq": 0.0234539776949856,
+      "radiative_2L_offdiag_floor_over_DM2": 6.174420639008678e-07,
+      "extra_scalaron_decay_open_PhiX": false,
+      "extra_scalaron_decay_open_ZX": false,
+      "assessment": "KINEMATICALLY_CLOSED_AT_REHEATING_BUT_TREE_PORTAL_STILL_REQUIRES_|Lambda_X12|<=1.28e-04"
+    },
+    {
+      "V_X_GeV": 10000000000000.0,
+      "g_X_benchmark": 0.05,
+      "M_ZX_GeV": 5000000000000.0,
+      "M_PhiX_GeV": 5000000000000.0,
+      "tree_portal_ceiling_Lambda_X12": 0.012796000000000017,
+      "Z_X_1L_diag_over_M1sq": 0.000234539776949856,
+      "radiative_2L_offdiag_floor_over_DM2": 6.174420639008679e-09,
+      "extra_scalaron_decay_open_PhiX": true,
+      "extra_scalaron_decay_open_ZX": true,
+      "assessment": "EXTRA_SCALARON_DECAY_CHANNEL_OPENED_REQUIRES_NEW_REHEATING_MODEL"
+    }
+  ],
+  "reheating_abundance_and_DAO_controls": [
+    {
+      "p_dress": 0.9,
+      "Y_phi_continuous": 0.00011822195050956468,
+      "eta_each_dynamical": 5.838772784796213e-12,
+      "hard_ID_tau": 2.410458443294274e-07,
+      "Omega_PeV_h2": 0.024014944949340096,
+      "Omega_SIDM_h2": 0.09610421456180536,
+      "Omega_total_h2": 0.12011915951114546,
+      "minority_r": 0.00023268857948629813,
+      "Delta_Neff_total": 0.015298830927985174,
+      "T_kd_vis_keV": 62.599255296624335,
+      "k_DAO_h_Mpc": 4602.446766659858
+    },
+    {
+      "p_dress": 1.0,
+      "Y_phi_continuous": 0.00011785454942213747,
+      "eta_each_dynamical": 5.83513949744012e-12,
+      "hard_ID_tau": 4.4192180098400023e-08,
+      "Omega_PeV_h2": 0.02399999999999984,
+      "Omega_SIDM_h2": 0.09599999999926084,
+      "Omega_total_h2": 0.11999999999926068,
+      "minority_r": 1.4843092499639478e-06,
+      "Delta_Neff_total": 0.00411198474247999,
+      "T_kd_vis_keV": 118.05917643358055,
+      "k_DAO_h_Mpc": 8685.143212676747
+    },
+    {
+      "p_dress": 1.1,
+      "Y_phi_continuous": 0.00011822195050956473,
+      "eta_each_dynamical": 5.838772784796202e-12,
+      "hard_ID_tau": 2.4104584435656076e-07,
+      "Omega_PeV_h2": 0.024014944949340103,
+      "Omega_SIDM_h2": 0.09610421456056695,
+      "Omega_total_h2": 0.12011915950990705,
+      "minority_r": 0.0002326885730471768,
+      "Delta_Neff_total": 0.015298830927985207,
+      "T_kd_vis_keV": 62.5992552966243,
+      "k_DAO_h_Mpc": 4602.446766659856
+    }
+  ],
+  "honest_conclusion": "Lowering the dark-sector HD scale to L = 1e14-2e14 GeV with brand-new disjoint Besicovitch roots (3.7, 14.9) and the exact left-Weyl optical-theorem normalization (-L^2 B H / (8 pi^2)) reduces the 1-loop dark-Yukawa off-diagonal sensitivity from 13528.5 (27056.95 archived) down to 0.0558 (at 1e14 GeV) and 0.223 (at 2e14 GeV), preserving >99.8% of the static CP source, Omega_tot h^2 = 0.1200, Delta N_eff = 0.00411, k_DAO = 8685 h/Mpc, and Paper II gravity counterterms to < 1e-5. HOWEVER, two unresolved non-Yukawa thresholds remain: (1) 1-loop gravitational diagonal sensitivity ~283.5 M_1^2 at fixed M_* = 4.815e16 GeV, and (2) the Z_10-allowed Sigma_1^dag Sigma_2 |Phi_X|^2 portal ceiling |Lambda_X12| <= 5.52e-10 at V_X = M_* (or <= 1.28e-4 even if V_X is lowered to 1e14 GeV, while lowering V_X to 1e13 GeV opens extra scalaron decays into Phi_X/Z_X). Therefore CB7 concludes PARTIAL YUKAWA-SECTOR IMPROVEMENT WITH UNRESOLVED THRESHOLDS; CB6 is preserved honestly as a calibrated EFT (with the factor-of-2 optical normalization and conjugate basis fixes documented), and we proceed directly to the pre-registered Paper III empirical validation and cosmology campaign.",
+  "checks": {
+    "C1_CB7_audit_authenticated_and_4D_vs_Feynman_lt_1e-12": true,
+    "C2_optical_theorem_factor_of_2_reconciled_and_0p0583566_matched": true,
+    "C3_conjugate_basis_covariance_fixed_and_dynamic_Z10_PASS": true,
+    "C4_new_disjoint_Besicovitch_roots_and_Ward_identity_exact": true,
+    "C5_U1X_portal_5p52e-10_grav_threshold_and_reheating_closed": true
+  }
+}

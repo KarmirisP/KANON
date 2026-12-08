@@ -1,0 +1,20 @@
+{
+  "verifier": "verify_paper3_rev0.py",
+  "passed": 12,
+  "total": 12,
+  "all_pass": true,
+  "checks": {
+    "V1_prereg_sha256_in_tex": true,
+    "V2_final_verdict_exact": true,
+    "V3_frozen_CB80_microphysics": true,
+    "V4_CB7_radiative_numbers": true,
+    "V5_SPARC_Protocol_A_exact": true,
+    "V6_SPARC_Protocol_B_exact": true,
+    "V7_LITTLE_THINGS_exact": true,
+    "V8_GHASP_exact": true,
+    "V9_dSph_and_Clusters_Groups_exact": true,
+    "V10_Native_Cosmology_and_Cobaya_exact": true,
+    "V11_Governance_AI_and_DOI_hygiene": true,
+    "V12_PDF_compiled_and_valid": true
+  }
+}

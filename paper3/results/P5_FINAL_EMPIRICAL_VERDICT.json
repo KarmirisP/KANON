@@ -1,0 +1,211 @@
+{
+  "phase": "PHASE_5_PRE_REGISTERED_EMPIRICAL_VERDICT",
+  "preregistration_sha256_verified": "e1d9fdb99cedb1a5fed33db0d1c37eded7f5158e751625fcd61f807522b18aa4",
+  "microscopic_CB7_verdict": "PARTIAL_YUKAWA_SECTOR_IMPROVEMENT_WITH_UNRESOLVED_THRESHOLDS",
+  "FINAL_EMPIRICAL_DISPOSITION": "CONDITIONAL_EFT_WITH_MIXED_EMPIRICAL_RESULTS",
+  "global_parameter_accounting": {
+    "microscopic_SIDM_calibrated_params": 3,
+    "discrete_fraction_family_choice": 1,
+    "total_dark_sector_galactic_params": "3 continuous (m_D, m_V, alpha_D) + 1 discrete branch choice (f_SIDM in {0.75, 0.80, 0.90, 1.00}), all FROZEN before Class 2 external evaluation",
+    "per_galaxy_nuisance_parity": "Matched identically across CDM, CB75, CB80, CB90, CB100 in every dataset (gas strictly unscaled)."
+  },
+  "failure_rate_audit": {
+    "SPARC_Protocol_A_CB80_circ": {
+      "failed": 0,
+      "total": 131,
+      "rate": 0.0
+    },
+    "SPARC_Protocol_B_CB80_circ": {
+      "failed": 0,
+      "total": 131,
+      "rate": 0.0
+    },
+    "LITTLE_THINGS_17_CB80_circ": {
+      "failed": 0,
+      "total": 17,
+      "rate": 0.0
+    },
+    "GHASP_44_CB80_circ": {
+      "failed": 2,
+      "total": 44,
+      "rate": 0.045454545454545456,
+      "failed_objects": [
+        "UGC11670",
+        "UGC07021"
+      ]
+    },
+    "MW_dSphs_8_ext_CB80_circ": {
+      "failed": 0,
+      "total": 8,
+      "rate": 0.0
+    },
+    "Newman13_5_disjoint_CB80_circ": {
+      "failed": 0,
+      "total": 5,
+      "rate": 0.0
+    },
+    "Newman15_10_groups_CB80_circ": {
+      "failed": 0,
+      "total": 10,
+      "rate": 0.0
+    }
+  },
+  "max_failure_rate": 0.045454545454545456,
+  "pre_registered_predicates": {
+    "P5_1_solver_failure_rate_le_10pct_all_datasets": true,
+    "P5_2_LT17_majority_improved_gt_60pct_and_median_negative": true,
+    "P5_3_LT17_total_Delta_chi2_data_lt_minus20": false,
+    "P5_4_GHASP44_unexcluded_delta_per_gal_le_plus2": false,
+    "P5_5_GHASP42_certified_delta_per_gal_le_plus2": true,
+    "P5_6_Newman15_groups_within_3sigma_of_CDM": true,
+    "P5_7_Newman13_clusters_no_worse_than_CDM_upper_bound": true,
+    "P5_8_Newman13_clusters_shallow_beta_resolved": false,
+    "P5_9_dSph_inner_halo_no_tension_without_tides": false,
+    "P5_10_native_mixed_DM_cosmology_refit_within_5_of_Paper2": false,
+    "P5_10b_native_mixed_DM_cosmology_not_ruled_out_3sigma_lt_9": true,
+    "P5_10c_native_mixed_DM_cosmology_matched_omDM_within_5": true,
+    "P5_11_native_CLASS_ETHOS_6_limit_checks_pass": true
+  },
+  "key_empirical_scoreboard": {
+    "Class_1_SPARC_131_Protocol_A": {
+      "CDM_data": 16800.372308484188,
+      "CB75_data": 16253.804991528257,
+      "CB80_circ_data": 16328.73630799952,
+      "CB80_Gnedin04_data": 16299.320562258341,
+      "CB90_data": 16518.291555144366,
+      "CB100_data": 16755.730510494588,
+      "CB80_vs_CDM_bootstrap": {
+        "Delta_chi2_data_CB80_minus_CDM": -471.6360004846679,
+        "bootstrap_95pct_CI": [
+          -1631.7007158940194,
+          754.2503489708258
+        ],
+        "fraction_galaxies_improved_vs_CDM": 0.6717557251908397,
+        "median_per_galaxy_Delta_chi2": -2.840741408029645
+      }
+    },
+    "Class_1_SPARC_131_Protocol_B": {
+      "CDM_data": 9120.047017466284,
+      "CB75_data": 7566.232155370539,
+      "CB80_circ_data": 7585.545073141444,
+      "CB80_Gnedin04_data": 7932.720032857906,
+      "CB90_data": 7508.76845022041,
+      "CB100_data": 7683.848665635355,
+      "CB80_vs_CDM_bootstrap": {
+        "Delta_chi2_data_CB80_minus_CDM": -1534.501944324841,
+        "bootstrap_95pct_CI": [
+          -2716.6078854491584,
+          -451.8560105711554
+        ],
+        "fraction_galaxies_improved_vs_CDM": 0.7022900763358778,
+        "median_per_galaxy_Delta_chi2": -2.96804996878776
+      }
+    },
+    "Class_2_LITTLE_THINGS_17": {
+      "CDM_data": 783.942480279821,
+      "CDM_prior": 105.99878979054338,
+      "CDM_median": 12.05784285600431,
+      "CB80_circ_data": 864.8948235083195,
+      "CB80_circ_prior": 62.68019209190136,
+      "CB80_circ_median": 6.922017161730228,
+      "CB100_circ_data": 500.27334882595,
+      "CB80_vs_CDM_bootstrap": {
+        "Delta_chi2_data_CB80_minus_CDM": 80.95234322849848,
+        "bootstrap_95pct_CI": [
+          -352.54302834246755,
+          755.7197991510048
+        ],
+        "fraction_improved": 0.7058823529411765,
+        "median_Delta_chi2": -3.49914545002293
+      }
+    },
+    "Class_2_GHASP_44": {
+      "CDM_all44_data": 4190.779759382385,
+      "CDM_median": 62.671480485425036,
+      "CB80_all44_unexcluded_data": 5224.478037315045,
+      "CB80_median": 53.3927125279306,
+      "CB80_42_certified_data": 3809.34523351692,
+      "CDM_42_matched_data": 3982.538197890244,
+      "CB80_42_certified_Delta_vs_CDM": -173.19296437332423,
+      "CB80_Gnedin04_40_certified_Delta_vs_CDM": -225.40391006316304,
+      "CB80_vs_CDM_bootstrap_all44": {
+        "Delta_chi2_data_CB80_minus_CDM": 1033.6982779326595,
+        "bootstrap_95pct_CI": [
+          -489.9058517563397,
+          3734.6610729481918
+        ],
+        "fraction_improved": 0.5909090909090909,
+        "median_Delta_chi2": -3.085546144956698
+      }
+    },
+    "Class_2_MW_dSphs_8_disjoint": {
+      "CDM_aniso": 28.848557580005174,
+      "CDM_c_scatter": 13.626488661600726,
+      "CB80_circ_aniso": 33.9946898892285,
+      "CB80_circ_c_scatter": 17.925232078753005,
+      "CB80_outer_weak": 11.22653395807482,
+      "CB80_inner_tidal": 22.768155931153686
+    },
+    "Class_1_MW_dSphs_4_K17": {
+      "CDM_aniso": 3.5959463406512846,
+      "CB80_circ_aniso": 20.664656382569824,
+      "CB80_circ_c_scatter": 7.7415850278805,
+      "CB80_outer_weak": 0.4703010566653234,
+      "CB80_inner_tidal": 20.1943553259045
+    },
+    "Class_2_Newman13_5_disjoint_clusters": {
+      "obs_mean_beta": 0.518,
+      "CDM_mean_beta": 1.083569911355171,
+      "CDM_chi2_beta": 42.29992549814614,
+      "CB80_mean_beta": 1.0607284180117973,
+      "CB80_chi2_beta": 39.9460105039328
+    },
+    "Class_2_Newman15_10_disjoint_groups": {
+      "obs_mean_gamma": 1.638,
+      "CDM_mean_gamma": 1.6632375385182168,
+      "CDM_chi2_gamma": 5.228926537017419,
+      "CB80_mean_gamma": 1.668952481656254,
+      "CB80_chi2_gamma": 5.647260739562524
+    },
+    "Phase_4_Native_Cosmology_7Dataset_Cobaya": {
+      "Paper2_repro_chi2": 2973.8423359924736,
+      "CB80_p1_forward_chi2": 2997.6724768674926,
+      "CB80_p1_refit_chi2": 2981.532955822732,
+      "CB80_p1_matched_omDM_chi2": 2973.373922536863,
+      "Delta_CB80_fwd_vs_Paper2": 23.83014087501897,
+      "Delta_CB80_refit_vs_Paper2": 7.6906198302585835,
+      "Delta_CB80_matchedDM_vs_Paper2": -0.4684134556105164,
+      "Delta_CB80_refit_vs_LCDM_6p": 10.404733893702087,
+      "Delta_CB80_p0p80_refit_vs_Paper2": 0.7128438209206251
+    }
+  },
+  "limitation_ledger": {
+    "microscopic_and_UV_limitations_from_CB6_and_CB7": [
+      "CB6-L1 (RADIATIVE_STABILITY_OBSTRUCTION): 2x2 Hermitian scalar-parent radiative mass matrix yields diagonal |delta M^2|/M^2 = 1770.05 and off-diagonal |delta M_12^2|/(M_2^2 - M_1^2) = 27056.95 (required counterterm alignment tuning = 3.696e-05; without alignment pole masses jump to (3.525e+13, 2.655e+14) GeV and splitting blows up 54113.9x; at Q2=(1.7,7.3) off-diagonal ratio is still 12123.3). Proven splitting-invariant under widening M_2 - M_1 at fixed (M_*, M_Sigma, eta_each). Must NOT be called mild or radiatively natural; requires UV protection (e.g., SUSY/compositeness or fermionic parents).",
+      "CB6-L2 (CALIBRATED_EFT_PROVENANCE): Microscopic dark-sector parameters (g_cog = 0.01166104, sin(phi_CP) = 0.50, M_1 = 4.50e12 GeV, M_2 = 4.64e12 GeV, m_PeV = 9.701 PeV, m_D = 30 GeV, m_V = 23.435 MeV, alpha_D = 0.0015623) are explicitly calibrated EFT parameters, NOT blind first-principles ID1 predictions from Paper I.",
+      "CB6-L3 (DISCRETE_GAUGE_UV_ORIGIN): The Z_10 symmetry resolves Z_4 holomorphic Sigma_i Sigma_j and wrong-conjugation Yukawa operators and passes all discrete U(1)_D x Z_10 x Gravity anomaly checks, but is implemented as an exploratory vectorlike U(1)_X remnant (broken by a charge-10 Higgs) rather than derived from Paper I's SO(10) gauge group.",
+      "CB6-L4 (CONFORMAL_DRESSING_BOUNDARY): While exact p = 1 is NOT observationally mandatory (joint Planck+r+DAO window |p-1| <= 0.30 and CMB-S4+r+DAO window |p-1| <= 0.10, both >25x wider than 1-loop running delta p = 0.00360), choosing p near 1 (suppressing direct scalaron -> dark radiation decay) remains an EFT boundary condition rather than a derived native curved-space theorem.",
+      "CB6-L5 (LIGHT_SPECIES_MASS_PROTECTION): Dirac fermion f is protected by its chiral flavor symmetry and Weyl nu_L by Z_10 (forbidding nu_L nu_L at dim <= 4 and dim-5 Weinberg-like operators without Z_10 breaking), but dim-6+ Planck-suppressed operators after Z_10 breaking must remain below ~eV to keep f and nu_L relativistic.",
+      "CB6-L6 (T_MAX_INITIAL_CONDITION_DEPENDENCE): Visible maximum temperature T_max depends on H_end/M_phi (2.774e12 GeV at H_0=0.50 M_phi vs 2.035e12 GeV at H_0=0.145 M_phi vs Stage A 3.540e11 GeV), though final comoving yields Y_phi, Y_PeV, and eta_each are verified H_end-insensitive to 4.5e-12.",
+      "CB6-L7 (SPHERICAL_FLUID_HALO_APPROXIMATION): The two-component halo solver uses spherical conducting-fluid HSE coupled to an adiabatic CDM shell response (circular-action vs Gnedin et al. 2004). Although verified against K15 (0.66%), exact uniform sphere (0.00), and N=56..224 energy conservation (<=4.5e-5), it does not replace full 3D cosmological N-body+hydrodynamic simulations with baryonic feedback and tidal stripping.",
+      "CB6-L8 (DSPH_RESIDUAL_TENSION_PRESERVED): Isolated CB80 forward predictions underpredict Milky Way classical dSphs Draco (obs 15.8+-1.8 km/s vs 9.74 circular / 10.47 Gnedin04; chi2 = 11.35 / 8.77) and Sculptor (obs 16.0+-1.4 km/s vs 11.84 / 12.45; chi2 = 8.84 / 6.42) under BOTH CDM prescriptions, while matching Carina and Fornax. Whether tidal stripping + gravothermal core contraction resolves Draco/Sculptor remains an open test.",
+      "CB6-L9 (K14B_STATIC_MODEL_FAILURE_PRESERVED): Static K14B isothermal-matching profiles remain decisively disfavored relative to dynamical gravothermal evolution (K15/CB6D); static-profile approximations must not be revived.",
+      "CB6-L10 (SPARC_HOLDOUT_NON_BLIND): Because the historical 65-galaxy SPARC holdout was examined during K14B/K15/K16 development, SPARC MUST be classified as non-blind. Any future blind statistical test of KANON-CB80 requires untouched external kinematic/lensing datasets under a locked pre-registered protocol.",
+      "CB7-L1: Sector-dependent higher-derivative fermion scale M_HD,D = (1-2)e14 GeV removes the Yukawa-loop naturalness obstruction on the heavy scalar parents Sigma_{1,2} (off-diagonal sensitivity 0.056-0.223), but does NOT resolve the 1-loop gravitational diagonal threshold (~283 M_1^2 at fixed M_*) or the UV U(1)_X -> Z_10 symmetry-breaking portal Lambda_{X12} Sigma_1^dagger Sigma_2 |Phi_X|^2 (ceiling 5.52e-10 at V_X = M_*).",
+      "CB7-L2: CB6C's archived absorptive self-energy normalization was exactly 2x the native left-Weyl optical-theorem amplitude and contained a non-covariant conjugate outer-product ordering in the basis transform; both are reconciled and corrected in CB7 without altering CB6B's continuous reheating or CB6D's halo physics.",
+      "CB7-L3: The light Dirac dark-radiation fermion f requires a small Dirac mass protection / non-gravitational suppression, and dark-sector bound-state formation (Sommerfeld-enhanced darkonium) and exact relativistic Boltzmann washout remain future refinements."
+    ],
+    "empirical_and_astrophysical_limitations": [
+      "EMP-L1 (Deeply Cored Dwarfs vs 20% CDM Cusp): On Class 2 LITTLE THINGS (17 disjoint dwarfs, 17/17 certified), frozen CB80 improves 12/17 (70.6%) galaxies (median Delta chi2 = -3.50, median chi2_data halved from 12.06 to 6.92, concentration prior reduced by -43.3), yet total Delta chi2_data = +81.0 (95% CI [-352.5, +755.7]) because two deeply cored, finely sampled dwarfs (DDO_50: +258.4; IC_1613: +56.4) disfavor CB80's residual 20% collisionless PeV CDM inner cusp relative to pure 100% SIDM (CB100 = 500.3, Delta = -283.7 vs CDM).",
+      "EMP-L2 (Compact-Bulge Spiral Solver Failures): On Class 2 GHASP (44 disjoint massive spirals), CB80 improves 26/44 (59.1%, median Delta chi2 = -3.09) and beats CDM by Delta chi2_data = -173.2 across the 42/44 numerically certified spirals (-225.4 under Gnedin04), but 2/44 (4.5%) ultra-compact-bulge early-type Sa spirals (UGC07021, UGC11670; r_e ~ 0.35 kpc) fail 1D hydrostatic solver initialization (status=2), driving the raw unexcluded sum to +1033.7.",
+      "EMP-L3 (Dense Inner-Halo MW dSphs & Tidal Core Collapse): Isolated 10-Gyr CB80 matches outer-halo weak-tides MW dSphs (Carina, Fornax, UMa I, CVn I) and softens pure-SIDM CB100 tension, but underpredicts dense inner-halo systems (Draco, Sculptor, Ursa Minor) because isolated hydrostatic evolution omits Milky Way tidal stripping and tidally accelerated gravothermal core collapse.",
+      "EMP-L4 (Cluster Inner DM Slopes): Velocity-suppressed CB80 satisfies Newman+2013 cluster upper bounds (<beta_DM> = 1.061 vs CDM 1.084, Delta chi2 = -2.35) and Newman+2015 group lenses (chi2 = 5.65 vs CDM 5.23), but neither CDM nor velocity-suppressed CB80 explains Newman+2013's shallow inner cluster DM slope (<beta_DM> = 0.518) without baryonic/BCG/AGN feedback.",
+      "EMP-L5 (No Blinded Catalogs Claimed): All external catalogs (LITTLE THINGS, GHASP, McConnachie+12/Battaglia+22 dSphs, Newman+13/15) are public published catalogs classified honestly as Class 2 (zero known prior fitting), not Class 3 independently blinded data.",
+      "EMP-L6 (Baryonic Feedback & Non-Spherical Hydrodynamics): The CB6D 1D gravothermal fluid solver includes static/adiabatic baryon potentials (tested under both circular-action and Gnedin04 CDM contraction) but omits live supernova feedback, bars, non-circular motions, and 3D triaxiality."
+    ],
+    "cosmological_limitations": [
+      "COSMO-L1 (Joint Gravity-Matter Threshold Rematching): Adding Spin(10)-singlet dark fields shifts Paper II's gravitational counterterms (C_0, C_1) at O(1e-5) (CB7) and shifts total Omega_DM h^2 from Paper II's 0.118985 to CB80's frozen 0.120000 (+0.85%); full joint Paper I+II+III threshold rematching remains an open obligation.",
+      "COSMO-L2 (Small-Scale Non-Linear Structure): Native CLASS ETHOS validates linear CMB/BAO/P(k) (k <= 15 Mpc^-1) and shows zero observable DAO suppression at k <= 10 Mpc^-1 (k_DAO ~ 8.7e3 h/Mpc); sub-galactic non-linear Lyman-alpha and dwarf-satellite mass-function simulations remain future work."
+    ]
+  }
+}
