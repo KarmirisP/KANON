@@ -3,6 +3,7 @@
   "all_tests_passed": true,
   "P1_divided_difference_and_longitudinal_Ward": {
     "generic_polynomial_degree_tested": 4,
+    "gauge_theory_scope": "Abelian or commuting-generator scalar contraction (distinct from the full non-Abelian Slavnov-Taylor identity with gauge self-couplings, ghosts, and generator commutators)",
     "general_identity_residual": "0",
     "z_to_y_limit_residual": "0",
     "concrete_example_P_x_1px_1px2_at_4_2_0": {
@@ -16,7 +17,24 @@
     "coincident_z_eq_y_remainder_formula": "[P(y)+m^2]*([P(x)-P(y)]/[P(x)+m^2] + [P(x')-P(y)]/[P(x')+m^2])",
     "offshell_example_4_2_m0_nonzero_value": "48/5",
     "onshell_y0_m0_value": "0",
-    "domain_of_exact_cancellation": "Exact cancellation holds iff BOTH external scalars are on-shell, P(y)+m^2 = 0 and P(z)+m^2 = 0 (including the massless constant-background case y=z=0, m^2=0 with P(0)=0). Off-shell, the longitudinal contraction does NOT vanish; it equals an exact equation-of-motion remainder linear in P(y)+m^2 and P(z)+m^2.",
+    "offshell_vanishing_counterexample_to_iff": {
+      "polynomial": "P(u) = u(1+u)(1+u/2)",
+      "kinematics": {
+        "x": 2,
+        "x_prime": 2,
+        "y": 2,
+        "z": 2,
+        "mu2": 0
+      },
+      "external_inverse_propagators_Py_and_Pz": 12,
+      "longitudinal_remainder_WL": 0
+    },
+    "domain_of_cancellation": "The longitudinal contraction is generally nonzero off shell. Its remainder is proportional to the external inverse propagators and therefore vanishes whenever both external scalar legs are on shell, P(y)+mu^2 = P(z)+mu^2 = 0 (including the massless constant-background case y=z=0, mu^2=0 with P(0)=0; isolated off-shell configurations with P(x)=P(y) and P(x')=P(z), such as x=x'=y=z=2 at mu^2=0, also make the remainder vanish).",
+    "noncommuting_fermion_background_Ward_identity": {
+      "identity": "k_mu Gamma^{mu,A}(p,q;Phi) = K(p;Phi) T^A - T^A K(q;Phi) + (1/2)(p_slash + q_slash)[T^A, C(Phi)]",
+      "background_Goldstone_compensating_vertex": "V_bg^A(p,q;Phi) = -(1/2)(p_slash + q_slash)[T^A, C(Phi)]",
+      "matrix_residual_4x4": "0"
+    },
     "PASS": true
   },
   "P3A_heavy_parent_masses_and_reheating": {

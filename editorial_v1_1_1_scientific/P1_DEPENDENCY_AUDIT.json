@@ -5,10 +5,15 @@
   "corrected_identity": "P(x) P^[2](x,y,z) - P^[1](x,y) P^[1](x,z) = [P(z) P^[1](x,y) - P(y) P^[1](x,z)] / (y - z)",
   "corrected_z_to_y_limit": "P(x) P^[2](x,y,y) - [P^[1](x,y)]^2 = P(y) d_y P^[1](x,y) - P'(y) P^[1](x,y)",
   "complete_longitudinal_contraction": {
+    "gauge_theory_scope": "Abelian or commuting-generator gauge sector (distinct from the full non-Abelian Slavnov-Taylor identity with gauge self-couplings, ghosts, and generator commutators).",
     "one_gauge_vertex": "k_mu V_1^mu(q+k, q) = (x - y) P^[1](x, y) = P(x) - P(y)",
     "two_gauge_seagull_A2_plus_P2": "k1_mu k2_nu V_2^{mu nu}(z, y; k1, -k2) = (x+x'-y-z) P^[1](z,y) + (x-y)(x-z) P^[2](z,x,y) + (x'-y)(x'-z) P^[2](z,x',y) = P(x) + P(x') - P(y) - P(z)",
     "seagull_minus_cubic_exchange": "[P(z)+m^2][P(x)-P(y)]/[P(x)+m^2] + [P(y)+m^2][P(x')-P(z)]/[P(x')+m^2]",
-    "exact_cancellation_domain": "Both external scalars on-shell: P(y)+m^2 = 0 and P(z)+m^2 = 0 (including massless constant background y=z=0, m^2=0 with P(0)=0). Off-shell, cancellation does NOT hold; the remainder is strictly proportional to the external inverse propagators (equations of motion)."
+    "cancellation_domain": "The longitudinal contraction is generally nonzero off shell. Its remainder is proportional to the external inverse propagators and therefore vanishes whenever both external scalar legs are on shell, P(y)+mu^2 = P(z)+mu^2 = 0 (including the massless constant-background case y=z=0, mu^2=0 with P(0)=0). It is NOT an 'if and only if' condition: e.g. for P(u)=u(1+u)(1+u/2) at x=x'=y=z=2, mu^2=0, both external inverse propagators equal 12 while the longitudinal remainder vanishes."
+  },
+  "noncommuting_fermion_background_Ward_identity": {
+    "corrected_identity": "k_mu Gamma^{mu,A}(p,q;Phi) = K(p;Phi) T^A - T^A K(q;Phi) + (1/2)(p_slash + q_slash)[T^A, C(Phi)]",
+    "broken_phase_completion": "For [T^A, C(Phi)] != 0, combining with the compensating scalar-background/Goldstone variation vertex V_bg^A = -(1/2)(p_slash + q_slash)[T^A, C(Phi)] restores k_mu Gamma^{mu,A} + V_bg^A = K(p;Phi) T^A - T^A K(q;Phi)."
   },
   "affected_and_audited_locations": [
     {
@@ -31,7 +36,13 @@
     },
     {
       "paper": "Paper I",
-      "location": "Section 12.2 (Proposition prop:divided_diff (2) \u2014 chiral anomaly cancellation)",
+      "location": "Section 12.2 (Proposition prop:divided_diff (2) \u2014 background-dependent Hermitian fermion operator)",
+      "dependent_on_erroneous_identity": true,
+      "action": "Replaced generator-free (p-q)_mu Gamma^mu = K(p) - K(q) with exact background-dependent identity k_mu Gamma^{mu,A}(p,q;Phi) = K(p;Phi) T^A - T^A K(q;Phi) + (1/2)(p_slash+q_slash)[T^A, C(Phi)], specifying the compensating scalar-background/Goldstone variation vertex V_bg^A = -(1/2)(p_slash+q_slash)[T^A, C(Phi)] for broken generators [T^A, C(Phi)] != 0."
+    },
+    {
+      "paper": "Paper I",
+      "location": "Section 6 (Theorem thm:anomalies \u2014 chiral anomaly cancellation)",
       "dependent_on_erroneous_identity": false,
       "reason": "Depends on Adler-Bardeen / topological index invariance under higher-derivative Pauli-Villars / polynomial regulator for anomaly-free matter content, not Eq. (12.3)."
     },
@@ -39,7 +50,7 @@
       "paper": "Paper I",
       "location": "Section 12.3 (Table tab:novelty) & Section 13.3 (Conclusions)",
       "dependent_on_erroneous_identity": true,
-      "action": "Narrow phrasing from unqualified longitudinal cancellation to proved on-shell (EOM-proportional) longitudinal gauge-Ward cancellation."
+      "action": "Narrowed phrasing to Abelian/commuting-generator longitudinal Ward-Takahashi identities with on-shell (EOM-proportional) cancellation and background-covariant fermion Ward identities."
     },
     {
       "paper": "Paper II",

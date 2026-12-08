@@ -68,6 +68,18 @@
       3.7,
       2.9,
       5.3
-    ]
+    ],
+    "pure_CDM_control_Table2_qualification": {
+      "Paper2_microscopic_baseline": {
+        "m_chi_PeV": 16.58884,
+        "Omega_DM_h2": 0.1189853,
+        "used_in": "Paper III Table 4 cosmological baseline"
+      },
+      "Paper2_rounded_0p1200_reference": {
+        "m_chi_PeV": 16.6359,
+        "Omega_DM_h2": 0.12
+      },
+      "Paper3_Table2_clarification": "Pure CDM row now explicitly reports Paper II's microscopic baseline Omega_PeV h^2 = 0.118985 at m_PeV = 16.589 PeV, with footnote distinguishing Paper II's 16.6359 PeV (Omega_DM h^2 = 0.1200) reference and noting that galactic NFW halo comparisons at f_SIDM = 0 are independent of this 0.85% cosmological normalization difference."
+    }
   }
 }

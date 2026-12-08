@@ -7,10 +7,10 @@
       "jargon_hits_tex": 0,
       "jargon_hits_pdf": 0,
       "disclosures_verified": true,
-      "pdf_sha256": "4d3570013b029f8f8b1dc0f6badfc9505c209db5f5ba90d7e740bb05b180765d",
-      "pdf_bytes": 959999,
-      "zip_sha256": "9c3e587978cc17cecfeee612d663359504e23dd5033082d3371fa8416eb82a5e",
-      "zip_bytes": 78721,
+      "pdf_sha256": "abab200cfd8a54bc454b3a18c58a86c5ad0cbf120123dd376a9165864aa656b7",
+      "pdf_bytes": 962638,
+      "zip_sha256": "5dc04252b0c82b08943dcd82c680e9ba2ec6f25765c56425274d4fb25962afb7",
+      "zip_bytes": 79135,
       "pages": 57
     },
     "Paper2": {
@@ -33,10 +33,10 @@
       "jargon_hits_tex": 0,
       "jargon_hits_pdf": 0,
       "disclosures_verified": true,
-      "pdf_sha256": "745ffc9c8078372ea03b66ba45d9d519809d39b6ab5d5b6120ac1bdcb6ff685c",
-      "pdf_bytes": 620116,
-      "zip_sha256": "fe61a847fbf5a2fd351237b0900ceffd903d41f8f8081469a18c46c32c64c86d",
-      "zip_bytes": 33019,
+      "pdf_sha256": "c12b66aee471bf332c4e28ab9ac74e894bdab9ddb0016d840e955681a37a3cf3",
+      "pdf_bytes": 621629,
+      "zip_sha256": "36075c408f0539525b4dcd582cc42f0fb68ee98df34d6a4080fd3eeb03d7155e",
+      "zip_bytes": 33202,
       "pages": 20
     }
   },

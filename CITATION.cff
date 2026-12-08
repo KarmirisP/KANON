@@ -57,7 +57,7 @@ references:
         given-names: "Panagiotis"
     year: 2026
     url: "https://github.com/KarmirisP/KANON/tree/main/paper1"
-    notes: "Academic editorial edition (paper1/KANON_PAPER1_REV3/), preserving Rev. 2 in paper1/KANON_PAPER1_REV2/ and the v1.0.0 Rev. 1 baseline in paper1/KANON_PAPER1_REV1/."
+    notes: "Final 12 pt pre-submission academic edition (paper1/KANON_PAPER1_REV4/), preserving Rev. 3 in paper1/KANON_PAPER1_REV3/, Rev. 2 in paper1/KANON_PAPER1_REV2/, and the v1.0.0 Rev. 1 baseline in paper1/KANON_PAPER1_REV1/."
   - type: article
     title: "Spin(10) Unification in the KANON Quantum Gravity Framework: Radiative Symmetry Breaking and Cosmology"
     authors:
@@ -65,7 +65,7 @@ references:
         given-names: "Panagiotis"
     year: 2026
     url: "https://github.com/KarmirisP/KANON/tree/main/paper2"
-    notes: "Academic editorial edition (paper2/KANON_PAPER2_REV4/), preserving Rev. 3 in paper2/KANON_PAPER2_REV3/ and the v1.0.0 Rev. 2 baseline in paper2/KANON_PAPER2_REV2/."
+    notes: "Final 12 pt pre-submission academic edition (paper2/KANON_PAPER2_REV5/), preserving Rev. 4 in paper2/KANON_PAPER2_REV4/, Rev. 3 in paper2/KANON_PAPER2_REV3/, and the v1.0.0 Rev. 2 baseline in paper2/KANON_PAPER2_REV2/."
   - type: article
     title: "Charge-Balanced Asymmetric Self-Interacting Dark Matter: Microscopic Realization, Cosmology and Galactic Dynamics"
     authors:
@@ -73,4 +73,4 @@ references:
         given-names: "Panagiotis"
     year: 2026
     url: "https://github.com/KarmirisP/KANON/tree/main/paper3"
-    notes: "Academic editorial edition (paper3/KANON_PAPER3_REV2/), preserving Rev. 1 in paper3/KANON_PAPER3_REV1/ and Rev. 0 in paper3/manuscript/."
+    notes: "Final 12 pt pre-submission academic edition (paper3/KANON_PAPER3_REV3/), preserving Rev. 2 in paper3/KANON_PAPER3_REV2/, Rev. 1 in paper3/KANON_PAPER3_REV1/, and Rev. 0 in paper3/manuscript/."

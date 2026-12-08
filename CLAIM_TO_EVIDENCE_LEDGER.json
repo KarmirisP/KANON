@@ -1,6 +1,6 @@
 {
-  "ledger_version": "1.1.0",
-  "release_scope": "KANON Papers I (Rev. 2), II (Rev. 3), and III (Rev. 1) Public Reproducibility Release v1.1.0 (preserving frozen v1.0.0 Papers I & II baseline untouched)",
+  "ledger_version": "1.1.1",
+  "release_scope": "KANON Papers I (Rev. 4), II (Rev. 5), and III (Rev. 3) Final Academic & Scientific Pre-Submission Release v1.1.1 (preserving frozen v1.0.0, v1.1.0, and editorial checkpoint baselines untouched)",
   "epistemic_governance": {
     "journal_acceptance_claimed": false,
     "unconditional_uv_completion_claimed": false,
@@ -36,14 +36,16 @@
     },
     {
       "claim_id": "P1-C03",
-      "manuscript": "Paper I (Rev. 1)",
-      "section": "Sec. 5-7",
-      "statement": "Native divided-difference vertices (P^[1], P^[2], f^[1] + (C_i+C_j)/2), pointwise Schur cancellation, broken-R_xi ST/Nielsen cut cancellation, and general-N EOM-square YM beta b_YM^{EOM-sq}(N) = (34 + 15N - 6N^2)/6 * C_A (N=3 -> 25/6 C_A).",
+      "manuscript": "Paper I (Rev. 4)",
+      "section": "Sec. 10 & 12.2",
+      "statement": "Native divided-difference vertices (P^[1], P^[2]) obeying exact Abelian/commuting-generator longitudinal Ward-Takahashi identities whose remainder is proportional to the external inverse propagators and vanishes whenever both external scalar legs are on shell (distinct from the full non-Abelian Slavnov-Taylor identity and distinct from the separate constant-background p=0 Higgs-mass proof and stationary-sphere Nielsen identity); exact background-dependent fermion Ward identity k_mu Gamma^{mu,A}(p,q;Phi) = K(p;Phi) T^A - T^A K(q;Phi) + (1/2)(p_slash+q_slash)[T^A, C(Phi)] (with compensating scalar-background/Goldstone variation vertex for broken generators); broken-R_xi stationary-sphere Nielsen/unphysical-cut cancellation; and general-N EOM-square YM beta b_YM^{EOM-sq}(N) = (34 + 15N - 6N^2)/6 * C_A (N=3 -> 25/6 C_A).",
       "epistemic_status": "ESTABLISHED",
       "reproduction_tier": "Tier 2",
       "evidence_artifacts": [
         "paper1/KANON_PAPER1_REV1/GAUGE_BETA_RECONCILIATION.md",
-        "reproduce/02_recompute_paper1_symbolic.py"
+        "reproduce/02_recompute_paper1_symbolic.py",
+        "editorial_v1_1_1_scientific/P1_DEPENDENCY_AUDIT.json",
+        "editorial_v1_1_1_scientific/SCIENTIFIC_REGRESSION_TESTS.json"
       ]
     },
     {
@@ -138,9 +140,9 @@
     },
     {
       "claim_id": "P2-C06",
-      "manuscript": "Paper II (Rev. 2)",
-      "section": "Sec. 6.4",
-      "statement": "Live 7-dataset CLASS v3.2.3 + Cobaya v3.5.7 cosmological regression (Planck 2018 PR3 + BICEP/Keck 2018 + DESI DR2 BAO + Pantheon+) yields chi2_data = 2973.5906 (Delta chi2 = Delta AIC = +2.4623 vs LCDM_6p at honest k_eff = 6, H_0 = 67.834, S_8 = 0.8207).",
+      "manuscript": "Paper II (Rev. 5)",
+      "section": "Sec. 5.3",
+      "statement": "Live 7-dataset CLASS v3.2.3 + Cobaya v3.5.7 cosmological regression (Planck 2018 PR3 + BICEP/Keck 2018 + DESI DR2 BAO + Pantheon+) yields chi2_data = 2973.5906 (exact Delta chi2 = +2.4623 vs LCDM_6p, corresponding to an approximate heuristic Delta AIC = +2.4623 under effective count k_eff = 4 + 2 = 6; H_0 = 67.834, S_8 = 0.8207).",
       "epistemic_status": "CONDITIONAL",
       "reproduction_tier": "Tier 4",
       "limitations": ["L7", "L8"],
@@ -151,28 +153,31 @@
     },
     {
       "claim_id": "P3-C01",
-      "manuscript": "Paper III (Rev. 1)",
+      "manuscript": "Paper III (Rev. 3)",
       "section": "Sec. 2-4",
-      "statement": "Spin(10)-singlet U(1)_D x Z_10 x Z_2^ex dark sector cancels all gauge/gravitational anomalies, forbids holomorphic Sigma_i Sigma_j (X=4 mod 10) and wrong-chirality conjugate Yukawas, and achieves charge-balanced asymmetric SIDM (Omega_SIDM h^2 = 0.096, m_D = 30 GeV, m_V = 23.435159 MeV, alpha_D = 0.0015623439) + 20% PeV Majorana CDM (Omega_PeV h^2 = 0.024, m_PeV = 9.701 PeV) via continuous reheating (dNeff = +0.00411, k_DAO = 8685.1 h/Mpc).",
+      "statement": "Spin(10)-singlet U(1)_D x Z_10 x Z_2^ex dark sector with complete 8-Weyl-fermion spectrum (including nu_Rc with Q_D=0, X=-1) cancels all 6 perturbative gauge and mixed gravitational anomaly sums (exploratory continuous U(1)_X assignment, distinct from a full discrete-gauge/K-theory UV embedding), forbids holomorphic Sigma_i Sigma_j (X=4 mod 10) and wrong-chirality conjugate Yukawas, and uses source-exact heavy parents M_1 = 4.50e12 GeV, M_2 = 4.64e12 GeV (below M_phi/2 with M_phi = 3.50135e13 GeV) to achieve charge-balanced asymmetric SIDM (Omega_SIDM h^2 = 0.096, m_D = 30 GeV, m_V = 23.435159 MeV, alpha_D = 0.0015623439, p=1 minority fraction r_min = 1.484e-6 without Sommerfeld or 1.172e-6 with thermal Sommerfeld; 2.33e-4 at |p-1|=0.10) + 20% PeV Majorana CDM (Omega_PeV h^2 = 0.024, m_PeV = 9.701 PeV) via continuous reheating (dNeff = +0.00411 with nu_Rc decoupled, k_DAO = 8685.1 h/Mpc). Pure-CDM Table 2 control explicitly distinguishes Paper II's microscopic baseline (16.58884 PeV at Omega_DM h^2 = 0.1189853) from Paper II's 16.6359 PeV (0.1200) reference.",
       "epistemic_status": "CONDITIONAL",
       "reproduction_tier": "Paper III T2",
       "limitations": ["CB6-L1..L10", "CB7-L3"],
       "evidence_artifacts": [
         "paper3/results/P1A_BOUNDED_MICROSCOPIC_AUDIT.json",
-        "paper3/reproduce/verify_paper3_portable.py"
+        "paper3/reproduce/verify_paper3_portable.py",
+        "editorial_v1_1_1_scientific/SCIENTIFIC_REGRESSION_TESTS.json",
+        "editorial_v1_1_1_scientific/SOURCE_TO_MANUSCRIPT_CORRESPONDENCE.json"
       ]
     },
     {
       "claim_id": "P3-C02",
-      "manuscript": "Paper III (Rev. 1)",
+      "manuscript": "Paper III (Rev. 3)",
       "section": "Sec. 3 & 5",
-      "statement": "CB7 audit reconciles CB6C's 2x optical-theorem overcount and non-covariant conjugate basis bug (residual 5.57e-20; 4D vs Feynman bubble 3.55e-15). Sector-dependent M_HD,D = (1-2)e14 GeV with disjoint Besicovitch roots (3.7, 14.9) lowers 1-loop dark-Yukawa off-diagonal sensitivity to 0.0558-0.223, but leaves 1-loop gravitational diagonal threshold (~283.4 M_1^2) and U(1)_X -> Z_10 portal Lambda_{X12} <= 5.52e-10 at V_X = M_* unresolved (PARTIAL_YUKAWA_SECTOR_IMPROVEMENT_WITH_UNRESOLVED_THRESHOLDS).",
+      "statement": "CB7 audit reconciles CB6C's 2x optical-theorem overcount and non-covariant conjugate basis bug (residual 5.57e-20; 4D vs Feynman bubble 3.55e-15), with verified signed optical-theorem identity Im B(-M_i^2/M_{HD,D}^2 - i0^+) = +(pi/2)(M_i^2/M_{HD,D}^2) > 0 and -Im Pi_{ii}(M_i^2)/M_i = +Gamma_tot(Sigma_i) > 0 under D^{-1}(p^2) = p^2 - M_bare^2 - Pi(p^2). Sector-dependent M_HD,D = (1-2)e14 GeV with 9 internally Besicovitch-independent dark roots (including fermion roots 3.7, 14.9) lowers 1-loop dark-Yukawa off-diagonal sensitivity to 0.0558-0.223, but leaves 1-loop gravitational diagonal threshold (~283.4 M_1^2), U(1)_X -> Z_10 portal Lambda_{X12} <= 5.52e-10 at V_X = M_*, and combined 32-pole cross-sector Besicovitch nonresonance (dimensionless overlaps 3.7, 2.9, 5.3 with Paper II's 23-root spectrum at rational M_{HD,D}/M_*; no low-multiplicity resonance established, min 3-body residual 5.13e11 GeV) unresolved (PARTIAL_YUKAWA_SECTOR_IMPROVEMENT_WITH_UNRESOLVED_THRESHOLDS).",
       "epistemic_status": "CONDITIONAL",
       "reproduction_tier": "Paper III T2",
       "limitations": ["CB7-L1", "CB7-L2", "CB7-L3"],
       "evidence_artifacts": [
         "paper3/results/CB7_MINIMAL_RADIATIVE_STABILITY_REPAIR.json",
-        "paper3/src/cb7_minimal_radiative_stability_repair.py"
+        "paper3/src/cb7_minimal_radiative_stability_repair.py",
+        "editorial_v1_1_1_scientific/SCIENTIFIC_REGRESSION_TESTS.json"
       ]
     },
     {
@@ -206,14 +211,15 @@
     },
     {
       "claim_id": "P3-O01",
-      "manuscript": "Paper III (Rev. 1)",
+      "manuscript": "Paper III (Rev. 3)",
       "section": "Sec. 15",
-      "statement": "Open Paper III theoretical and astrophysical obligations: UV origin of dark photon mass m_V and C_cond=0.5, 1-loop gravitational (~283 M_1^2) and U(1)_X portal (<=5.52e-10) radiative thresholds, joint Paper I+II+III threshold rematching and full multi-parameter cosmological MCMC, tidal subhalo core-collapse modeling for dense inner-halo MW dSphs, compact-bulge Sa non-spherical hydrodynamics, and baryonic/AGN feedback in Newman+13 clusters.",
+      "statement": "Open Paper III theoretical and astrophysical obligations: UV origin of dark photon mass m_V and C_cond=0.5, complete discrete-gauge/K-theory UV embedding beyond the exploratory continuous U(1)_X charge assignment, 1-loop gravitational (~283 M_1^2) and U(1)_X portal (<=5.52e-10) radiative thresholds, combined 32-pole cross-sector Besicovitch nonresonance across the dark and Paper II spectra, joint Paper I+II+III threshold rematching and full multi-parameter cosmological MCMC, tidal subhalo core-collapse modeling for dense inner-halo MW dSphs, compact-bulge Sa non-spherical hydrodynamics, and baryonic/AGN feedback in Newman+13 clusters.",
       "epistemic_status": "OPEN",
       "reproduction_tier": "Paper III T5",
       "evidence_artifacts": [
         "paper3/results/P5_FINAL_EMPIRICAL_VERDICT.json",
-        "paper3/KANON_PAPER3_REV1/KANON_PAPER3_REV1.tex"
+        "paper3/KANON_PAPER3_REV3/KANON_PAPER3_REV3.tex",
+        "editorial_v1_1_1_scientific/SCIENTIFIC_REGRESSION_TESTS.json"
       ]
     }
   ]
