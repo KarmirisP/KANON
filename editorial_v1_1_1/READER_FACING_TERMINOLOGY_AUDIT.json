@@ -1,0 +1,1091 @@
+{
+  "generated_date": "2026-12-08",
+  "papers": {
+    "paper1": {
+      "manuscript": "KANON_PAPER1_REV3",
+      "internal_jargon_hits": 0,
+      "hits": [],
+      "documented_math_symbol_false_positives_count": 159,
+      "documented_math_symbol_false_positives": [
+        {
+          "source": "tex_reader_facing",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "Cancellation and \\texorpdfstring{$Q_2$}{Q2} Endomorphism Factorization}    A centr"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "internal_version_code",
+          "match": "V3",
+          "context": "th strictly nonzero native cubic vertex V3 (z1 , z2 , z3 ) = g\u03d53 [Qs (z1 )+Qs (z2 "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "internal_version_code",
+          "match": "V3",
+          "context": "z1 )+Qs (z2 )+Qs (z3 )\u22122] evaluating to V3 (\u22122, \u22122, \u22128) = \u22122g\u03d53 \u0338= 0, exact residu"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "internal_version_code",
+          "match": "V3",
+          "context": "g on-shell for 3-point amplitudes, e.g. V3 (\u2212a, \u2212a, \u2212a) = +g\u03d53 in the scalaron sec"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "ls 15 5 Chiral Anomaly Cancellation and Q2 Endomorphism Factorization  17  6 Spect"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "at-space transverse kinetic operator p2 Q3,G (\u2212p2 /M\u22172 ) and propagator falloff O("
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "] =  Z  \"  X \u2020 \u221a \u2212DJ2 d4 x \u2212gJ \u2212 Hk DJ2 Q2,Hk M\u22172 k  yielding propagator falloff O"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": " d x \u2212gJ 4  X  \u2212D \u0338 J2 M\u22172  \u03c8\u0304f i D \u0338 J Q2,f  f  1 \u2212D \u0338 J2 + \u03c7\u0304 i D \u0338 J Q2,\u03c7 2 M\u22172"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "i D \u0338 J Q2,f  f  1 \u2212D \u0338 J2 + \u03c7\u0304 i D \u0338 J Q2,\u03c7 2 M\u22172  !  \u03c8f + LYuk (\u03c8, H)  !  ! #  \u2212"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "rality on every Weyl spinor bundle Sf , Q2,f (\u2212 D \u0338 J2 /M\u22172 ) acts as a gauge-cova"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "gs and matter operator taxonomy: In the Q2 scalar and fermion sectors, the operato"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "= 9), and all leading higher-derivative Q2 , Q3 , Q4 , Qs kinetic terms (W = 10). "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": " and all leading higher-derivative Q2 , Q3 , Q4 , Qs kinetic terms (W = 10). Proof"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": " \u2206ct,evan  Eg P3 Eg , EA P2 EA , H \u2020 D2 Q2 H, \u03c8\u0304i D \u0338 Q2 \u03c8  10  0  \u03a6\u2217 s\u03a6 (min W (\u03a6"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "P3 Eg , EA P2 EA , H \u2020 D2 Q2 H, \u03c8\u0304i D \u0338 Q2 \u03c8  10  0  \u03a6\u2217 s\u03a6 (min W (\u03a6\u2217 ) = 13/2) (L"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "reaking with distinct gauge polynomials Q3,2 (z) \u0338= Q3,1 (z) for SU (2)L and U (1)"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": " distinct gauge polynomials Q3,2 (z) \u0338= Q3,1 (z) for SU (2)L and U (1)Y , rotating"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "etic mixing KT,\u03b3Z (z) = z sin \u03b8W cos \u03b8W Q3,2 (z) \u2212 Q3,1 (z) \u0002  (3.4)  \u0003  and exact"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": " KT,\u03b3Z (z) = z sin \u03b8W cos \u03b8W Q3,2 (z) \u2212 Q3,1 (z) \u0002  (3.4)  \u0003  and exact transverse"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "rminant h  \u0001i  det KT,neutral (z) = z z Q3,2 (z)Q3,1 (z) + \u03f5Z s2W Q3,2 (z) + c2W Q"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "h  \u0001i  det KT,neutral (z) = z z Q3,2 (z)Q3,1 (z) + \u03f5Z s2W Q3,2 (z) + c2W Q3,1 (z) "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "ral (z) = z z Q3,2 (z)Q3,1 (z) + \u03f5Z s2W Q3,2 (z) + c2W Q3,1 (z) .  (3.5)  Because "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "3,2 (z)Q3,1 (z) + \u03f5Z s2W Q3,2 (z) + c2W Q3,1 (z) .  (3.5)  Because Q3,2 (0) = Q3,1"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": ",2 (z) + c2W Q3,1 (z) .  (3.5)  Because Q3,2 (0) = Q3,1 (0) = 1, the photon pole r"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "W Q3,1 (z) .  (3.5)  Because Q3,2 (0) = Q3,1 (0) = 1, the photon pole remains stri"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": " determinant gives det KT,W B (z) = z 2 Q3,2 Q3,1 +z\u03f5Z (s\u00012W Q3,2 +c2W Q3,1 ), \u2212sW"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "rminant gives det KT,W B (z) = z 2 Q3,2 Q3,1 +z\u03f5Z (s\u00012W Q3,2 +c2W Q3,1 ), \u2212sW whic"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "t KT,W B (z) = z 2 Q3,2 Q3,1 +z\u03f5Z (s\u00012W Q3,2 +c2W Q3,1 ), \u2212sW which equals (3.5). "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "z) = z 2 Q3,2 Q3,1 +z\u03f5Z (s\u00012W Q3,2 +c2W Q3,1 ), \u2212sW which equals (3.5). Conjugatin"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": ",W B RW with off-diagonal entry zsW cW (Q3,2 \u2212 Q3,1 ). At z = 0, KT,ZA (0) = diag("
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": " with off-diagonal entry zsW cW (Q3,2 \u2212 Q3,1 ). At z = 0, KT,ZA (0) = diag(\u03f5Z , 0)"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "same argument applies to h(x) = \u00b1\u03f5f for Q2 fermions, yielding 1 + 2 + 2 = 5 simple"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "oots of the transverse W \u00b1 dispersion u Q3,2 (\u2212u) \u2212 \u03f5W Q2,H (\u2212u) = 0 and the neutr"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "nsverse W \u00b1 dispersion u Q3,2 (\u2212u) \u2212 \u03f5W Q2,H (\u2212u) = 0 and the neutral (\u03b3, Z) deter"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "ct leading expansions uW,j = r2,j \u2212 \u03f5W  Q2,H (\u2212r2,j ) + O(\u03f52W ), r2,j Q\u20323,2 (\u2212r2,j"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "= r1,k \u2212 s2W \u03f5Z  (j = 1, 2, 3),  (3.9)  Q2,H (\u2212r2,j ) + O(\u03f52Z ), r2,j Q\u20323,2 (\u2212r2,j"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "+ O(\u03f52Z ), r2,j Q\u20323,2 (\u2212r2,j )  (3.10)  Q2,H (\u2212r1,k ) + O(\u03f52Z ), r1,k Q\u20323,1 (\u2212r1,k"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": ") and s2W = 1 \u2212 c2W . By contrast, when Q3,2 = Q3,1 (as in a degenerate common-roo"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "2W = 1 \u2212 c2W . By contrast, when Q3,2 = Q3,1 (as in a degenerate common-root spect"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "on-root spectrum), (3.5) collapses to u Q3,2 (\u2212u) [u Q3,2 (\u2212u)\u2212\u03f5Z Q2,H (\u2212u)] = 0, "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "rum), (3.5) collapses to u Q3,2 (\u2212u) [u Q3,2 (\u2212u)\u2212\u03f5Z Q2,H (\u2212u)] = 0, leaving three"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "ollapses to u Q3,2 (\u2212u) [u Q3,2 (\u2212u)\u2212\u03f5Z Q2,H (\u2212u)] = 0, leaving three unshifted ph"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": " f , 2 2 the positive heavy roots of u [Q2,f (\u2212u)] \u2212 \u03f5f = 0 split each bare double"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "= 0 split each bare double zero rf,j of Q2,f (\u2212u)2 into a strictly real simple pai"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": ". Proof. (1) Expanding FW (u, \u03f5W ) := u Q3,2 (\u2212u) \u2212 \u03f5W Q2,H (\u2212u) = 0 around (r2,j "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "panding FW (u, \u03f5W ) := u Q3,2 (\u2212u) \u2212 \u03f5W Q2,H (\u2212u) = 0 around (r2,j , 0) gives \u2202u F"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": " ) \u0338= 0 (since r2,j is a simple root of Q3,2 (\u2212u)), so the implicit function theor"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "nt (3.5), write \u0003 2 2 2 DN (u, \u03f5Z ) = u Q3,2 (\u2212u)Q3,1 (\u2212u) \u2212 u \u03f5Z Q2,H (\u2212u) cW Q3,"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": " write \u0003 2 2 2 DN (u, \u03f5Z ) = u Q3,2 (\u2212u)Q3,1 (\u2212u) \u2212 u \u03f5Z Q2,H (\u2212u) cW Q3,1 (\u2212u) + "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": " (u, \u03f5Z ) = u Q3,2 (\u2212u)Q3,1 (\u2212u) \u2212 u \u03f5Z Q2,H (\u2212u) cW Q3,1 (\u2212u) + sW Q3,2 (\u2212u) . Wh"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": " Q3,2 (\u2212u)Q3,1 (\u2212u) \u2212 u \u03f5Z Q2,H (\u2212u) cW Q3,1 (\u2212u) + sW Q3,2 (\u2212u) . When 2 Q\u2032 (\u2212r )"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "(\u2212u) \u2212 u \u03f5Z Q2,H (\u2212u) cW Q3,1 (\u2212u) + sW Q3,2 (\u2212u) . When 2 Q\u2032 (\u2212r )Q (\u2212r ) \u0338= 0 an"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "r2,j 2,j 3,1 2,j 3,2 \u2202\u03f5Z DN = \u2212r2,j c2W Q2,H (\u2212r2,j )Q3,1 (\u2212r2,j ), cancelling Q3,"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "2,j 3,2 \u2202\u03f5Z DN = \u2212r2,j c2W Q2,H (\u2212r2,j )Q3,1 (\u2212r2,j ), cancelling Q3,1 (\u2212r2,j ) id"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": " Q2,H (\u2212r2,j )Q3,1 (\u2212r2,j ), cancelling Q3,1 (\u2212r2,j ) identically and yielding the"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "second. (2) Setting u = rf,j + \u03b4u in u [Q2,f (\u2212u)]2 = \u03f52f gives rf,j [Q\u20322,f (\u2212rf,j"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": " ratio \u03f5V = m2V /M\u22172 , gauge polynomial Q3,V (z), and scalar polynomial Q2,H (z). "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "ynomial Q3,V (z), and scalar polynomial Q2,H (z). Expanding (1.9)\u2013(1.10) in the br"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "KT (z) = zQ3,V (z) + \u03f5V and KL (z) = \u03f5V Q2,H (z), coupled by the off-diagonal mixi"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": " by the off-diagonal mixing term imV p\u00b5 Q2,H (z). Introduce the higher-derivative "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "functional (V )  Sgf  FV  1 \u2212\u25a1 d4 x FV\u2020 Q3,V FV , 2\u03b1V M\u22172 \u0001 := \u2202 \u00b5 V\u00b5 + \u03beV mV \u03c0 we"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "V M\u22172 \u0001 := \u2202 \u00b5 V\u00b5 + \u03beV mV \u03c0 weighted by Q3,V (\u2212\u25a1/M\u22172 ) . = \u2212  Z  \u0012  \u0013  (4.3)  Usin"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "V (V ) \uf8f7. K2\u00d72 (z) = \uf8ec \u0013 \u0012 2 \uf8f8 \uf8ed\u221a \u03beV \u03beV Q3,V (z) zQ2,H (z) + \u03f5V Q3,V (z) \u03f5V z Q2,H"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": " \u0012 2 \uf8f8 \uf8ed\u221a \u03beV \u03beV Q3,V (z) zQ2,H (z) + \u03f5V Q3,V (z) \u03f5V z Q2,H (z) \u2212 \u03b1V \u03b1V \u0012  \uf8eb  \u0013  (4"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "V Q3,V (z) zQ2,H (z) + \u03f5V Q3,V (z) \u03f5V z Q2,H (z) \u2212 \u03b1V \u03b1V \u0012  \uf8eb  \u0013  (4.4)  Theorem 4"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "t of (4.4) factorizes identically as \u00012 Q2,H (z) Q3,V (z) (V ) z + \u03beV \u03f5V , (4.5) d"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": ") factorizes identically as \u00012 Q2,H (z) Q3,V (z) (V ) z + \u03beV \u03f5V , (4.5) det K2\u00d72 ("
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "\u03b1V and the unique choice \u03b1V (\u03beV ) = \u03beV  Q3,V (\u2212\u03beV \u03f5V ) > 0 Q2,H (\u2212\u03beV \u03f5V )  (4.6)  "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "hoice \u03b1V (\u03beV ) = \u03beV  Q3,V (\u2212\u03beV \u03f5V ) > 0 Q2,H (\u2212\u03beV \u03f5V )  (4.6)  makes the off-diago"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "ole of KT (z) and heavy fakeon roots of Q3,V , Q2,H . (3) Neutral-sector gauge fix"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "KT (z) and heavy fakeon roots of Q3,V , Q2,H . (3) Neutral-sector gauge fixing for"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "H . (3) Neutral-sector gauge fixing for Q3,2 \u0338= Q3,1 : When Q3,2 (z) \u0338= Q3,1 (z) ("
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "Neutral-sector gauge fixing for Q3,2 \u0338= Q3,1 : When Q3,2 (z) \u0338= Q3,1 (z) (as in th"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "or gauge fixing for Q3,2 \u0338= Q3,1 : When Q3,2 (z) \u0338= Q3,1 (z) (as in the nonresonan"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "ing for Q3,2 \u0338= Q3,1 : When Q3,2 (z) \u0338= Q3,1 (z) (as in the nonresonant spectrum B"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "ectrum Bref ), weighting FW 3 and FB by Q3,2 and Q3,1 in the unbroken (W 3 , B) ba"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "ef ), weighting FW 3 and FB by Q3,2 and Q3,1 in the unbroken (W 3 , B) basis avoid"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "nant of (4.4) directly gives !  \u03be2 \u03beV z Q3,V zQ2,H + V \u03f5V Q3,V \u2212 \u03f5V z Q2,H \u2212 Q3,V "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "ctly gives !  \u03be2 \u03beV z Q3,V zQ2,H + V \u03f5V Q3,V \u2212 \u03f5V z Q2,H \u2212 Q3,V \u03f5V Q2,H + \u03b1V \u03b1V \u03b1V"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "  \u03be2 \u03beV z Q3,V zQ2,H + V \u03f5V Q3,V \u2212 \u03f5V z Q2,H \u2212 Q3,V \u03f5V Q2,H + \u03b1V \u03b1V \u03b1V \u0011 Q2,H Q3,V"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": " z Q3,V zQ2,H + V \u03f5V Q3,V \u2212 \u03f5V z Q2,H \u2212 Q3,V \u03f5V Q2,H + \u03b1V \u03b1V \u03b1V \u0011 Q2,H Q3,V \u0010 2 Q2"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "zQ2,H + V \u03f5V Q3,V \u2212 \u03f5V z Q2,H \u2212 Q3,V \u03f5V Q2,H + \u03b1V \u03b1V \u03b1V \u0011 Q2,H Q3,V \u0010 2 Q2,H Q3,V "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "\u2212 \u03f5V z Q2,H \u2212 Q3,V \u03f5V Q2,H + \u03b1V \u03b1V \u03b1V \u0011 Q2,H Q3,V \u0010 2 Q2,H Q3,V = z + \u03beV2 \u03f52V + 2\u03be"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "z Q2,H \u2212 Q3,V \u03f5V Q2,H + \u03b1V \u03b1V \u03b1V \u0011 Q2,H Q3,V \u0010 2 Q2,H Q3,V = z + \u03beV2 \u03f52V + 2\u03beV \u03f5V "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "Q3,V \u03f5V Q2,H + \u03b1V \u03b1V \u03b1V \u0011 Q2,H Q3,V \u0010 2 Q2,H Q3,V = z + \u03beV2 \u03f52V + 2\u03beV \u03f5V z = (z + "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "\u03f5V Q2,H + \u03b1V \u03b1V \u03b1V \u0011 Q2,H Q3,V \u0010 2 Q2,H Q3,V = z + \u03beV2 \u03f52V + 2\u03beV \u03f5V z = (z + \u03beV \u03f5V"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": ") is proportional to \u03beV2 \u03f5V \u03beV \u221a \u2212 \u03f5V z Q2,H \u2212 Q3,V \uf8f7 \uf8ec \u2212\u03beV \u03f5V Q2,H + \u03b1 Q3,V \u03b1 \uf8ec \uf8f7"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "oportional to \u03beV2 \u03f5V \u03beV \u221a \u2212 \u03f5V z Q2,H \u2212 Q3,V \uf8f7 \uf8ec \u2212\u03beV \u03f5V Q2,H + \u03b1 Q3,V \u03b1 \uf8ec \uf8f7 V V \u0012 "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "2 \u03f5V \u03beV \u221a \u2212 \u03f5V z Q2,H \u2212 Q3,V \uf8f7 \uf8ec \u2212\u03beV \u03f5V Q2,H + \u03b1 Q3,V \u03b1 \uf8ec \uf8f7 V V \u0012 \u0013 , \uf8ed \u221a \uf8f8 \u03beV \u03beV "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": " \u2212 \u03f5V z Q2,H \u2212 Q3,V \uf8f7 \uf8ec \u2212\u03beV \u03f5V Q2,H + \u03b1 Q3,V \u03b1 \uf8ec \uf8f7 V V \u0012 \u0013 , \uf8ed \u221a \uf8f8 \u03beV \u03beV \u03f5V Q3,V \u03f5"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "+ \u03b1 Q3,V \u03b1 \uf8ec \uf8f7 V V \u0012 \u0013 , \uf8ed \u221a \uf8f8 \u03beV \u03beV \u03f5V Q3,V \u03f5V Q2,H \u2212 Q3,V \u2212 \u03f5V z Q2,H \u2212 \u03b1V \u03b1V z="
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": " \u03b1 \uf8ec \uf8f7 V V \u0012 \u0013 , \uf8ed \u221a \uf8f8 \u03beV \u03beV \u03f5V Q3,V \u03f5V Q2,H \u2212 Q3,V \u2212 \u03f5V z Q2,H \u2212 \u03b1V \u03b1V z=\u2212\u03beV \u03f5V \uf8eb"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "V V \u0012 \u0013 , \uf8ed \u221a \uf8f8 \u03beV \u03beV \u03f5V Q3,V \u03f5V Q2,H \u2212 Q3,V \u2212 \u03f5V z Q2,H \u2212 \u03b1V \u03b1V z=\u2212\u03beV \u03f5V \uf8eb  \u0012  \u0013\uf8f6"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "\u221a \uf8f8 \u03beV \u03beV \u03f5V Q3,V \u03f5V Q2,H \u2212 Q3,V \u2212 \u03f5V z Q2,H \u2212 \u03b1V \u03b1V z=\u2212\u03beV \u03f5V \uf8eb  \u0012  \u0013\uf8f6  (4.8)  eve"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "try of which contains the common factor Q2,H (\u2212\u03beV \u03f5V ) \u2212 \u03b1\u03beVV Q3,V (\u2212\u03beV \u03f5V ). Sett"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "the common factor Q2,H (\u2212\u03beV \u03f5V ) \u2212 \u03b1\u03beVV Q3,V (\u2212\u03beV \u03f5V ). Setting this factor to zer"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "because \u03beV \u03f5V < min(rV,1 , rH,1 ), both Q3,V (\u2212\u03beV \u03f5V ) > 0 and Q2,H (\u2212\u03beV \u03f5V ) > 0,"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "1 , rH,1 ), both Q3,V (\u2212\u03beV \u03f5V ) > 0 and Q2,H (\u2212\u03beV \u03f5V ) > 0, ensuring \u03b1V (\u03beV ) > 0."
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "in.  5  Chiral Anomaly Cancellation and Q2 Endomorphism Factorization  A central c"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": " exact analytical answers. Theorem 5.1 (Q2 Endomorphism Factorization, Chiral Anom"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "ction (1.11) and admissible polynomials Q2,f (z) = (1 + z/rf,1 )(1 + z/rf,2 ) (0 <"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "cally as a composition DfHD  := i D \u0338 f Q2,f =  \u0010  \u2212D \u0338 f2 M\u22172  !  \u0011  \u0010  iD \u0338 f : "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "2  !  \u0011  \u0010  iD \u0338 f : \u0393(Sf ) \u2192 \u0393(S\u0304f ) \u25e6 Q2,f  \u2212D \u0338 f2 M\u22172  !  \u0011  : \u0393(Sf ) \u2192 \u0393(Sf )"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "liptic endomorphism of \u22121 \u22121 \u0393(Sf ) and Q2,f (z) = 1 + (rf,1 + rf,2 )z + (rf,1 rf,"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "2 )\u22121 z 2 \u2265 1 for all z \u2265 0, the factor Q2,f (\u2212 \u0338 Df2 /M\u22172 ) is strictly positive,"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "and transforms by unitary similarity Uf Q2,f Uf\u2020 under local gauge transformations"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "formations Uf \u2208 G. Consequently, detSf [Q2,f (\u2212 \u0338 Df2 /M\u22172 )] is strictly real, po"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "trum {\u03bbn \u2265 0}. Because rf,1 , rf,2 > 0, Q2,f (\u03bbn /M\u22172 ) = (1 + \u03bbn /(rf,1 M\u22172 ))(1 "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "x theorem and contributing Im ln detSf [Q2,f (\u2212 D \u0338 f2 /M\u22172 )] \u2261 0 in Fujikawa\u2019s J"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "particular, distinct flavor polynomials Q2,q = \u0338 Q2,\u2113 \u0338= Q2,\u03c7 preserve exact SU (3"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "r, distinct flavor polynomials Q2,q = \u0338 Q2,\u2113 \u0338= Q2,\u03c7 preserve exact SU (3)c \u00d7 SU ("
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "nct flavor polynomials Q2,q = \u0338 Q2,\u2113 \u0338= Q2,\u03c7 preserve exact SU (3)c \u00d7 SU (2)L \u00d7 U "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": " (e.g., 16F of Spin(10)) simply equates Q2,q = Q2,\u2113 above MGUT . (2) Direct ration"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": " 16F of Spin(10)) simply equates Q2,q = Q2,\u2113 above MGUT . (2) Direct rational summ"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "e 5 chiral (t, b) doublet operator with Q2,q (\u2212 D \u0338 2 /M\u22172 ), chiral projectors PL"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": ".04M\u2217 , sin \u03b8W = 0.23122, and the exact Q2 one-gauge 408 and two-gauge seagull ver"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "al bubble ip\u00b5 \u2206\u03a0W W \u03bd Z \u03bd \u00b5\u03bd \u00b5\u03bd \u2217 E and Q2 -seagull contributions do not vanish se"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": ", scalaron (1.8), and gauge (1.9)), and Q2 -dressed matter (1.10)\u2013(1.11) obeying Q"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "generate roots is strictly N \u2212 1 (1 for Q2 , 2 for Q3 , 3 for Q4 and Qs ). Proof. "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "ots is strictly N \u2212 1 (1 for Q2 , 2 for Q3 , 3 for Q4 and Qs ). Proof. By Vieta\u2019s "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "S, T ) shifts: For arbitrary admissible Q3,2 (z) \u0338= Q3,1 (z), \u0002 \u0003 HD 2 2 2 2 the h"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "s: For arbitrary admissible Q3,2 (z) \u0338= Q3,1 (z), \u0002 \u0003 HD 2 2 2 2 the higher-deriva"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "lf-energy corrections \u03a0W 3 W 3 (q ) = q Q3,2 (\u2212q /M\u2217 ) \u2212 1 and \u0002 \u0003 2 ) = q 2 Q (\u2212q"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "M\u2217 r .  \u0001  2 \u2032 4 2 6 4 Proof. (1) Since Q3,V (z) = 1 + Q\u20323,V (0)z + O(z 2 ), \u03a0HD V"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "+ Q\u20323,V (0)z + O(z 2 ), \u03a0HD V V (q ) = \u2212Q3,V (0)q /M\u2217 + O(q /M\u2217 ) 2 3 vanishes thr"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": " 2 2 W\u0302tree = \u2212 2W (\u03a0HD W 3 W 3 ) (0) = Q3,2 (0)mW /M\u2217 (and analogously for Y\u0302tree"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": " = 3 = 14 R at R = 12). Similarly, each Q2 Weyl 2 fermion contributes \u22122rW,j to C0"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "e fluctuation operator of an EOM-square Q3 gauge field (1.9) is \u2206T \u00b7(\u03a0T L2 \u03a0T )\u00b7\u2206T"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "ace S and Ricci-flat uniquely fixes B4 (Q3 gauge) =  \u0012  1 13 1 \u2212 , \u2212 , \u2212 5 180 8  "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": ".9)  . (C 2 ,E4 ,R2 )  (2) Combining NV Q3 gauge bosons, NW Q2 Weyl fermions (5 We"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": ")  (2) Combining NV Q3 gauge bosons, NW Q2 Weyl fermions (5 Weyl-equivalent copies"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": " 720 , 0) = ( 18 , \u2212 144 , 0)), NS real Q2 matter scalars (3 copies: ( 40 , \u2212 120 "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "dom). Combining Theorem 10.2 with exact Q2 Weyl fermion screening (1 + 2NF = 5\u00d7 st"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "creening (1 + 2NF = 5\u00d7 standard SM) and Q2 scalar screening (1 + NH = 3\u00d7 standard "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "ndard YM) 1 (Lee\u2013Wick / GOW) 2 3 (kanon Q3 ) 4 5  \u221222/3 \u221243/3 \u221249/3 \u221243/3 \u22127/3 >0 "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": " 2\u03c0 CA \u2212 ln(rG,1 rG,2 rG,3 ) + \u2206mag,NC (Q3,G ). G 4\u03c0  \u2206heavy (M\u2217 ) = \u2212 G  37  (10."
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": ",j \u2212 1) \u2212 2 j=1 4 j=1 rG,j rG,j  \"  MS (Q3,G ) Kmag  #  (confirmed against direct "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "urthermore, in timelike kinematics (s = Q2 > 0), cut-local projection Pfk keeps al"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "e one-loop UV-divergent operator in the Q2 Higgs sector is the W = 4 mass operator"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "ass Logarithmic Residue). \u2022 Hypotheses: Q2,H scalar multiplet (1.10) in representa"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "h quadratic Casimir C2 (RH ) coupled to Q3,G gauge fields (1.9), Q2 fermions, and "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "H ) coupled to Q3,G gauge fields (1.9), Q2 fermions, and Q4 gravity/scalaron in D "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "e all strictly UV-finite; moreover, the Q2 kinetic term H \u2020 (\u2212DJ2 )3 H vanishes id"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "2 X 2 j=1 rG,j = = g C (R ) + finite. H Q2 G 2 D 4 2 (2\u03c0) k 16\u03c0 \u03f5 G k=1 rH,k (10.3"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": " s Q3 (s) (s = p2E /M\u22172 , with Q3 (s) = Q3 k=1 (1 + s/rk ) in Euclidean convention"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "ero primitive L \u2265 2 divergences. Chiral Q2 endomorphism factorization and Yukawa s"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "Yang\u2013 YM Mills cut factorization (b00 = Q3 F3 ), covariant divided-difference vert"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "led nonresonance (Rolle/IVT thresholds, Q3,2 \u0338= Q3,1 mixing determinant, Vieta N \u2212"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "esonance (Rolle/IVT thresholds, Q3,2 \u0338= Q3,1 mixing determinant, Vieta N \u2212 1 bound"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": " simple-zero cut factorization bYM 00 = Q3 F3 , and the Exhaustive Three-Prescript"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "A2; dipole-free broken-EW R\u03be fixing for Q3,2 \u0338= Q3,1 ; covariant divided-differenc"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "le-free broken-EW R\u03be fixing for Q3,2 \u0338= Q3,1 ; covariant divided-difference vertic"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": " Scalaron (Qs , shifted) SU (3)c gluon (Q3,3 ) SU (2)L weak (Q3,2 ) U (1)Y hyperch"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "ed) SU (3)c gluon (Q3,3 ) SU (2)L weak (Q3,2 ) U (1)Y hypercharge (Q3,1 ) Higgs sc"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "U (2)L weak (Q3,2 ) U (1)Y hypercharge (Q3,1 ) Higgs scalar (Q2,H ) SM quarks (Q2,"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": " (1)Y hypercharge (Q3,1 ) Higgs scalar (Q2,H ) SM quarks (Q2,q ) SM leptons (Q2,\u2113 "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "(Q3,1 ) Higgs scalar (Q2,H ) SM quarks (Q2,q ) SM leptons (Q2,\u2113 ) Dark Majorana \u03c7 "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "r (Q2,H ) SM quarks (Q2,q ) SM leptons (Q2,\u2113 ) Dark Majorana \u03c7 (Q2,\u03c7 )  4 4 3 3 3 "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "q ) SM leptons (Q2,\u2113 ) Dark Majorana \u03c7 (Q2,\u03c7 )  4 4 3 3 3 2 2 2 2  Q\u2032 (0)  1530905"
+        }
+      ]
+    },
+    "paper2": {
+      "manuscript": "KANON_PAPER2_REV4",
+      "internal_jargon_hits": 0,
+      "hits": [],
+      "documented_math_symbol_false_positives_count": 17,
+      "documented_math_symbol_false_positives": [
+        {
+          "source": "rendered_pdf_text",
+          "category": "internal_version_code",
+          "match": "V4",
+          "context": "4 1 1 btr = 2 by = . atr = ay = , 16 8  V4 (\u03a645 ) =  (4)  For the G3221 = SU(3)c \u00d7"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "internal_version_code",
+          "match": "V4",
+          "context": "he ordinary classical quartic potential V4 (\u03a645 ), the tree-level pseudo-Goldstone"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "e fermions 3 \u00d7 1S Majorana DM 1\u03c7  Q4 Qs Q3 Q2 Q2 Q2 Q2 Q2 Q2  Rational Roots rk = "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "ermions 3 \u00d7 1S Majorana DM 1\u03c7  Q4 Qs Q3 Q2 Q2 Q2 Q2 Q2 Q2  Rational Roots rk = m2k"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "ions 3 \u00d7 1S Majorana DM 1\u03c7  Q4 Qs Q3 Q2 Q2 Q2 Q2 Q2 Q2  Rational Roots rk = m2k /M"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "s 3 \u00d7 1S Majorana DM 1\u03c7  Q4 Qs Q3 Q2 Q2 Q2 Q2 Q2 Q2  Rational Roots rk = m2k /M\u22172 "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": " \u00d7 1S Majorana DM 1\u03c7  Q4 Qs Q3 Q2 Q2 Q2 Q2 Q2 Q2  Rational Roots rk = m2k /M\u22172 11/"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "1S Majorana DM 1\u03c7  Q4 Qs Q3 Q2 Q2 Q2 Q2 Q2 Q2  Rational Roots rk = m2k /M\u22172 11/10,"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "Majorana DM 1\u03c7  Q4 Qs Q3 Q2 Q2 Q2 Q2 Q2 Q2  Rational Roots rk = m2k /M\u22172 11/10, 53"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "W10 positivity theorem: for \u03bb(z) = \u2212cy /Q2,F (z) > 0 with 9\u03bbv 2 < 4, 1024 \u03bb3 v 4 ("
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "l factorization; (iii) the broken-phase Q3 gauge, ghost, and scalar\u2013gauge portal s"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "10\u221211 ; (iv) the exact first-principles Q3 momentum-subtraction MOM(Q2 = M\u22172 )-to-"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q2",
+          "context": "-principles Q3 momentum-subtraction MOM(Q2 = M\u22172 )-to-MS(\u00b5 = M\u2217 ) finite conversio"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "uge portal, two-loop portal/Yukawa, and Q3 MOM \u2192 MS sectors. Closing the coupled r"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "producing four real physical and fakeon Q3 poles (ZXS = 1.8283, \u03balocal = 1.6492 > "
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "ilson Matching for Proton Decay  In the Q3 gauge propagator, the exact partial-fra"
+        },
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "ial truncation scalar\u2013gauge portal, and Q3 MOM \u2192 MS sectors in the exact (I4 , I6 "
+        }
+      ]
+    },
+    "paper3": {
+      "manuscript": "KANON_PAPER3_REV2",
+      "internal_jargon_hits": 0,
+      "hits": [],
+      "documented_math_symbol_false_positives_count": 1,
+      "documented_math_symbol_false_positives": [
+        {
+          "source": "rendered_pdf_text",
+          "category": "residual_Q_label_check",
+          "match": "Q3",
+          "context": "3 roots: Qferm = (3.7, 14.9), 2  U(1)D  Q3  = (2.9, 8.3, 19.7),  Q\u03a3 2 = (4.3, 16.3"
+        }
+      ]
+    }
+  }
+}

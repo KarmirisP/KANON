@@ -1,0 +1,396 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsfonts,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{geometry}
+\usepackage{hyperref}
+\usepackage{cite}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{longtable}
+\sloppy
+
+\geometry{margin=2.2cm}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black,
+  pdftitle={Spin(10) Unification in the KANON Quantum Gravity Framework: Radiative Symmetry Breaking and Cosmology},
+  pdfauthor={Panagiotis Karmiris}
+}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Mpl}{M_{\mathrm{Pl}}}
+\newcommand{\Mstar}{M_*}
+\newcommand{\MGUT}{M_{\mathrm{GUT}}}
+\newcommand{\MI}{M_I}
+\newcommand{\VBL}{V_{BL}}
+\newcommand{\Gsym}{G_{3221}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\slD}{\not\!\!D}
+\newcommand{\Hphys}{\mathcal{H}_{\mathrm{phys}}}
+
+\title{\textbf{$\mathrm{Spin}(10)$ Unification in the KANON Quantum Gravity Framework: Radiative Symmetry Breaking and Cosmology}}
+
+\author{Panagiotis Karmiris\thanks{Independent Researcher, Greece. E-mail: \texttt{unbinder@msn.com}}}
+\date{December 8, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Building on the perturbative higher-derivative quantum gravity--matter framework developed in Paper~I~\cite{Karmiris2026_Paper1}, we construct and analyze a $\mathrm{Spin}(10)$ grand unified realization with $23$ Besicovitch-independent rational higher-derivative poles at regulator scale $\Mstar = 4.815\times 10^{16}\,\mathrm{GeV}$. In a unified adjoint kinetic normalization ($Z_\Phi=2$), the classical tree-level pseudo-Goldstone obstruction is lifted radiatively by a manifestly positive chiral-fermion kinetic-metric integral. Combining the one-loop potential with gauge-reconciled two-loop sectors and exact momentum-to-$\overline{\mathrm{MS}}$ conversion yields a self-consistent matching-map fixed point $g_U(\Mstar)=0.500565$, strictly positive octet and triplet curvatures ($H_{\mathrm{oct}}=+0.002510\,\Mstar^2$, $H_{\mathrm{trip}}=+0.001046\,\Mstar^2$), and a locally admissible $\Gsym$ vacuum separated from competing symmetry rays by $\Delta V_{\min}=+2.893\times 10^{-5}\,\Mstar^4$. Single-scale higher-derivative Wilson matching with two-loop running gives $\tau_p(p\to e^+\pi^0)=(1.745\text{--}2.224)\times 10^{36}\,\mathrm{yr}$. Jordan-frame Starobinsky inflation with exact heat-kernel residues $(C_0,C_1)$, a $9\times 9$ seesaw ($\sum m_\nu=0.06167\,\mathrm{eV}$), resonant leptogenesis, and gravitational Majorana dark matter ($m_\chi=16.59\,\mathrm{PeV}$, $\Omega_{\mathrm{DM}}h^2=0.1190$) yield $\chi^2_{\mathrm{data}}=2973.59$ ($\Delta\chi^2=\Delta\mathrm{AIC}=+2.46$ relative to six-parameter $\Lambda$CDM at $k_{\mathrm{eff}}=6$) across seven cosmological datasets. This realization is explicitly conditional: a Cauchy-interlacing bound forces the color-triplet mass $M_T=2.396\times 10^{16}\,\mathrm{GeV}$ to remain a boundary-matched threshold parameter, nonthermal dark matter requires vanishing dimension-$5$ portals, and the perturbative hypotheses and nonperturbative open problems of Paper~I remain unresolved.
+\end{abstract}
+
+\tableofcontents
+\clearpage
+
+% ==============================================================================
+\section{Introduction and Scope}
+\label{sec:intro}
+% ==============================================================================
+
+In Paper~I~\cite{Karmiris2026_Paper1}, we formulated the benchmark-independent perturbative architecture of four-dimensional polynomial higher-derivative quantum gravity coupled to chiral gauge and matter fields (the KANON framework): weighted ultraviolet power counting with Depth-$1$ Zimmermann forest collapse, chiral Batalin--Vilkovisky (BV) closure, nonresonant Anselmi fakeon quantization~\cite{Anselmi2018_fakeons,AnselmiPiva2018_QG,Anselmi2021_diagrammar}, the unnormalized Yang--Mills cut factorization $b_{00}^{\mathrm{YM}}(s)=Q_3(s)F_3(s)$, covariant divided-difference vertices, full-block metric--scalaron triangular Schur factorization ($\det T=1$), and the two-sector renormalized action $S_{\mathrm{ren}}=S_{\mathrm{native,HD}}+S_{\mathrm{low}}(k)$.
+
+The purpose of the present paper is to embed a concrete, phenomenologically viable $\mathrm{Spin}(10)$ grand unified theory into this framework and evaluate its vacuum stability, gauge unification, proton decay, inflation, neutrino masses, baryogenesis, dark matter abundance, and precision cosmological observables within a single consistent microscopic prescription. We adopt a unified adjoint normalization ($Z_\Phi = 2$) at scale ratio $\kappa = 1.35$ ($\Mstar = 4.814815\times 10^{16}\,\mathrm{GeV}$) with $23$ rational higher-derivative poles specified directly in the microscopic action, ensuring that every effective-potential derivative, beta function, Wilson matching coefficient, and cosmological input derives from the same underlying spectrum and coupling conventions.
+
+We state the epistemic status of this construction explicitly from the outset: \emph{the $\mathrm{Spin}(10)$ realization presented here is a conditional matched perturbative model, not an unconditional microscopic or ultraviolet completion.} Section~\ref{sec:limitations} details all eight model-level and framework-level limitations, including the residual perturbative hypotheses (Hypotheses~\textbf{H1}--\textbf{H5}) and nonperturbative open problems (Open Problems~\textbf{O1}--\textbf{O2}) inherited from Paper~I. Parameters that are calibrated to empirical targets---specifically the inflaton mass $M_\phi$, the reheating coupling parameter, the resonant mass splitting $\delta_M$, the dark-matter mass $m_\chi$, the adjoint parameters $(b_y, m_0^2)$, and the boundary-matched color-triplet threshold $M_T$---are distinguished explicitly from derived predictions. Galactic-scale dark-matter phenomenology and self-interacting dark-sector extensions lie outside the scope of this work and are treated separately in Paper~III.
+
+\paragraph{Computational Methodology and Reproducibility.}
+Numerical evaluations, symbolic derivations, and cosmological likelihood fits (\textsc{Cobaya}~3.5.7~\cite{TorradoLewis2021_Cobaya} interfaced with \textsc{CLASS}~v3.2.3~\cite{Blas2011_CLASS}) are documented and archived in the public reproducibility release~\cite{Karmiris2026_KANON_v1}. During model exploration, numerical software development, and analysis workflow construction, the author utilized generative artificial intelligence tools (OpenAI ChatGPT and Google Gemini) under continuous human supervision; all AI-assisted calculations were subjected to deterministic recomputation, convergence checks, negative controls, and live likelihood evaluations, as summarized in the Acknowledgements.
+
+% ==============================================================================
+\section{Microscopic Action, Adjoint Normalization, and 23-Root Spectrum}
+\label{sec:action}
+% ==============================================================================
+
+\subsection{Metric Split and Unified Adjoint Kinetic Normalization}
+The microscopic action separates cleanly between the Einstein metric $g_E$, which carries the $Q_4$ spin-$2$ graviton and $Q_s$ Starobinsky scalaron~\cite{Starobinsky1980} at fixed regulator scale $\Mstar$, and the Jordan metric $g_J = y(\phi)\,g_E$, with $y(\phi) = \exp(-\sqrt{2/3}\,\phi/\Mpl)$ and $\Mpl = 2.43536\times 10^{18}\,\mathrm{GeV}$, which couples to all $\mathrm{Spin}(10)$ gauge, ghost, fermion, and scalar fields:
+\begin{equation}
+  S_{\mathrm{Spin}(10)} = S_{\mathrm{grav}+\phi}[g_E,\phi] + S_{\mathrm{mat}}\!\left[g_J(g_E,\phi);\,\mathcal{A}_{45},\,\Psi_{16},\,S_{1},\,\chi_{1},\,\Phi_{45},\,\Sigma_{16},\,H_{10}^{(1,2)}\right].
+  \label{eq:action_split}
+\end{equation}
+Setting the scale ratio to $\kappa = 1.35$ places the common higher-derivative regulator scale and the $B-L$ symmetry-breaking scale at
+\begin{equation}
+  \Mstar \;=\; \frac{6.5\times 10^{16}\,\mathrm{GeV}}{1.35} \;=\; 4.81481481\times 10^{16}\,\mathrm{GeV},
+  \qquad
+  \VBL \;=\; 5.13253566\times 10^{16}\,\mathrm{GeV}.
+\end{equation}
+
+To keep trace-basis and component-basis conventions unambiguous across the scalar potential, beta functions, and gauge-boson mass matrix, we fix a single $\mathrm{Spin}(10)$ adjoint kinetic normalization ($Z_\Phi = 2$) throughout the entire analysis:
+\begin{equation}
+  \begin{aligned}
+    \Phi_{45} &= \sum_{A=1}^{45} y_A\,T^A_{\mathrm{GUT}},
+    \qquad
+    \mathrm{Tr}_{10}\!\left(T^A_{\mathrm{GUT}} T^B_{\mathrm{GUT}}\right) = \delta^{AB},
+    \qquad
+    C_2(45) = 8, \\
+    \mathcal{L}_{\mathrm{kin}}^{45} &= \frac{1}{2}\,\mathrm{Tr}_{10}\!\left((D\Phi_{45})^2\right) = \frac{1}{2}\sum_{A=1}^{45}(D y_A)^2.
+  \end{aligned}
+  \label{eq:ZPhi2_norm}
+\end{equation}
+On the five-dimensional Cartan subalgebra ($y = \sqrt{2}\,x$, $I_2(y)=\sum_{i=1}^5 y_i^2$, $I_4(y)=\sum_{i=1}^5 y_i^4$), the exact trace identities are $\mathrm{Tr}_{10}(\Phi_{45}^2) = I_2(y) = 2 I_2(x)$ and $\mathrm{Tr}_{10}(\Phi_{45}^4) = \frac{1}{2}I_4(y) = 2 I_4(x)$. Consequently, the tree-level adjoint quartic potential obeys the exact mapping
+\begin{equation}
+  \begin{aligned}
+    V_4(\Phi_{45}) &= \frac{a_{\mathrm{tr}}}{4}\left(\mathrm{Tr}_{10}\Phi_{45}^2\right)^2 + \frac{b_{\mathrm{tr}}}{4}\,\mathrm{Tr}_{10}\!\left(\Phi_{45}^4\right)
+    = \frac{a_y}{4}\,I_2(y)^2 + \frac{b_y}{4}\,I_4(y), \\
+    a_{\mathrm{tr}} &= a_y = \frac{1}{16},
+    \qquad
+    b_{\mathrm{tr}} = 2\,b_y = \frac{1}{8}.
+  \end{aligned}
+  \label{eq:quartic_map}
+\end{equation}
+For the $\Gsym = \mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R\times\mathrm{U}(1)_{B-L}$ Cartan vacuum $Y_{\mathrm{vac}} = (v,v,v,0,0)$ with $R_0^2 = 3v^2 = (\VBL/\Mstar)^2 = 1.13633079$, the $D_5$ root gauge-boson curvature masses are $h_\alpha = \frac{g^2}{2}(\alpha\cdot y)^2$, giving $h_{XY} = \frac{1}{2}g^2 v^2$ for the $24_{XY}$ leptoquarks and $h_{XS} = 2 g^2 v^2$ for the $6_{XS}$ diquarks.
+
+\subsection{Nonresonant 23-Root Higher-Derivative Spectrum and Exact UV Residues}
+Each field sector is regulated by a higher-derivative polynomial $Q_n(z) = \prod_{k=1}^n (1 + z/r_k)$ whose rational roots $r_k = m_k^2/\Mstar^2$ are listed in Table~\ref{tab:roots}. All $23$ rational roots carry pairwise distinct squarefree integer kernels, satisfying Besicovitch bare nonresonance ($23/23$) as required by the fakeon quantization conditions of Paper~I~\cite{Karmiris2026_Paper1}.
+
+\begin{table}[t]
+\centering
+\caption{The $23$-root Besicovitch-independent rational higher-derivative spectrum of the reference $\mathrm{Spin}(10)$ realization at $\Mstar = 4.814815\times 10^{16}\,\mathrm{GeV}$.}
+\label{tab:roots}
+\small
+\begin{tabular}{@{}lcl@{}}
+\toprule
+Sector & Polynomial & Rational Roots $r_k = m_k^2/\Mstar^2$ \\
+\midrule
+Graviton (spin-2, $g_E$) & $Q_4$ & $11/10,\; 53/10,\; 229/10,\; 971/10$ \\
+Scalaron (spin-0, $g_E$) & $Q_s$ & $19/10,\; 107/10,\; 463/10,\; 1277/10$ \\
+Gauge $45_A$ ($\mathrm{Spin}(10)$) & $Q_3$ & $13/10,\; 59/10,\; 251/10$ \\
+Chiral fermions $3\times 16_F$ & $Q_2$ & $17/10,\; 73/10$ \\
+Adjoint scalar $45_H$ & $Q_2$ & $61/10,\; 139/10$ \\
+Spinor scalar $16_H$ & $Q_2$ & $29/10,\; 101/10$ \\
+Vector scalars $2\times 10_H$ & $Q_2$ & $31/10,\; 109/10$ \\
+Sterile fermions $3\times 1_S$ & $Q_2$ & $37/10,\; 127/10$ \\
+Majorana DM $1_\chi$ & $Q_2$ & $41/10,\; 137/10$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Evaluating the exact Seeley--DeWitt heat-kernel traces over the spectrum of Table~\ref{tab:roots} yields the exact rational ultraviolet residues that enter the Jordan-frame inflationary potential in Section~\ref{sec:inflation}:
+\begin{equation}
+  C_0 = \frac{17377547}{200} = 86887.735,
+  \qquad
+  C_1 = -\frac{29883}{40} = -747.075,
+  \qquad
+  b_{10}^{\mathrm{UV}} = +\frac{16}{3}.
+  \label{eq:exact_C0_C1}
+\end{equation}
+In the gauge sector, the unnormalized one-loop Yang--Mills massless-cut factor obeys the exact simple-zero identity $b_{00}^{\mathrm{YM}}(s) = Q_3(s)\,F_3(s)$ established in Paper~I. Local analytic continuation produces unphysical-sheet complex germ zeros that are projected out of the physical Hilbert space $\Hphys$ by Anselmi's non-analytic fakeon prescription; we do not claim that fakeon poles lie solely in the lower half-plane or carry positive-definite spectral weights across unprojected fakeon cuts.
+
+% ==============================================================================
+\section{Radiative \texorpdfstring{$\Gsym$}{G3221} Vacuum, Analytical \texorpdfstring{$W_{10}$}{W10} Positivity, and Effective Potential}
+\label{sec:vacuum}
+% ==============================================================================
+
+\subsection{Classical Tree Obstruction, Radiative Counting, and Exact \texorpdfstring{$W_{10}$}{W10} Margin Theorem}
+In the ordinary classical quartic potential $V_4(\Phi_{45})$, the tree-level pseudo-Goldstone curvatures satisfy the exact algebraic sum rule
+\begin{equation}
+  H_{\mathrm{oct}}^{(0)} + 2\,H_{\mathrm{trip}}^{(0)} \;=\; 2 v^2 b_y + 2(-v^2 b_y) \;\equiv\; 0,
+  \label{eq:tree_obstruction}
+\end{equation}
+forcing either the color octet $(8,1,1,0)$ or the weak triplets $(1,3,1,0)\oplus(1,1,3,0)$ to be tachyonic at tree level (while the degree-$5$ Pfaffian invariant vanishes identically on the $\Gsym$ orbit, yielding a tree-level no-go theorem). Treating the anisotropic quartic as a radiative coupling $b_y = \ell\,b_1$ ($b_0 = 0$) removes the tree-level tachyonic obstruction and guarantees exact $\mathcal{O}(\ell)$ Nielsen gauge-parameter independence on the stationary sphere $I_2(y) = R_0^2$.
+
+Stabilization is supplied by the dimension-$6$ chiral fermion kinetic-metric operator $\mathcal{L}_{W_{10}} = (c_{K2}/\Mstar^2)\overline{\Psi}_{16}\,i\slD\,\Phi_{45}^2\Psi_{16}$ (holding physical $\eta_K = -0.385$, $Z_q = 0.95722222$, and $Z_l = 0.615$ fixed, with uniform fixed-radius kinetic lower bound $Z_{F,\min} = 1 + \frac{5}{4}c_y R_0^2 = \frac{43}{120} = 0.358333 > 0$). The spinor sixth-moment identity $\sum_{w\in 16}(w\cdot y)^6 = \frac{15}{4}I_2^3 - \frac{15}{2}I_2 I_4 + 4 I_6$ produces a strictly positive angular invariant margin $48 v^4$ and yields the exact leading $W_{10}$ positivity theorem: for $\lambda(z) = -c_y/Q_{2,F}(z) > 0$ with $9\lambda v^2 < 4$,
+\begin{equation}
+  (A + 2 B)_{W_{10}}(z) \;=\; \frac{1024\,\lambda^3 v^4\,(9\lambda v^2 + 4)}{(\lambda v^2 - 4)^2\,(9\lambda v^2 - 4)^2} \;>\; 0,
+  \label{eq:W10_exact_margin}
+\end{equation}
+generating a strictly positive integrated invariant margin $S_{W_{10}} = A_{W_{10}} + 2 B_{W_{10}} > 0$ that stabilizes both pseudo-Goldstone multiplets simultaneously.
+
+\subsection{Noncommuting Fermion--Gauge Kernel, Ward Cancellation, and Unified Effective Functional}
+Beyond one loop, we retain all gauge-reconciled two-loop sectors in a common $\overline{\mathrm{MS}}(\mu=\Mstar)$ scheme: (i)~the exact $45$-generator $W_{10}$--$45_H$ sunset and analytical $W_{10}$ figure-eight diagrams; (ii)~the noncommuting fermion--gauge sector derived directly from the kinetic kernel $K(\Phi) = f(\slD) + \frac{1}{2}\{C(\Phi),\slD\}$ without assuming diagonal factorization; (iii)~the broken-phase $Q_3$ gauge, ghost, and scalar--gauge portal sectors, verifying four-order Ward infrared cancellation to $<10^{-11}$; (iv)~the exact first-principles $Q_3$ momentum-subtraction $\mathrm{MOM}(Q^2=\Mstar^2)$-to-$\overline{\mathrm{MS}}(\mu=\Mstar)$ finite conversion ($\delta c = -97/36 - 14.512 = -17.207$); and (v)~two-loop third-generation Yukawa and matched portal-scalar contributions.
+
+To ensure complete consistency between the analytical curvature budget and the five-dimensional vacuum search, we combine every retained sector into one unified effective potential functional $V_{\mathrm{eff}}(Y)$:
+\begin{equation}
+  \begin{aligned}
+    V_{\mathrm{eff}}(Y) \;=\; &V_{\mathrm{tree}}(Y;m_0^2,a_y,b_y) + V_{1\mathrm{L}}^{\mathrm{exact}}(Y) + V_{b_1,\mathrm{lin}}^{\mathrm{exact}}(Y) + V_{\mathrm{fig8}}^{\mathrm{exact}}(Y) \\
+    &+ V_{W_{10}\text{-}45_H\,\mathrm{sun}}(Y) + c_4^{\mathrm{rem}}\frac{I_4(Y)}{4} + c_6^{\mathrm{rem}}\frac{I_6(Y)}{6 R_0^2},
+  \end{aligned}
+  \label{eq:V_auth}
+\end{equation}
+where $(c_4^{\mathrm{rem}}, c_6^{\mathrm{rem}}) = (+8.71618\times 10^{-4}, -9.54983\times 10^{-4})$ is the unique $\mathrm{Spin}(10)$-invariant $(I_4,I_6)$ polynomial embedding the noncommuting fermion--gauge, broken-phase gauge/ghost, scalar--gauge portal, two-loop portal/Yukawa, and $Q_3$ $\mathrm{MOM}\to\overline{\mathrm{MS}}$ sectors. Closing the coupled renormalization-group matching loop (Section~\ref{sec:unif}) at equal canonical quartics $a_y(\Mstar)=b_y(\Mstar)=1/16$ converges to the self-consistent \emph{matching-map fixed point} (distinct from an ultraviolet RG fixed point):
+\begin{equation}
+  g_U(\Mstar) = 0.50056489 \quad \left(\frac{|\delta g|}{g} = 8.44\times 10^{-8}\right).
+\end{equation}
+Direct fourth-order geodesic differentiation of $V_{\mathrm{eff}}(Y)$ using the exact $n=64$ sunset integration reproduces the analytical Hessian budget to $4.12\times 10^{-8}$ and extracts both radial stationarity and static radial curvature from the same functional:
+\begin{align}
+  \frac{H_{\mathrm{oct}}}{\Mstar^2} &= +0.00250955 \;\; (\text{analytic } +0.00250959), &
+  \frac{H_{\mathrm{trip}}}{\Mstar^2} &= +0.00104582 \;\; (\text{analytic } +0.00104583), \nonumber \\
+  \frac{m_0^2}{\Mstar^2} &= -2.14828369 \;\; (\text{stat.\ res.\ } < 10^{-14}), &
+  h_{\mathrm{rad}} &= \frac{\partial^2 V_{\mathrm{eff}}}{\partial R^2}\bigg|_{R_0} = 0.337245.
+  \label{eq:V_auth_curv}
+\end{align}
+
+\subsection{Global 5D Vacuum Search, Local vs.\ Uniform Orbit Boundary, and Complex Radial Poles}
+Minimizing $V_{\mathrm{eff}}(Y)$ across $10{,}000$ fixed-radius Dirichlet orientations (retaining complex-gauge-root configurations in Euclidean determinants via $\operatorname{Re}\ln u = \frac{1}{2}\ln|u|^2$), $2{,}000$ variable-radius five-dimensional starting points, $24$ guarded L-BFGS-B optimizations, and all five maximal $\mathrm{Spin}(10)$ symmetry rays confirms $\Gsym$ as the lowest sampled minimum (Table~\ref{tab:five_rays}), with $\min_{\mathrm{10k}}\Delta V = +1.854\times 10^{-6}\,\Mstar^4$, 5D L-BFGS-B residual $-3.41\times 10^{-13}$, and minimum competing symmetry-ray barrier $\Delta V_{\min} = +2.893\times 10^{-5}\,\Mstar^4$ at $\mathrm{SU}(4)\times\mathrm{SU}(2)\times\mathrm{U}(1)$. Varying $(c_4^{\mathrm{rem}},c_6^{\mathrm{rem}})$ by $\pm 20\%$ as a conservative $O(I_8)$ truncation envelope keeps every competing ray strictly positive ($\Delta V_{\min}\in[+2.626,+3.160]\times 10^{-5}\,\Mstar^4$). By contrast, the locally curvature-balanced point $b_1 \simeq 0.0612$ develops a $-2.76\times 10^{-5}\,\Mstar^4$ dip along the $G_{422}$ ray under the exact $W_{10}$--$45_H$ sunset, motivating the equal-quartic selection $b_y = 1/16$.
+
+\begin{table}[t]
+\centering
+\caption{Five maximal symmetry-ray minima of the unified effective functional $V_{\mathrm{eff}}(Y)$ at $g_U(\Mstar)=0.50056489$ and $a_y=b_y=1/16$. All four competing rays remain strictly above $\Gsym$ across a $\pm 20\%$ $O(I_8)$ uncertainty band.}
+\label{tab:five_rays}
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Maximal Symmetry Ray & $r_{\min}/R_0$ & $\Delta V_{\mathrm{var}\text{-}R}/\Mstar^4$ & $\Delta V_{R_0}^{\mathrm{exact\,sun}}/\Mstar^4$ & Complex Gauge Roots? \\
+\midrule
+$\Gsym\;(1,1,1,0,0)$ & $1.00000$ & $0$ & $0$ & No (locally admissible) \\
+$\mathrm{SU}(4)\times\mathrm{SU}(2)\times\mathrm{U}(1)\;(1,1,1,1,0)$ & $0.99686$ & $+2.893\times 10^{-5}$ & $+3.461\times 10^{-5}$ & No \\
+$G_{422}\;(1,1,0,0,0)$ & $1.00298$ & $+6.111\times 10^{-5}$ & $+6.487\times 10^{-5}$ & Yes ($4.08^\circ$ cap) \\
+$\mathrm{SU}(5)\times\mathrm{U}(1)\;(1,1,1,1,1)$ & $0.99398$ & $+6.730\times 10^{-5}$ & $+7.557\times 10^{-5}$ & No \\
+$\mathrm{SO}(8)\times\mathrm{U}(1)\;(1,0,0,0,0)$ & $0.99382$ & $+1.135\times 10^{-3}$ & $+1.143\times 10^{-3}$ & No \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Local vacuum admissibility must be distinguished from uniform real-pole admissibility across the entire Cartan sphere. At the $\Gsym$ vacuum, $h_{\mathrm{heavy}} = \frac{2}{3}g_*^2 R_0^2 = 0.189817 < h_{\mathrm{crit}} = 0.283286$, producing four real physical and fakeon $Q_3$ poles ($Z_{XS} = 1.8283$, $\kappa_{\mathrm{local}} = 1.6492 > 1.35$). Over the full fixed-radius sphere, however, the maximum $h_{\max} = g_*^2 R_0^2 = 0.284725$ attained along the two-slot $G_{422}$ ray $y = \sqrt{R_0^2/2}(1,1,0,0,0)$ exceeds $h_{\mathrm{crit}}$ by $0.51\%$, corresponding to a uniform all-orientation real-pole ceiling $\kappa_{\mathrm{unif}} = 1.3466$ and a narrow $4.08^\circ$ complex-root cap around $G_{422}$. We therefore do not claim uniform all-orientation real poles, while noting that the off-vacuum complex-root region lies $+6.11\times 10^{-5}\,\Mstar^4$ above the locally admissible $\Gsym$ minimum.
+
+Evaluating the physical pole spectrum from $h_{\mathrm{rad}} = 0.337245$ yields real stable pseudo-Goldstone masses $M_{\mathrm{oct}} = 0.05019\,\Mstar$ ($2.413\times 10^{15}\,\mathrm{GeV}$) and $M_{\mathrm{trip}} = 0.03263\,\Mstar$ ($1.557\times 10^{15}\,\mathrm{GeV}$) with $\Gamma = 0$, together with Sheet-II complex radial resonances (with the $6_{XS}$ heavy gauge channel strictly closed, Ward residuals $\le 9.02\times 10^{-17}$, Cutkosky optical accuracy $9.60\times 10^{-12}$, and RG scale spread $0.050\%$ across $\mu\in[0.85,1.15]\Mstar$):
+\begin{align}
+  \text{Order 1 (one-loop bare):} &\quad M_{\mathrm{rad}} = 0.60020\,\Mstar, & \Gamma/M &= 0.0514, & |F| &= 1.42\times 10^{-15}, \nonumber \\
+  \text{Order 2 (1L vertex-dressed):} &\quad M_{\mathrm{rad}} = 0.61243\,\Mstar, & \Gamma/M &= 0.0979, & |F| &= 2.99\times 10^{-14}.
+\end{align}
+We emphasize that Order~2 represents a selected one-loop vertex-dressed and threshold-shifted truncation rather than a complete two-loop 1PI self-energy (Section~\ref{sec:limitations}).
+
+% ==============================================================================
+\section{Two-\texorpdfstring{$10_H$}{10H} Cauchy-Interlacing Bound, Renormalization Group, and Proton Decay}
+\label{sec:unif}
+% ==============================================================================
+
+\subsection{Full Two-\texorpdfstring{$10_H$}{10H} Dimopoulos--Wilczek Mass Matrix and Triplet Threshold}
+In the non-supersymmetric $\mathrm{Spin}(10)$ scalar sector $(45_H, 16_H, 2\times 10_H)$, the complete renormalizable quadratic potential for $(H_1,H_2)$ in the Cartan background $y=(v,v,v,0,0)$ is
+\begin{equation}
+  V_{10} = \sum_{a=1}^2\!\left[\mu_a^2 H_a^\dagger H_a + \lambda_{a}\mathrm{Tr}_{10}(\Phi_{45}^2)H_a^\dagger H_a + \kappa_{a} H_a^\dagger(-\Phi_{45}^2)H_a\right] + \left(M_{DT}\,H_1^T \Phi_{45} H_2 + \mathrm{h.c.}\right).
+\end{equation}
+On the electroweak bidoublet subspace ($y_4=y_5=0$), $M_{DT}$ vanishes identically and $\mathcal{M}_{EW}^2 = \mathrm{diag}(\tilde\mu_1^2 + 2\lambda_1 R_0^2, \tilde\mu_2^2 + 2\lambda_2 R_0^2)$. Because a one-bidoublet $\Gsym$ effective field theory forces a super-Planckian triplet mass $M_{T,1} = 6.85\times 10^{21}\,\mathrm{GeV}$, both bidoublets must remain light ($\mathcal{M}_{EW}^2 \approx 0$). On the color-triplet subspace ($y_1=y_2=y_3=v$), the Hermitian $(H_1,H_2^*)$ block reduces to
+\begin{equation}
+  \mathcal{M}_T^2 = \begin{pmatrix} \kappa_1 v^2 & \tilde m_{DT} v \\ \tilde m_{DT} v & \kappa_2 v^2 \end{pmatrix},
+  \qquad
+  \mathrm{Tr}\,\mathcal{M}_T^2 = (\kappa_1+\kappa_2)v^2,
+  \qquad
+  \det\mathcal{M}_T^2 = (\kappa_1\kappa_2 v^2 - \tilde m_{DT}^2)v^2 \le \kappa_1\kappa_2 v^4.
+  \label{eq:cauchy_10H}
+\end{equation}
+By Cauchy interlacing, neither $\mu_a^2$ nor the cubic Dimopoulos--Wilczek~\cite{DimopoulosWilczek1981} coupling $M_{DT}$ can raise $\sqrt{M_{T,+}M_{T,-}}$ from the frozen portal-only pole $M_T^{\mathrm{port}} = 9.325367\times 10^{15}\,\mathrm{GeV}$ ($h_T = 0.036931$ at $\lambda_{45,10}=0.015$, $\kappa_{45,10}=0.0075$) to the boundary-value unification scale $M_T^{\mathrm{BVP}} = 2.3964\times 10^{16}\,\mathrm{GeV}$ ($h_{\mathrm{req}} = 0.222593$, $\Delta h_T = +0.185663$) while keeping both electroweak bidoublets light at $\kappa_{45,10}=0.0075$. Holding the portal-only value $M_T = 9.3254\times 10^{15}\,\mathrm{GeV}$ yields a constrained $0.225\%$ ($\Delta\alpha^{-1} = 0.1005$; $0.230\%$ including heavy $16_H$ thresholds with $B-L$ weights $p_q=0.25$, $p_l=2.25$) one-loop unification spread. Conversely, raising $\kappa_{45,10}\to 0.5877$ gives $M_T^{\mathrm{micro}}\equiv M_T^{\mathrm{BVP}}$ directly but drives $H_{\mathrm{oct}}<0$ at $b_y=1/16$ (shifting the positive-curvature window to $b_y\in(0.07795,0.09656)$). Without performing an unrestricted parameter scan, we retain $M_T = 2.3964\times 10^{16}\,\mathrm{GeV}$ explicitly as a boundary-matched threshold parameter rather than a derived mass of $\kappa_{45,10}=0.0075$.
+
+\subsection{Two-Loop Beta System and Complete 23-Root Threshold Screening}
+On the two-derivative $\mathrm{Spin}(10)$ effective-field-theory interval $[\mu_G,\Mstar]$ (distinct from the native higher-derivative ultraviolet regime above $\Mstar$ where $b_{10}^{\mathrm{UV}}=+16/3$ and $W\ge 5$ dimensionful $\overline{\mathrm{MS}}$ beta functions vanish), exact Machacek--Vaughn algebra (verified on Standard Model $\mathrm{U}(1)_Y,\mathrm{SU}(2)_L,\mathrm{SU}(3)_c$) and direct real-trace evaluation of $h_{10}(y)=2\lambda_{10}I_2+\kappa_{10}(w\cdot y)^2$ and $h_{16}(y)=2\lambda_{16}I_2+\kappa_{16}(w\cdot y)^2$ yield:
+\begin{align}
+  16\pi^2\beta_{g_U} &= -\frac{68}{3}g_U^3 + \frac{g_U^3}{16\pi^2}\!\left[-\frac{1477}{6}g_U^2 - 20(y_1^2+y_2^2) - 2(2y_{S12}^2+y_{S3}^2)\right], \\
+  16\pi^2\Delta\beta_{a_y}^{\mathrm{port}} &= 320\lambda_{10}^2 + 64\lambda_{10}\kappa_{10} + 256\lambda_{16}^2 + 64\lambda_{16}\kappa_{16} + 12\kappa_{16}^2 = \frac{489}{2500} = 0.1956, \\
+  16\pi^2\Delta\beta_{b_y}^{\mathrm{port}} &= 16\kappa_{10}^2 - 8\kappa_{16}^2 = \frac{1}{10000} = 0.0001.
+\end{align}
+All six ultraviolet boundary couplings $(a_y,b_y,\lambda_{45,10},\lambda_{45,16},\kappa_{45,10},\kappa_{45,16})$ are enforced at $\mu=\Mstar$ to $1.39\times 10^{-17}$ via backward shooting to $\mu_G \equiv M_{XY}^{\mathrm{pole}} = 1.07519\times 10^{16}\,\mathrm{GeV}$, yielding $\MI = 8.49587\times 10^{10}\,\mathrm{GeV}$, $\alpha_U^{-1}(\mu_G) = 44.63874$ (residual $2.23\times 10^{-15}$), and strictly positive bounded-from-below margins across the Standard Model ($+0.01831$), $\Gsym$ ($+0.04740$), and $\mathrm{Spin}(10)$ ($+0.05464$) regimes.
+
+Across the complete $55$-state shifted threshold spectrum (incorporating all $23$ bare roots, shifted sterile $1_S$ and dark-matter $1_\chi$ poles, massless $\Gsym$/fermion/graviton states, and the inflaton scalaron), both pseudo-Goldstone masses remain separated from the $d(h)=\sqrt{u_{\mathrm{fk1}}}-\sqrt{u_{\mathrm{phys}}}-\sqrt{5.9}=0$ threshold coincidence ($d(H_{\mathrm{oct}})=-0.010190$, $d(H_{\mathrm{trip}})=+0.008106$) without tuning, and no near-threshold physical-external two-body Landau pinch candidates appear below $2.5\times 10^{-3}\,\Mstar$. Two-body mass-sum screening does not, however, constitute an all-order Landau theorem (Section~\ref{sec:limitations}).
+
+\subsection{Single-Scale Higher-Derivative Wilson Matching for Proton Decay}
+In the $Q_3$ gauge propagator, the exact partial-fraction identity $\sum_{j=0}^3 Z_j/u_j = 1/h$ holds to machine precision, with $u_{XY} > h_{XY}$ on the local small-pole branch ($M_{XY}^{\mathrm{pole}} = 1.07519\times 10^{16}\,\mathrm{GeV} > M_{XY}^{\mathrm{curv}} = 1.04886\times 10^{16}\,\mathrm{GeV}$). Evaluating both vertex and propagator at a single consistent matching scale $\mu_G = M_{XY}^{\mathrm{pole}}$ eliminates mixed-scale artifacts: the gauge coupling cancels identically in $C_{\mathrm{tree}}(\mu_G) = 3/\VBL(\mu_G)^2$, where Landau-gauge vacuum-expectation-value running gives $\VBL(\mu_G)/\VBL(\Mstar) = 0.94118$. Integrating the two-loop dimension-$6$ $QQQL$ Wilson operator renormalization-group equations along the $\mathrm{SM}\to\Gsym\to\mu_G$ trajectory together with two-loop QCD running $A_L = 1.2487$ yields $A_{R1} = 2.8844$, $A_{R2} = 2.9962$, and proton lifetime
+\begin{align}
+  \tau_p(p\to e^+\pi^0)\big|_{\text{same-scale } + \text{ Landau VEV run}} &= 1.7454\times 10^{36}\,\mathrm{yr} \;\; (72.7\times\text{ Super-K}), \nonumber \\
+  \tau_p(p\to e^+\pi^0)\big|_{\text{pole-matched } C_{\mathrm{phys}}} &= 1.7621\times 10^{36}\,\mathrm{yr} \;\; (73.4\times\text{ Super-K}), \nonumber \\
+  \tau_p(p\to e^+\pi^0)\big|_{\text{same-scale tree } \VBL(\Mstar)} &= 2.2243\times 10^{36}\,\mathrm{yr} \;\; (92.7\times\text{ Super-K}),
+\end{align}
+exceeding the Super-Kamiokande bound $2.4\times 10^{34}\,\mathrm{yr}$~\cite{SuperK2020_ProtonDecay} by nearly two orders of magnitude across all three matching prescriptions (omitting finite one-loop heavy-threshold box corrections at $\mu_G$; Section~\ref{sec:limitations}).
+
+% ==============================================================================
+\section{Jordan-Frame Inflation, Seesaw, Leptogenesis, Dark Matter, and Cosmology}
+\label{sec:inflation}
+% ==============================================================================
+
+\subsection{Jordan-Frame Starobinsky Inflation with Exact Heat-Kernel Residues}
+Under the native Jordan matter measure ($\mu_J = \Mstar = 4.814815\times 10^{16}\,\mathrm{GeV}$), dimensional regularization cancels the fixed-Einstein-scale $A\,y^2\ln y$ distortion identically. Substituting the exact heat-kernel residues $C_0 = 17377547/200$ and $C_1 = -29883/40$ ($c_{1,\mathrm{unit}} = C_1\Mstar^2/(16\pi^2\Mpl^2) = -0.001850$) into the Mukhanov--Sasaki and continuous-reheating equations yields
+\begin{equation}
+  N_* = 51.5512, \qquad
+  A_s = 2.09704\times 10^{-9}, \qquad
+  n_s = 0.969831, \qquad
+  r = 0.0048830,
+\end{equation}
+with $\pm 0.565\%$ maximum $A_s$ renormalization-scale variation across $\mu_J\in[\Mstar/2,2\Mstar]$, inflaton mass $M_\phi = 3.50135\times 10^{13}\,\mathrm{GeV}$ calibrated to $A_s$, and all heavy GUT modes strictly adiabatic at horizon exit ($M_{\mathrm{oct},E}/H_{\mathrm{inf}} = 15.98$, $M_{XY,E}/H_{\mathrm{inf}} = 71.24$, $H_{\mathrm{inf}}^2/(y_*\Mstar^2) = 9.83\times 10^{-6}$).
+
+\subsection{Weinberg--Hall \texorpdfstring{$v_R$}{vR}, \texorpdfstring{$9\times 9$}{9x9} Seesaw, CTP Leptogenesis, and Conditional PeV Dark Matter}
+One-loop Weinberg--Hall threshold matching~\cite{Weinberg1980_Thresholds,Hall1981_Thresholds,Bertolini2009_SO10} at $\MI = 8.49587\times 10^{10}\,\mathrm{GeV}$ fixes $v_R = \sqrt{2}\,e^{1/21}\MI/g_{2R}(\MI) = 2.25115\times 10^{11}\,\mathrm{GeV}$. Diagonalizing the $9\times 9$ sterile-mediated seesaw mass matrix at $100$-digit precision yields normal-ordered active neutrino masses $m_\nu = \{0.0025000,\, 0.0089694,\, 0.0502021\}\,\mathrm{eV}$ ($\sum m_\nu = 0.0616715\,\mathrm{eV}$, relative residual $7.74\times 10^{-16}$). Integrating the $3\times 3$ Schwinger--Keldysh closed-time-path / density-matrix transport equations~\cite{Dev2014_DMPT} on the continuous reheating background reproduces $\eta_B = +6.11996\times 10^{-10}$ ($\omega_b = 0.0223438$) at the calibrated resonant splitting $\delta_M = 0.0310277$ (satisfying all six physical negative controls, with density-matrix-to-Pilaftsis--Underwood ratio $2.0833$).
+
+For the $Z_2^\chi$-odd Majorana singlet $\chi$ at calibrated mass $m_\chi = 16.58884\,\mathrm{PeV} \ll T_{\mathrm{RH}} = 5.804\times 10^9\,\mathrm{GeV} \ll T_{\max} = 3.540\times 10^{11}\,\mathrm{GeV}$ (distinct from the reference mass $16.6359\,\mathrm{PeV}$ giving $\Omega_{\mathrm{DM}}h^2 = 0.1200$), coupled Boltzmann integration of gravitational and scalaron-decay production gives $\max(\Gamma_{\mathrm{scat}}/H) = 2.63\times 10^{-25}$, annihilation washout optical depth $4.69\times 10^{-39}$, and
+\begin{equation}
+  \Omega_{\mathrm{DM}} h^2 \;=\; 0.1189853 \quad (\text{direct scalaron decay } 0.118985,\; \text{thermal graviton } 5.5\times 10^{-16}).
+\end{equation}
+Because $Z_2^\chi$ forbids single-$\chi$ decay but does \emph{not} forbid dimension-$5$ pair-production portals $(c_H/\Mstar)|H|^2\bar\chi\chi$, $(c_{45}/\Mstar)\mathrm{Tr}(\Phi_{45}^2)\bar\chi\chi$, or $(c_{16}/\Mstar)|\chi_{16}|^2\bar\chi\chi$, this nonthermal relic abundance is explicitly conditional on vanishing Wilson coefficients $c_5(\Mstar)=0$ until radiative stability under the full higher-derivative operator renormalization group is established (Section~\ref{sec:limitations}).
+
+\subsection{Seven-Dataset Precision Cosmology (\texorpdfstring{$k_{\mathrm{eff}} = 6$}{keff = 6})}
+\label{sec:cosmo}
+The six derived and calibrated cosmological inputs $(\omega_b, \omega_{\mathrm{cdm}}, A_s, n_s, r, \sum m_\nu)$ are evaluated against seven observational likelihoods using \textsc{Cobaya}~3.5.7~\cite{TorradoLewis2021_Cobaya} and \textsc{CLASS}~v3.2.3~\cite{Blas2011_CLASS}: Planck~2018 TTTEEE and lensing~\cite{Planck2018_Params}, BICEP/Keck~2018~\cite{BICEPKeck2021}, DESI~DR2 BAO~\cite{DESI2025_DR2}, and Pantheon+~\cite{Brout2022_PantheonPlus}, with exact $N_{\mathrm{ncdm}}=3$ normal-ordered neutrino masses (internal parameter consistency $\le 4.38\times 10^{-7}$). The best-fit solution gives $H_0 = 67.834\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$, $\Omega_m = 0.3086$, $\sigma_8 = 0.8092$, $S_8 = 0.8207$, $r_s^{\mathrm{drag}} = 147.40\,\mathrm{Mpc}$, and $\chi^2_{\mathrm{data}} = 2973.5906$ (Table~\ref{tab:cosmo}). Under an effective parameter count $k_{\mathrm{eff}} = 6$ (accounting for the four calibrated microscopic parameters---$M_\phi$, the reheating coupling parameter, $m_\chi$, and $\delta_M$---plus the two directly varied cosmological parameters $H_0$ and $\tau_{\mathrm{reio}}$), $\Delta\mathrm{AIC} = \Delta\chi^2 = +2.4623$ relative to six-parameter $\Lambda$CDM.
+
+\begin{table}[t]
+\centering
+\caption{Seven-dataset \textsc{Cobaya}~3.5.7 + \textsc{CLASS}~v3.2.3 likelihood comparison between six-parameter $\Lambda$CDM and the reference $\mathrm{Spin}(10)$ realization.}
+\label{tab:cosmo}
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Likelihood Dataset & $\Lambda$CDM ($6$p) & $\mathrm{Spin}(10)$ Realization & $\Delta\chi^2$ ($\mathrm{Spin}(10) - \Lambda$CDM) \\
+\midrule
+Planck 2018 low-$\ell$ TT & $22.7758$ & $\mathbf{22.5309}$ & $-0.2449$ \\
+Planck 2018 low-$\ell$ EE & $396.1072$ & $\mathbf{396.0735}$ & $-0.0337$ \\
+Planck 2018 high-$\ell$ TTTEEE & $585.0967$ & $\mathbf{586.8643}$ & $+1.7677$ \\
+Planck 2018 lensing & $9.0818$ & $\mathbf{9.1253}$ & $+0.0434$ \\
+BICEP/Keck 2018 $B$-modes & $537.0608$ & $\mathbf{536.4083}$ & $-0.6524$ \\
+DESI DR2 BAO & $16.1029$ & $\mathbf{18.0325}$ & $+1.9296$ \\
+Pantheon+ SNe Ia & $1404.9031$ & $\mathbf{1404.5557}$ & $-0.3474$ \\
+\midrule
+\textbf{Total $\chi^2_{\mathrm{data}}$} & $\mathbf{2971.1282}$ & $\mathbf{2973.5906}$ & $\mathbf{+2.4623}$ \\
+\textbf{$\Delta\mathrm{AIC}$ ($k_{\mathrm{eff}}=6$)} & $0.0000$ & $\mathbf{+2.4623}$ & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==============================================================================
+\section{Discussion and Limitations}
+\label{sec:limitations}
+% ==============================================================================
+
+Because the present construction is a conditional perturbative benchmark rather than a completed ultraviolet theory, we summarize all eight model-specific and framework-level limitations explicitly in Table~\ref{tab:limitations}. These fall into three broad categories: microscopic threshold and running assumptions (items~1--2), perturbative truncation and analyticity bounds (items~3--6), and dark-matter portal stability together with the unresolved foundations inherited from Paper~I (items~7--8).
+
+\begin{table}[t]
+\centering
+\caption{Summary of the eight conditional assumptions and theoretical limitations governing the reference $\mathrm{Spin}(10)$ realization.}
+\label{tab:limitations}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}l p{12.9cm}@{}}
+\toprule
+\textbf{Scope Item} & \textbf{Physical Limitation and Conditional Assumption} \\
+\midrule
+1. Triplet threshold & At frozen $\kappa_{45,10}=0.0075$, the portal-only mass $M_T=9.3254\times 10^{15}\,\mathrm{GeV}$ produces a $0.225\%$ ($\Delta\alpha^{-1}=0.1005$) one-loop unification spread. By Cauchy interlacing~\eqref{eq:cauchy_10H}, neither $\mu_{10}^2$ nor cubic $M_{DT}$ lifts $M_T$ to $2.3964\times 10^{16}\,\mathrm{GeV}$ with two light electroweak bidoublets. Thus $M_T$ is retained explicitly as a boundary-matched threshold parameter rather than a derived mass of $\kappa_{45,10}=0.0075$. \\
+2. Transition running & The two-loop gauge+Yukawa ($-1477/6$) and portal ($0.1956, 0.0001$) beta system governs the two-derivative EFT on $[\mu_G,\Mstar]$; complete higher-derivative one- and two-loop scalar-quartic running across the transition $\mu\sim\Mstar$ has not been computed. \\
+3. Potential truncation & The unified functional $V_{\mathrm{eff}}(Y)$ embeds the noncommuting fermion--gauge, broken-phase gauge/ghost, scalar--gauge portal, and $Q_3$ $\mathrm{MOM}\to\overline{\mathrm{MS}}$ sectors in the exact $(I_4,I_6)$ basis (tested across a $\pm 20\%$ $O(I_8)$ envelope); point-by-point 5D evaluation away from $\Gsym$ is uncomputed, and sampled optimization is not an algebraic global minimum proof. \\
+4. Radial resonance & The Order~2 Sheet-II radial pole ($M_{\mathrm{rad}}=0.6124\,\Mstar$, $\Gamma/M=0.0979$) is a selected one-loop vertex-dressed and threshold-shifted truncation rather than a complete two-loop 1PI self-energy. \\
+5. Threshold screening & Complete $23$-root / $55$-state two-body mass-sum and three-point vertex screening identifies no near-threshold physical-external two-body pinches, but does not establish an all-order Landau pinch or curved-background unitarity theorem. \\
+6. Proton decay matching & Single-scale matching with Landau VEV running and two-loop Wilson RG ($\tau_p = 1.745\text{--}2.224\times 10^{36}\,\mathrm{yr}$) omits finite one-loop heavy-threshold box and vertex corrections at $\mu_G$. \\
+7. Dark-matter portals & Gravitational-only $\Omega_{\mathrm{DM}}h^2 = 0.118985$ (at calibrated $m_\chi=16.58884\,\mathrm{PeV}$) is conditional on vanishing $Z_2$-allowed dimension-$5$ pair-production portals $c_5(\Mstar)=0$; radiative stability under the full higher-derivative operator beta functions is unproved, and no complete thermalization or UV completion proof is claimed. \\
+8. Paper~I foundations & All unresolved obligations of Paper~I~\cite{Karmiris2026_Paper1} are inherited without modification: Hypotheses~\textbf{H2} (general curved-background horizontal metric symbol and BV measure) and \textbf{H3} (all-order $L\ge 3$ Lowenstein BPHZL massless IR subtraction, verified at $1$- and $2$-loop order) remain conditional; Hypotheses~\textbf{H1} ($L\ge 3$ spatial collinear-pinch regularity), \textbf{H4} (curved-background special-gauge transfer), and \textbf{H5} (collinear-infinity wavefront pushforward), together with Open Problems~\textbf{O1} (exhaustive essential BV cohomology quotient) and \textbf{O2} (nonperturbative continuum completion and reflection positivity), remain strictly open. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==============================================================================
+\section{Conclusions}
+\label{sec:conclusions}
+% ==============================================================================
+
+Within the explicitly stated conditional scope of Section~\ref{sec:limitations}, the reference $\mathrm{Spin}(10)$ realization demonstrates that the higher-derivative quantum gravity--matter framework of Paper~I accommodates a locally admissible radiative $\Gsym$ vacuum derived from a single unified effective functional $V_{\mathrm{eff}}(Y)$, reconciled two-loop gauge, Yukawa, and portal running, single-scale higher-derivative Wilson proton-decay matching ($\tau_p > 72\times$ Super-Kamiokande), Jordan-frame Starobinsky inflation tied directly to exact heat-kernel residues $(C_0,C_1)$, a $9\times 9$ seesaw and closed-time-path leptogenesis, conditional PeV Majorana dark matter, and a seven-dataset precision cosmological fit ($\chi^2 = 2973.5906$, $\Delta\mathrm{AIC} = +2.4623$ at $k_{\mathrm{eff}}=6$). Galactic-scale dark-matter phenomenology and self-interacting dark-sector realizations are examined in Paper~III.
+
+% ==============================================================================
+\section*{Data and Code Availability}
+\addcontentsline{toc}{section}{Data and Code Availability}
+% ==============================================================================
+
+The computational implementation, microscopic parameters, numerical outputs, and symbolic and numerical verification scripts for this $\mathrm{Spin}(10)$ realization are publicly available through the KANON research repository (\url{https://github.com/KarmirisP/KANON}).
+
+The reproducibility archive (\texttt{v1.0.0}) is permanently deposited on Zenodo at \url{https://doi.org/10.5281/zenodo.24968103}~\cite{Karmiris2026_KANON_v1} (concept DOI resolving to all versions: \url{https://doi.org/10.5281/zenodo.24968102}).
+
+The cosmological analysis uses previously published observational data from Planck~2018 PR3~\cite{Planck2018_Params}, BICEP/Keck~2018~\cite{BICEPKeck2021}, DESI~DR2 BAO~\cite{DESI2025_DR2}, and Pantheon+~\cite{Brout2022_PantheonPlus}. These datasets are available from their respective original providers and remain subject to their original access and licensing conditions.
+
+The reproducibility archive provides model inputs, numerical outputs, software dependency specifications, integrity manifests, and instructions for obtaining the external likelihood datasets and configuring \textsc{CLASS}~\cite{Blas2011_CLASS} and \textsc{Cobaya}~\cite{TorradoLewis2021_Cobaya}. It explicitly distinguishes historical archive results from independently recomputed calculations and documents outstanding reproducibility limitations.
+
+% ==============================================================================
+\section*{Funding}
+\addcontentsline{toc}{section}{Funding}
+% ==============================================================================
+
+This research received no external funding.
+
+% ==============================================================================
+\section*{Competing Interests}
+\addcontentsline{toc}{section}{Competing Interests}
+% ==============================================================================
+
+The author declares no competing financial or non-financial interests.
+
+% ==============================================================================
+\section*{Acknowledgements}
+\addcontentsline{toc}{section}{Acknowledgements}
+% ==============================================================================
+
+\subsection*{Declaration of Generative Artificial Intelligence Use}
+
+During the development of the KANON framework and the preparation of this manuscript, the author used generative artificial intelligence tools provided by OpenAI (ChatGPT and associated reasoning and coding models) and Google (Gemini and associated reasoning and coding models).
+
+These tools supported theoretical model development, exploration of candidate microscopic realizations, symbolic calculations, numerical algorithm design, scientific software development, computational debugging, parameter-matching procedures, cosmological analysis workflows, cross-validation of numerical results, and manuscript drafting and editing.
+
+AI-assisted computational results were subjected to mathematical consistency checks, numerical recomputation, convergence tests, source-code audits, negative controls, and documented reproducibility procedures. The manuscript distinguishes calculated results from calibrated model parameters, conditional conclusions, and unresolved theoretical obligations.
+
+The author directed the research, critically assessed the AI-assisted outputs, and accepts full responsibility for the scientific content, methodology, interpretation, originality, and integrity of the manuscript. Artificial intelligence systems are not listed as authors.
+
+\bibliographystyle{unsrt}
+\bibliography{references}
+
+\end{document}

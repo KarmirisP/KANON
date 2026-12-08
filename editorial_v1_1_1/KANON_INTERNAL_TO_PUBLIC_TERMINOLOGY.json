@@ -1,0 +1,33 @@
+{
+  "document": "KANON_INTERNAL_TO_PUBLIC_TERMINOLOGY",
+  "target_revisions": {
+    "Paper_I": "KANON_PAPER1_REV3",
+    "Paper_II": "KANON_PAPER2_REV4",
+    "Paper_III": "KANON_PAPER3_REV2"
+  },
+  "mappings": [
+    {"internal": "DAWN, ASUS, SUNSET, GRAVAUDIT, WORKER_RESULTS", "public": "Removed from manuscripts; preserved in KANON_TECHNICAL_REPRODUCIBILITY_SUPPLEMENT.md", "scope": "All three papers"},
+    {"internal": "Gate 01, Gate03A, Stage A", "public": "Removed; replaced by direct mathematical/physical descriptions and citation to Zenodo v1.0.0 archive (10.5281/zenodo.24968103)", "scope": "Papers I & II"},
+    {"internal": "U33D, B_{U33D}", "public": "Reference nonresonant spectrum, B_ref", "scope": "Paper I"},
+    {"internal": "RC8, RC8_MINIMAL_EXPB_Q2MAJ_V1", "public": "Resonant dyadic example (M_2 = 2 M_1)", "scope": "Paper I"},
+    {"internal": "U19F, U34, U39D, U40-U48, NR1, U45S, RC8_RENORMALIZED_REFERENCE_V1", "public": "Replaced by self-contained mathematical derivations; full archive SHA-256 registry relocated to KANON_TECHNICAL_REPRODUCIBILITY_SUPPLEMENT.md", "scope": "Paper I"},
+    {"internal": "MF-REC-01..05, MF-CORR-NR1-01", "public": "Self-contained derivations and explicit commuting vs. noncommuting determinant comparison (37/6 vs. 25/6 C_A)", "scope": "Paper I"},
+    {"internal": "AD1..AD5", "public": "Admissibility Conditions (A1)-(A5)", "scope": "Paper I"},
+    {"internal": "B1", "public": "Hypothesis H1 (Multi-vertex collinear pinch regularity at L >= 3)", "scope": "Papers I, II & III"},
+    {"internal": "B2-1, B2-2, B2-3, B2-4", "public": "Non-Einstein gauge/determinant verifications; unresolved B2-4 -> Hypothesis H2 (General curved-background BV measure and horizontal symbol)", "scope": "Papers I, II & III"},
+    {"internal": "Q1", "public": "Hypothesis H3 (All-order massless infrared subtraction)", "scope": "Papers I, II & III"},
+    {"internal": "Q2", "public": "Hypothesis H4 (Curved-background special-gauge transfer)", "scope": "Papers I, II & III"},
+    {"internal": "Q3", "public": "Hypothesis H5 (Collinear-infinity wavefront decay)", "scope": "Papers I, II & III"},
+    {"internal": "UVC4 (exhaustive essential BV quotient)", "public": "Open Problem O1 (Exhaustive essential BV cohomology quotient)", "scope": "Papers I, II & III"},
+    {"internal": "UVC6 (nonperturbative QG / OS reflection positivity)", "public": "Open Problem O2 (Nonperturbative continuum completion and reflection positivity)", "scope": "Papers I, II & III"},
+    {"internal": "KANON-ID1-S135-Z2-EQ, S135-Z2-EQ", "public": "Reference Spin(10) realization (defined by Z_Phi = 2, kappa = 1.35, M_* = 4.815e16 GeV and parameter table)", "scope": "Papers II & III"},
+    {"internal": "V3, V4, V4R, S135-Z2", "public": "Relocated to KANON_TECHNICAL_REPRODUCIBILITY_SUPPLEMENT.md (historical benchmark progression)", "scope": "Paper II"},
+    {"internal": "L1..L8", "public": "Discussion and Limitations section (all eight physical/theoretical limitations preserved in full detail)", "scope": "Papers II & III"},
+    {"internal": "KANON-CB80, CB75, CB80, CB90, CB100, CDM", "public": "Mixed dark-matter model parameterized by f_SIDM in {0.75, 0.80, 0.90}, pure CDM (f_SIDM = 0), and pure SIDM (f_SIDM = 1.00); fiducial f_SIDM = 0.80", "scope": "Paper III"},
+    {"internal": "CB80_circ, CB80_Gnedin04", "public": "Circular-orbit adiabatic contraction and Gnedin et al. (2004) modified adiabatic contraction", "scope": "Paper III"},
+    {"internal": "CB6, CB6A-CB6E, CB7", "public": "Descriptive calculation names (Z_10 discrete-symmetry model, continuous reheating Boltzmann system, two-component gravothermal fluid solver, dark-sector higher-derivative radiative-stability analysis); CB6C bug-correction history relocated to supplement", "scope": "Paper III"},
+    {"internal": "K14B, K15-K17", "public": "Static-isothermal Jeans comparison and dynamical gravothermal halo evolution; earlier K17 calibration subset", "scope": "Paper III"},
+    {"internal": "Class 1, Class 2, Class 3", "public": "Calibration sample, external validation sample, and independently blinded sample (no independently blinded samples claimed)", "scope": "Paper III"},
+    {"internal": "CONDITIONAL_EFT_WITH_MIXED_EMPIRICAL_RESULTS / PARTIAL_YUKAWA_SECTOR_IMPROVEMENT_WITH_UNRESOLVED_THRESHOLDS", "public": "Conventional scientific prose in Discussion and Conclusions; verbatim machine-readable verdict strings preserved in supplement", "scope": "Paper III"}
+  ]
+}

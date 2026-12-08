@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0.0",
+  "generated_date": "2026-12-08",
+  "purpose": "Machine-readable claim-to-evidence crosswalk linking public-facing theorems, numerical results, and limitations in Paper I REV3, Paper II REV4, and Paper III REV2 to immutable public Zenodo/GitHub releases and historical research authorities.",
+  "published_archives": {
+    "repository": "https://github.com/KarmirisP/KANON",
+    "concept_doi": "10.5281/zenodo.24968102",
+    "papers_1_and_2_v1_0_0_doi": "10.5281/zenodo.24968103",
+    "papers_1_to_3_v1_1_0_doi": "10.5281/zenodo.24972188",
+    "proposed_editorial_patch_release": "v1.1.1 (local unpushed prep pending author review)"
+  },
+  "paper1_rev3": {
+    "manuscript": "KANON_PAPER1_REV3",
+    "title": "A Superrenormalizable Quantum Gravity--Matter Framework with Nonresonant Purely Virtual Degrees of Freedom",
+    "preserved_master_baseline": {
+      "version": "KANON_PAPER1_REV2",
+      "sha256": "66d8b9a4d181a1445ab2a936c20a94e9c861ee2e2a37dfb7862117b51f709eb3"
+    },
+    "claims": [
+      {
+        "claim_id": "P1-C1",
+        "section": "Section 2 (Theorem 2.1)",
+        "public_statement": "Weighted UV superrenormalizability with non-uniform weights (0,0,1,2,5/2), d_e = 10 - W_{e,1} - W_{e,2}, Depth-1 Zimmermann forest collapse, anomaly non-renormalization, and W=4 vs W>=6 Higgs taxonomy",
+        "status": "proved_flat_space_perturbative",
+        "verification_authority": "v1.0.0 verify_kanon_foundations_all.py Block 1; historical U19F, U33D, U48A"
+      },
+      {
+        "claim_id": "P1-C2",
+        "section": "Section 3 (Theorem 3.1, Proposition 3.3, Appendix A)",
+        "public_statement": "Vandermonde alternating residues, N-fold superconvergence, coupled neutral mixing, Rolle/IVT thresholds, constructive Besicovitch nonresonance on B_ref (60-digit interval check across 80 poles and 12.59M thresholds)",
+        "status": "proved_plus_numerical_verification",
+        "verification_authority": "v1.0.0 verify_kanon_foundations_all.py Block 2; historical U33D, NR1"
+      },
+      {
+        "claim_id": "P1-C3",
+        "section": "Section 4 (Theorem 4.1) & Section 5 (Theorem 5.1)",
+        "public_statement": "Classical BV closure, dipole-free broken-phase R_xi fixing, Q2(-Dslash^2/M*^2) chiral endomorphism factorization, all-order Yukawa exclusion from H^1(s|d), 4D broken-phase chiral ST check (<=2.28e-11)",
+        "status": "proved_conditional_on_H4_in_curved_space",
+        "verification_authority": "v1.0.0 verify_kanon_foundations_all.py Blocks 2-3; historical U19F, U31D, U33D, U48A, NR1"
+      },
+      {
+        "claim_id": "P1-C4",
+        "section": "Section 6 (Theorems 6.1-6.2) & Section 7 (Lemmas 7.1-7.2, Theorem 7.3)",
+        "public_statement": "Spectral optical identities, exhaustive three-prescription obstruction at M2=2M1, relativistic kinematic exclusion & convex transversality, Hilbert interchange counterexample (+pi^2/2 vs -pi^2/2), four-step Cayley filter, isolation of Hypotheses H1 & H5",
+        "status": "proved_with_H1_H5_isolated",
+        "verification_authority": "v1.0.0 verify_kanon_foundations_all.py Block 4; historical Gate 01 Consolidated/Addendum, U39D, U44D, U45A, U45D; independent derivation for unrecovered U45S"
+      },
+      {
+        "claim_id": "P1-C5",
+        "section": "Section 8 (Theorems 8.1-8.2, Proposition 8.3)",
+        "public_statement": "Tree-level on-shell EOM-square universality, Vieta N-1 matching bound, zero tree oblique (S,T), C^6(R^3) static gravitational potential",
+        "status": "proved",
+        "verification_authority": "v1.0.0 recovered U34, historical U33D, independent symbolic verification"
+      },
+      {
+        "claim_id": "P1-C6",
+        "section": "Section 9 (Theorem 9.1) & Section 10 (Proposition 10.1, Theorem 10.2, Proposition 10.3)",
+        "public_statement": "Four-geometry pure-gravity counterterm (-919/120, +977/180, -107/36), coupled matter-scalaron counterterms and S^1 x S^3 compressed-Hodge resolution, exact general-N EOM-square YM beta b_YM(N)=(34+15N-6N^2)C_A/6 (N=3 -> 25/6 C_A, Delta b_comp=-(N-1)(N-2)C_A), gauge-independent W=4 Higgs residue",
+        "status": "proved_subject_to_H2_for_general_curved_BV",
+        "verification_authority": "v1.0.0 verify_kanon_foundations_all.py Blocks 5,6,8; recovered U40, U41, U42, U44G, U46G, U47"
+      },
+      {
+        "claim_id": "P1-C7",
+        "section": "Section 11 (Theorem 11.1) & Section 12 (Theorems 12.1-12.4)",
+        "public_statement": "Four-codimension parameter tangent obstruction, four renormalization architectures, simple-zero YM cut factorization b_00^YM = Q_3 F_3, covariant divided-difference vertices, off-shell BV orbit order bound (<= -6 < -4), full-block metric-scalaron triangular Schur factorization (det T = 1), two-sector renormalized action & conditional affine MS-bar flow, infinite phi^n tower (Open Problem O1)",
+        "status": "proved_with_H2_O1_isolated",
+        "verification_authority": "v1.0.0 verify_kanon_foundations_all.py Block 7; recovered U48; UVC1-UVC4B and H3B/V4R audits"
+      },
+      {
+        "claim_id": "P1-C8",
+        "section": "Section 13 (Lemma 13.1, Theorem 13.2, Table 13.1)",
+        "public_statement": "Conditional flat-space perturbative consistency theorem explicitly preserving Hypotheses H1-H5 and Open Problems O1-O2",
+        "status": "conditional_perturbative_theorem",
+        "verification_authority": "v1.0.0 proof-dependency ledger; UVC5/UVC6/Gate 01"
+      }
+    ]
+  },
+  "paper2_rev4": {
+    "manuscript": "KANON_PAPER2_REV4",
+    "title": "Spin(10) Unification in the KANON Quantum Gravity Framework: Radiative Symmetry Breaking and Cosmology",
+    "preserved_master_baseline": {
+      "version": "KANON_PAPER2_REV3",
+      "sha256": "5e7f6440deb0aff765661e4a7ad56677dddc83319ef929c9f8f827ca3a113621"
+    },
+    "claims": [
+      {
+        "claim_id": "P2-C1",
+        "section": "Section 2",
+        "public_statement": "Unified Z_Phi=2 adjoint normalization at kappa=1.35 (M*=4.814815e16 GeV, V_BL=5.132536e16 GeV), 23 Besicovitch-independent rational roots, exact residues C_0=17377547/200, C_1=-29883/40, b_10^UV=+16/3",
+        "status": "verified_microscopic_specification",
+        "verification_authority": "v1.0.0 Stage A source-unified master bundle (3f051566...) & verify_paper2_rev3.py"
+      },
+      {
+        "claim_id": "P2-C2",
+        "section": "Section 3",
+        "public_statement": "Exact W10 positivity margin (A+2B)_W10 > 0, unified functional V_eff(Y), matching-map fixed point g_U(M*)=0.50056489, positive H_oct=+0.00250955 M*^2 & H_trip=+0.00104582 M*^2, h_rad=0.337245, 5D global barrier +2.893e-5 M*^4, local kappa_local=1.6492 vs uniform kappa_unif=1.3466 (4.08 deg G422 cap), Sheet-II radial resonance (Gamma/M=0.0514 bare, 0.0979 1L vertex-dressed)",
+        "status": "verified_conditional_on_limitations_3_and_4",
+        "verification_authority": "v1.0.0 Stage A source-unified archive & portable reproduce/ suite"
+      },
+      {
+        "claim_id": "P2-C3",
+        "section": "Section 4",
+        "public_statement": "Two-10_H Cauchy-interlacing bound (M_T=2.3964e16 GeV retained explicitly as boundary-matched threshold vs portal-only 9.3254e15 GeV), two-loop Spin(10) betas (-1477/6, portal 0.1956, 0.0001), 55-state threshold screening, single-scale Wilson proton decay tau_p=(1.745-2.224)e36 yr (>72x Super-K)",
+        "status": "verified_conditional_on_limitations_1_2_5_6",
+        "verification_authority": "v1.0.0 Stage A source-unified archive"
+      },
+      {
+        "claim_id": "P2-C4",
+        "section": "Section 5",
+        "public_statement": "Jordan-frame Starobinsky inflation (N*=51.5512, A_s=2.09704e-9, n_s=0.969831, r=0.0048830), 100-digit 9x9 seesaw (sum m_nu=0.0616715 eV), CTP leptogenesis (eta_B=6.120e-10 at calibrated delta_M=0.0310277), conditional PeV Majorana DM (m_chi=16.58884 PeV, Omega_DM h^2=0.118985), live 7-dataset Cobaya 3.5.7 + CLASS v3.2.3 fit chi^2=2973.5906 (Delta AIC=+2.4623 at k_eff=6)",
+        "status": "verified_conditional_on_limitation_7_and_calibrated_inputs",
+        "verification_authority": "v1.0.0 live Cobaya/CLASS cosmological regression & Stage A authority"
+      }
+    ]
+  },
+  "paper3_rev2": {
+    "manuscript": "KANON_PAPER3_REV2",
+    "title": "Charge-Balanced Asymmetric Self-Interacting Dark Matter: Microscopic Realization, Cosmology and Galactic Dynamics",
+    "preserved_master_baseline": {
+      "version": "KANON_PAPER3_REV1",
+      "sha256": "ea87cd43889874d5f0dbf170bea6c773e5b2067926127335733c61c1e644840c"
+    },
+    "claims": [
+      {
+        "claim_id": "P3-C1",
+        "section": "Sections 2-4",
+        "public_statement": "Anomaly-free Spin(10)-singlet U(1)_D x Z_10 x Z_2^ex dark sector, exact left-Weyl optical-theorem self-energy Pi(p^2) with unitary-covariant H = lambda lambda^dag + 1/2 eta eta^dag, continuous reheating yielding eta_+=eta_-=5.835e-12, Omega_SIDM h^2=0.096, Omega_PeV h^2=0.024 (m_PeV=9.701 PeV), Delta N_eff=+0.004112, k_DAO=8685.1 h Mpc^-1",
+        "status": "calibrated_eft_verified",
+        "verification_authority": "v1.1.0 CB6A/CB6B/CB7 microscopic authorities & verify_paper3_rev1.py"
+      },
+      {
+        "claim_id": "P3-C2",
+        "section": "Section 5",
+        "public_statement": "Sector-dependent dark HD scale M_HD,D=(1-2)e14 GeV with disjoint Besicovitch roots (3.7,14.9) lowers one-loop Yukawa off-diagonal sensitivity from 13528.48 to 0.0558-0.223 while leaving gravitational (~283.4 M_1^2) and U(1)_X portal (<=5.52e-10) thresholds unresolved",
+        "status": "partial_yukawa_improvement_unresolved_thresholds",
+        "verification_authority": "v1.1.0 CB7_MINIMAL_RADIATIVE_STABILITY_REPAIR.json"
+      },
+      {
+        "claim_id": "P3-C3",
+        "section": "Sections 6-8",
+        "public_statement": "80-point Numerov partial-wave cross sections, two-component gravothermal solver (N=112, N=224 convergence <=8.53e-4), native CLASS v3.2.3 ETHOS (6/6 limit checks) and 7-dataset Cobaya 3.5.7 (Delta chi^2=-0.47 at Omega_DM h^2=0.118985; +7.69 under partial 3-parameter profiling at 0.120000 driven by +8.31 DESI DR2; +0.71 at p=0.80)",
+        "status": "verified_with_explicit_partial_profile_caveat",
+        "verification_authority": "v1.1.0 P4_NATIVE_MIXED_DM_COSMOLOGY.json & CB6D solver cache"
+      },
+      {
+        "claim_id": "P3-C4",
+        "section": "Sections 9-15",
+        "public_statement": "Zero-retuning evaluation across 215 systems (131 SPARC calibration, 17 disjoint LITTLE THINGS, 44 disjoint GHASP, 12 MW dSphs, 5+2 Newman+2013 clusters, 10 Newman+2015 groups) yielding mixed empirical outcomes: SPARC -1534.5 (Protocol B), LITTLE THINGS 70.6% improved (median -3.50) vs raw +81.0 (DDO 50, IC 1613 cusp tension), GHASP 42/44 converged -173.2 vs 2/44 Sa failures (+1033.7 unexcluded), groups/clusters compatible with upper bounds, inner MW dSphs underpredicted without tidal core collapse",
+        "status": "mixed_empirical_results_zero_blinded_claims",
+        "verification_authority": "v1.1.0 PAPER3_PREREGISTRATION.json (SHA-256 e1d9fdb9...) & object-level external validation tables"
+      }
+    ]
+  }
+}

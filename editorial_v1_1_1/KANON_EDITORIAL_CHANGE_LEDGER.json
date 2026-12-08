@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "generated_date": "2026-12-08",
+  "campaign": "KANON Academic Editorial and Referee-Readability Revision (Proposed Patch v1.1.1)",
+  "policy": "Strictly editorial pre-submission revision: zero new theoretical development, zero parameter re-optimization, zero empirical refitting, all scientific conclusions, mathematical equations, numerical values, caveats, negative findings, and AI disclosures preserved verbatim or under explicitly documented notation cleanups.",
+  "preserved_immutable_baselines": {
+    "paper1_rev2_sha256": "66d8b9a4d181a1445ab2a936c20a94e9c861ee2e2a37dfb7862117b51f709eb3",
+    "paper2_rev3_sha256": "5e7f6440deb0aff765661e4a7ad56677dddc83319ef929c9f8f827ca3a113621",
+    "paper3_rev1_sha256": "ea87cd43889874d5f0dbf170bea6c773e5b2067926127335733c61c1e644840c",
+    "github_v1_0_0_zenodo_doi": "10.5281/zenodo.24968103",
+    "github_v1_1_0_zenodo_doi": "10.5281/zenodo.24972188",
+    "zenodo_concept_doi": "10.5281/zenodo.24968102"
+  },
+  "paper1_changes": {
+    "from": "KANON_PAPER1_REV2",
+    "to": "KANON_PAPER1_REV3",
+    "title_change": "Removed '(Revision 2: Native Polarizations, Divided-Difference Vertices, Off-Shell Curved BV, and Two-Sector Renormalization)' subtitle; retained exact main title.",
+    "abstract_change": "Rewritten from ~450-word program-heavy abstract to concise ~195-word academic journal abstract using public terminology (Hypotheses H1-H5, Open Problems O1-O2).",
+    "structural_changes": [
+      "Removed administrative status-badge macros ([Proven], [Conditional], [Numerical Benchmark], [Open], [Pending Original Source Audit]) and expressed theorem scope/hypotheses in standard mathematical prose.",
+      "Replaced AD1-AD5 with Admissibility Conditions (A1)-(A5); replaced B1, B2-4, Q1, Q2, Q3 with Hypotheses H1-H5; replaced UVC4 essential quotient and UVC6 with Open Problems O1-O2.",
+      "Replaced internal archive identifiers (U19F..U48, NR1, MF-REC-01..05, MF-CORR-NR1-01, Gate 01, Gate03A, RC8*, UVC1-6, H3B/V4R, ASUS, DAWN, GRAVAUDIT, WORKER_RESULTS, Companion Blocks, SHA-256, PASS, .py/.json/.tar.gz) with standard physical descriptions.",
+      "Reframed Yang-Mills beta section directly around commuting (37/6) vs noncommuting (25/6) Landau-level Schur-complement calculation.",
+      "Renamed 'Explicit Novelty Audit Against Established Literature' to 'Comparison with Prior Literature'.",
+      "Relocated Appendix C (Archive Authentication & Provenance Registry, U45S / RC8_RENORMALIZED_REFERENCE_V1) to KANON_TECHNICAL_REPRODUCIBILITY_SUPPLEMENT.md while retaining physical Appendices A (reference spectrum B_ref) and B (Landau-level matrix algebra).",
+      "Removed raw 40-character Git commit hash from bibliography entry Karmiris2026_KANON_v1 while retaining exact Zenodo DOI 10.5281/zenodo.24968103 and Concept DOI 10.5281/zenodo.24968102."
+    ],
+    "documented_equation_notation_cleanups": [
+      {"from": "\\BU (\\mathcal{B}_{\\mathrm{U33D}})", "to": "\\Bref (\\mathcal{B}_{\\mathrm{ref}})", "mathematical_change": "none"},
+      {"from": "U_{\\mathrm{EXP\\text{-}B}}", "to": "U_{\\mathrm{def}}", "mathematical_change": "none"},
+      {"from": "C_0^{\\mathrm{grav,RC8}}, C_1^{\\mathrm{grav,RC8}}, C_0^{\\mathrm{RC8}}, C_1^{\\mathrm{RC8}}", "to": "C_0^{\\mathrm{grav,dyad}}, C_1^{\\mathrm{grav,dyad}}, C_0^{\\mathrm{dyad}}, C_1^{\\mathrm{dyad}}", "mathematical_change": "none"},
+      {"from": "A_{\\mathrm{total,curv}}^{\\mathrm{RC8}}, (c_C,c_E,c_{R^2})_{\\mathrm{mat+sc}}^{\\mathrm{RC8}}", "to": "A_{\\mathrm{total,curv}}^{\\mathrm{SM+\\chi}}, (c_C,c_E,c_{R^2})_{\\mathrm{mat+sc}}^{\\mathrm{SM+\\chi}}", "mathematical_change": "none"},
+      {"from": "b_{\\mathrm{YM}}^{\\mathrm{NR1}}(N)", "to": "b_{\\mathrm{YM}}^{\\mathrm{comm}}(N)", "mathematical_change": "none"},
+      {"from": "(b_1^{\\mathrm{UV}}, b_2^{\\mathrm{UV}}, b_3^{\\mathrm{UV}})_{\\mathrm{reconciled}}", "to": "(b_1^{\\mathrm{UV}}, b_2^{\\mathrm{UV}}, b_3^{\\mathrm{UV}})", "mathematical_change": "none"},
+      {"from": "\\Delta_1^{\\mathrm{NR1}}(M_*)", "to": "\\Delta_1^{\\mathrm{ref}}(M_*)", "mathematical_change": "none"}
+    ]
+  },
+  "paper2_changes": {
+    "from": "KANON_PAPER2_REV3",
+    "to": "KANON_PAPER2_REV4",
+    "title_change": "Changed to 'Spin(10) Unification in the KANON Quantum Gravity Framework: Radiative Symmetry Breaking and Cosmology' (removed KANON-ID1-S135-Z2-EQ prefix and Revision 3 subtitle).",
+    "abstract_change": "Rewritten from ~480-word archive-bound abstract to concise ~195-word academic journal abstract.",
+    "structural_changes": [
+      "Removed Stage A tarball name, SHA-256 hashes, archived_action.json, FINAL_VERDICT.json, verify_paper2_rev3.py, PASS, authoritative, honest, and internal code names KANON-ID1-S135-Z2-EQ / c_EXPB.",
+      "Converted 'Eight-Item Conditional Limitation Ledger (L1-L8)' into conventional 'Discussion and Limitations' preserving all eight physical/theoretical limitations and linking to Paper I Hypotheses H1-H5 and Open Problems O1-O2.",
+      "Relocated Appendix A (historical progression V3 -> V4 -> V4R -> S135-Z2 -> S135-Z2-EQ) to KANON_TECHNICAL_REPRODUCIBILITY_SUPPLEMENT.md.",
+      "Cleaned bibliography note in Karmiris2026_KANON_v1 (removed raw commit hash, retained Zenodo DOIs and GitHub URL)."
+    ],
+    "documented_equation_notation_cleanups": [
+      {"from": "S_{\\mathrm{S135\\text{-}Z2\\text{-}EQ}}", "to": "S_{\\mathrm{Spin}(10)}", "mathematical_change": "none"},
+      {"from": "V_{\\mathrm{eff}}^{\\mathrm{auth}}(Y), H_{\\mathrm{oct}}^{\\mathrm{auth}}, H_{\\mathrm{trip}}^{\\mathrm{auth}}, m_{0,\\mathrm{auth}}^2, h_{\\mathrm{rad}}^{\\mathrm{auth}}", "to": "V_{\\mathrm{eff}}(Y), H_{\\mathrm{oct}}, H_{\\mathrm{trip}}, m_0^2, h_{\\mathrm{rad}}", "mathematical_change": "none"}
+    ]
+  },
+  "paper3_changes": {
+    "from": "KANON_PAPER3_REV1",
+    "to": "KANON_PAPER3_REV2",
+    "title_change": "Changed to 'Charge-Balanced Asymmetric Self-Interacting Dark Matter: Microscopic Realization, Cosmology and Galactic Dynamics' (removed Revision 1 subtitle).",
+    "abstract_change": "Rewritten from ~560-word campaign-verdict abstract to concise ~210-word academic journal abstract.",
+    "structural_changes": [
+      "Replaced KANON-CB80 / CB75 / CB80 / CB90 / CB100 with physical interacting fractions f_SIDM = 0, 0.75, 0.80, 0.90, 1.00.",
+      "Presented the exact left-Weyl optical-theorem self-energy Pi(p^2) and covariant H = lambda lambda^dag + 1/2 eta eta^dag directly; relocated earlier CB6C factor-of-2 and conjugate-basis correction history to KANON_TECHNICAL_REPRODUCIBILITY_SUPPLEMENT.md.",
+      "Removed CB6/CB7/K14B/K15/K17/P1A-P5, PAPER3_PREREGISTRATION.json, SHA-256 e1d9fdb9..., .py/.json/.npz filenames, status==0/status=2, PASS counts, Class 1/2/3/NONE_CLAIMED labels, boxed CONDITIONAL_EFT_WITH_MIXED_EMPIRICAL_RESULTS verdict, PARTIAL_YUKAWA_SECTOR_IMPROVEMENT_WITH_UNRESOLVED_THRESHOLDS, and CB6-L*/CB7-L*/EMP-L*/COSMO-L* tags.",
+      "Replaced internal taxonomy with conventional astrophysics categories (Calibration Benchmark, External Validation on Disjoint Published Catalogs, and explicit statement that no independently blinded datasets are claimed) and a standard 'Discussion and Limitations' section.",
+      "Preserved all numerical results, negative findings (DDO 50, IC 1613, inner MW dSphs, Newman+2013 inner slopes, 2/44 & 4/44 GHASP solver failures, frozen vs matched cosmology under partial 3-parameter profiling, gravitational ~283 M_1^2 and portal 5.52e-10 thresholds), Funding, Competing Interests, Research Ethics, Data & Code Availability (Zenodo v1.0.0 & v1.1.0 DOIs), and OpenAI/Google AI disclosures."
+    ],
+    "documented_equation_notation_cleanups": [
+      {"from": "\\Pi_{\\mathrm{native}}(p^2)", "to": "\\Pi(p^2)", "mathematical_change": "none"}
+    ]
+  }
+}

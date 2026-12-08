@@ -1,0 +1,123 @@
+{
+  "generated_date": "2026-12-08",
+  "papers": {
+    "paper1": {
+      "old_version": "KANON_PAPER1_REV2",
+      "new_version": "KANON_PAPER1_REV3",
+      "old_display_equation_count": 122,
+      "new_display_equation_count": 122,
+      "equation_count_match": true,
+      "modified_equations_count": 7,
+      "modified_equations": [
+        {
+          "eq_index": 72,
+          "old": "C_0^{\\mathrm{grav,RC8}} \\;=\\; 3(1 + 16 + 256 + 4096) \\;=\\; 13107, \\qquad C_1^{\\mathrm{grav,RC8}} \\;=\\; 1 + 4 + 16 + 64 \\;=\\; 85,",
+          "new": "C_0^{\\mathrm{grav,dyad}} \\;=\\; 3(1 + 16 + 256 + 4096) \\;=\\; 13107, \\qquad C_1^{\\mathrm{grav,dyad}} \\;=\\; 1 + 4 + 16 + 64 \\;=\\; 85,"
+        },
+        {
+          "eq_index": 82,
+          "old": "C_0^{\\mathrm{RC8}} &= \\frac{3}{2}(12)(273) + \\frac{1}{2}(4)(17) - 2(46)(17) \\;=\\; 3384, \\\\ C_1^{\\mathrm{RC8}} &= -\\frac{1}{4}(12)(21) - \\fra",
+          "new": "C_0^{\\mathrm{dyad}} &= \\frac{3}{2}(12)(273) + \\frac{1}{2}(4)(17) - 2(46)(17) \\;=\\; 3384, \\\\ C_1^{\\mathrm{dyad}} &= -\\frac{1}{4}(12)(21) - \\f"
+        },
+        {
+          "eq_index": 86,
+          "old": "\\bigl(c_C,\\, c_E,\\, c_{R^2}\\bigr)_{\\mathrm{mat+sc}}^{\\mathrm{RC8}} \\;=\\; \\left(+\\frac{419}{120},\\; -\\frac{797}{180},\\; -\\frac{91}{72}\\right)",
+          "new": "\\bigl(c_C,\\, c_E,\\, c_{R^2}\\bigr)_{\\mathrm{mat+sc}}^{\\mathrm{SM+\\chi}} \\;=\\; \\left(+\\frac{419}{120},\\; -\\frac{797}{180},\\; -\\frac{91}{72}\\ri"
+        },
+        {
+          "eq_index": 87,
+          "old": "A_{\\mathrm{total,curv}}^{\\mathrm{RC8}} \\;=\\; -\\frac{25}{6} C^2 + E_4 - \\frac{305}{72} R^2, \\qquad c_C^{\\mathrm{tot}} + c_E^{\\mathrm{tot}} \\;",
+          "new": "A_{\\mathrm{total,curv}}^{\\mathrm{SM+\\chi}} \\;=\\; -\\frac{25}{6} C^2 + E_4 - \\frac{305}{72} R^2, \\qquad c_C^{\\mathrm{tot}} + c_E^{\\mathrm{tot}"
+        },
+        {
+          "eq_index": 101,
+          "old": "\\bigl(b_1^{\\mathrm{UV}},\\, b_2^{\\mathrm{UV}},\\, b_3^{\\mathrm{UV}}\\bigr)_{\\mathrm{reconciled}} \\;=\\; \\left(+\\frac{203}{10},\\; +\\frac{73}{6},\\",
+          "new": "\\bigl(b_1^{\\mathrm{UV}},\\, b_2^{\\mathrm{UV}},\\, b_3^{\\mathrm{UV}}\\bigr) \\;=\\; \\left(+\\frac{203}{10},\\; +\\frac{73}{6},\\; +\\frac{15}{2}\\right)"
+        },
+        {
+          "eq_index": 112,
+          "old": "P(x) P^{[2]}(x,y,z) - P^{[1]}(x,y) P^{[1]}(x,z) \\;=\\; \\frac{P(x)[P(y)-P(z)] - [P(x)-P(y)][P(x)-P(z)]}{(x-y)(x-z)} \\xrightarrow{z\\to y} -\\fra",
+          "new": "\\begin{aligned} P(x) P^{[2]}(x,y,z) - P^{[1]}(x,y) P^{[1]}(x,z) &\\;=\\; \\frac{P(x)[P(y)-P(z)] - [P(x)-P(y)][P(x)-P(z)]}{(x-y)(x-z)} \\\\ &\\;\\xr"
+        },
+        {
+          "eq_index": 114,
+          "old": "\\operatorname{ord}(J_j U) \\;\\le\\; 0, \\qquad \\operatorname{ord}\\!\\left(H_{HV} H_{VV}^{-1} H_{VH}\\right) - \\operatorname{ord}(H_{HH}) \\;\\le\\; ",
+          "new": "\\begin{aligned} \\operatorname{ord}(J_j U) &\\;\\le\\; 0, \\qquad \\operatorname{ord}\\!\\left(H_{HV} H_{VV}^{-1} H_{VH}\\right) - \\operatorname{ord}"
+        }
+      ],
+      "abstract_word_count": 191,
+      "abstract_within_target_150_230": true,
+      "required_anchors_total": 32,
+      "missing_anchors": [],
+      "pdf_title_line": "Title:           A Superrenormalizable Quantum Gravity\u2013Matter Framework with Nonresonant Purely Virtual Degrees of Freedom",
+      "pdf_pages_line": "Pages:           53"
+    },
+    "paper2": {
+      "old_version": "KANON_PAPER2_REV3",
+      "new_version": "KANON_PAPER2_REV4",
+      "old_display_equation_count": 17,
+      "new_display_equation_count": 17,
+      "equation_count_match": true,
+      "modified_equations_count": 6,
+      "modified_equations": [
+        {
+          "eq_index": 1,
+          "old": "S_{\\mathrm{S135\\text{-}Z2\\text{-}EQ}} = S_{\\mathrm{grav}+\\phi}[g_E,\\phi] + S_{\\mathrm{mat}}\\!\\left[g_J(g_E,\\phi);\\,\\mathcal{A}_{45},\\,\\Psi_{",
+          "new": "S_{\\mathrm{Spin}(10)} = S_{\\mathrm{grav}+\\phi}[g_E,\\phi] + S_{\\mathrm{mat}}\\!\\left[g_J(g_E,\\phi);\\,\\mathcal{A}_{45},\\,\\Psi_{16},\\,S_{1},\\,\\c"
+        },
+        {
+          "eq_index": 3,
+          "old": "\\Phi_{45} = \\sum_{A=1}^{45} y_A\\,T^A_{\\mathrm{GUT}}, \\qquad \\mathrm{Tr}_{10}\\!\\left(T^A_{\\mathrm{GUT}} T^B_{\\mathrm{GUT}}\\right) = \\delta^{A",
+          "new": "\\begin{aligned} \\Phi_{45} &= \\sum_{A=1}^{45} y_A\\,T^A_{\\mathrm{GUT}}, \\qquad \\mathrm{Tr}_{10}\\!\\left(T^A_{\\mathrm{GUT}} T^B_{\\mathrm{GUT}}\\r"
+        },
+        {
+          "eq_index": 4,
+          "old": "V_4(\\Phi_{45}) = \\frac{a_{\\mathrm{tr}}}{4}\\left(\\mathrm{Tr}_{10}\\Phi_{45}^2\\right)^2 + \\frac{b_{\\mathrm{tr}}}{4}\\,\\mathrm{Tr}_{10}\\!\\left(\\P",
+          "new": "\\begin{aligned} V_4(\\Phi_{45}) &= \\frac{a_{\\mathrm{tr}}}{4}\\left(\\mathrm{Tr}_{10}\\Phi_{45}^2\\right)^2 + \\frac{b_{\\mathrm{tr}}}{4}\\,\\mathrm{T"
+        },
+        {
+          "eq_index": 8,
+          "old": "V_{\\mathrm{eff}}^{\\mathrm{auth}}(Y) \\;=\\; V_{\\mathrm{tree}}(Y;m_0^2,a_y,b_y) + V_{1\\mathrm{L}}^{\\mathrm{exact}}(Y) + V_{b_1,\\mathrm{lin}}^{\\",
+          "new": "\\begin{aligned} V_{\\mathrm{eff}}(Y) \\;=\\; &V_{\\mathrm{tree}}(Y;m_0^2,a_y,b_y) + V_{1\\mathrm{L}}^{\\mathrm{exact}}(Y) + V_{b_1,\\mathrm{lin}}^{"
+        },
+        {
+          "eq_index": 10,
+          "old": "\\frac{H_{\\mathrm{oct}}^{\\mathrm{auth}}}{\\Mstar^2} &= +0.00250955 \\;\\; (\\text{analytic } +0.00250959), & \\frac{H_{\\mathrm{trip}}^{\\mathrm{aut",
+          "new": "\\frac{H_{\\mathrm{oct}}}{\\Mstar^2} &= +0.00250955 \\;\\; (\\text{analytic } +0.00250959), & \\frac{H_{\\mathrm{trip}}}{\\Mstar^2} &= +0.00104582 \\;"
+        },
+        {
+          "eq_index": 11,
+          "old": "\\text{Order 1 (one-loop bare):} &\\quad M_{\\mathrm{rad}} = 0.60020\\,\\Mstar, & \\Gamma/M &= 0.0514, & |F| &= 1.42\\times 10^{-15}, \\nonumber \\\\ ",
+          "new": "\\text{Order 1 (one-loop bare):} &\\quad M_{\\mathrm{rad}} = 0.60020\\,\\Mstar, & \\Gamma/M &= 0.0514, & |F| &= 1.42\\times 10^{-15}, \\nonumber \\\\ "
+        }
+      ],
+      "abstract_word_count": 213,
+      "abstract_within_target_150_230": true,
+      "required_anchors_total": 40,
+      "missing_anchors": [],
+      "pdf_title_line": "Title:           Spin(10) Unification in the KANON Quantum Gravity Framework: Radiative Symmetry Breaking and Cosmology",
+      "pdf_pages_line": "Pages:           12"
+    },
+    "paper3": {
+      "old_version": "KANON_PAPER3_REV1",
+      "new_version": "KANON_PAPER3_REV2",
+      "old_display_equation_count": 4,
+      "new_display_equation_count": 4,
+      "equation_count_match": true,
+      "modified_equations_count": 1,
+      "modified_equations": [
+        {
+          "eq_index": 2,
+          "old": "\\Pi_{\\mathrm{native}}(p^2) = -\\frac{\\MHD^2}{8\\pi^2}\\, B\\!\\left(-\\frac{p^2}{\\MHD^2} - i0^+\\right) H, \\qquad H \\equiv \\lambda\\lambda^\\dagger +",
+          "new": "\\Pi(p^2) = -\\frac{\\MHD^2}{8\\pi^2}\\, B\\!\\left(-\\frac{p^2}{\\MHD^2} - i0^+\\right) H, \\qquad H \\equiv \\lambda\\lambda^\\dagger + \\frac{1}{2}\\eta\\e"
+        }
+      ],
+      "abstract_word_count": 233,
+      "abstract_within_target_150_230": false,
+      "required_anchors_total": 42,
+      "missing_anchors": [],
+      "pdf_title_line": "Title:           Charge-Balanced Asymmetric Self-Interacting Dark Matter: Microscopic Realization, Cosmology and Galactic Dynamics",
+      "pdf_pages_line": "Pages:           17"
+    }
+  }
+}
