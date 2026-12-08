@@ -1,0 +1,150 @@
+{
+  "ledger_version": "1.0.0",
+  "release_scope": "KANON Paper I (Rev. 1) & Paper II (Rev. 2) Public Reproducibility Pre-Release (Papers I & II only; Paper III excluded)",
+  "epistemic_governance": {
+    "journal_acceptance_claimed": false,
+    "unconditional_uv_completion_claimed": false,
+    "paper2_benchmark_status": "CONDITIONAL_MATCHED_PERTURBATIVE_BENCHMARK"
+  },
+  "claims": [
+    {
+      "claim_id": "P1-C01",
+      "manuscript": "Paper I (Rev. 1)",
+      "section": "Sec. 2-3",
+      "statement": "Weighted UV power counting with field weights (W_g, W_phi, W_A, W_H, W_psi) = (0, 0, 1, 2, 5/2) yields d_e = 10 - W_{e,1} - W_{e,2}, Depth-1 Zimmermann forest collapse, exact Adler-Bardeen non-renormalization of H^1(s|d), and sharp Higgs taxonomy (H^dag H at W=4 log-divergent vs W in {6,7,8} UV-finite).",
+      "epistemic_status": "ESTABLISHED",
+      "reproduction_tier": "Tier 2",
+      "evidence_artifacts": [
+        "paper1/KANON_PAPER1_REV1/companion/verify_kanon_foundations_all.py",
+        "reproduce/02_recompute_paper1_symbolic.py"
+      ]
+    },
+    {
+      "claim_id": "P1-C02",
+      "manuscript": "Paper I (Rev. 1)",
+      "section": "Sec. 4-5",
+      "statement": "Vandermonde alternating residues, constructive Besicovitch nonresonance, chiral BV closure via Q_2(-slD^2/M_*^2) endomorphism factorization, and unnormalized YM cut factorization b_00^YM(s) = Q_3(s) F_3(s) with simple on-shell zeros (distinct from non-analytic fakeon projection).",
+      "epistemic_status": "ESTABLISHED",
+      "reproduction_tier": "Tier 2",
+      "evidence_artifacts": [
+        "paper1/KANON_PAPER1_REV1/companion/verify_kanon_foundations_all.py",
+        "reproduce/02_recompute_paper1_symbolic.py"
+      ]
+    },
+    {
+      "claim_id": "P1-C03",
+      "manuscript": "Paper I (Rev. 1)",
+      "section": "Sec. 5-7",
+      "statement": "Native divided-difference vertices (P^[1], P^[2], f^[1] + (C_i+C_j)/2), pointwise Schur cancellation, broken-R_xi ST/Nielsen cut cancellation, and general-N EOM-square YM beta b_YM^{EOM-sq}(N) = (34 + 15N - 6N^2)/6 * C_A (N=3 -> 25/6 C_A).",
+      "epistemic_status": "ESTABLISHED",
+      "reproduction_tier": "Tier 2",
+      "evidence_artifacts": [
+        "paper1/KANON_PAPER1_REV1/GAUGE_BETA_RECONCILIATION.md",
+        "reproduce/02_recompute_paper1_symbolic.py"
+      ]
+    },
+    {
+      "claim_id": "P1-C04",
+      "manuscript": "Paper I (Rev. 1)",
+      "section": "Sec. 8-9",
+      "statement": "Non-Einstein curved-space determinants (B2-1, B2-2), off-shell BV bound ord(J_j U) <= 0 (ord <= -6 < -4), exact full-block metric-scalaron triangular Schur factorization (det T = 1, formally retracting isolated-Schur claims), rank-5 scalaron RG tangent obstruction, two-sector renormalized action S_ren = S_{native,HD} + S_low(k), conditional affine MS-bar flow vs Wilsonian counterexample, and rank-14 infinite phi^n tower theta_n = 4 + 3n.",
+      "epistemic_status": "ESTABLISHED",
+      "reproduction_tier": "Tier 2",
+      "evidence_artifacts": [
+        "paper1/KANON_PAPER1_REV1/COUNTERTERM_INDEPENDENT_VERIFICATION.json",
+        "authorities/historical_authorities/paper1_foundations/KANON_U48_BV_NORMALIZATION_AND_TANGENT_OBSTRUCTION.tar.gz",
+        "reproduce/02_recompute_paper1_symbolic.py"
+      ]
+    },
+    {
+      "claim_id": "P1-O01",
+      "manuscript": "Paper I (Rev. 1)",
+      "section": "Sec. 10 / Residual Ledger",
+      "statement": "Verbatim Paper I open & conditional obligations: B2-4 (arbitrary-metric nonconstant-curvature non-Einstein horizontal metric-tensor Wodzicki symbol & curved-space BV path-integral measure, CONDITIONAL_OPEN), Q1 (all-order L>=3 Lowenstein BPHZL massless IR subtraction & -X_1 compatibility, CONDITIONAL_OPEN), B1 (coupled k>=2 multi-vertex positive-cone collinear spatial pinches at L>=3, OPEN), Q2 (explicit all-orders spatial special-gauge functional & curved -X_1 tabulation, OPEN), Q3 (uniform large-|k| decay estimates for non-compact collinear-infinity wavefront pushforward, OPEN), exhaustive UVC4 essential BV quotient (OPEN), and UVC6 nonperturbative QG / unprojected OS reflection positivity failure (OPEN).",
+      "epistemic_status": "OPEN",
+      "reproduction_tier": "Tier 1",
+      "evidence_artifacts": [
+        "paper1/KANON_PAPER1_REV1/RESIDUAL_HYPOTHESES_LEDGER.md",
+        "paper1/KANON_PAPER1_REV1/PROOF_DEPENDENCY_LEDGER.json"
+      ]
+    },
+    {
+      "claim_id": "P2-C01",
+      "manuscript": "Paper II (Rev. 2)",
+      "section": "Sec. 2",
+      "statement": "Unique Z_Phi = 2 common-action normalization (a_tr = a_y = 1/16, b_tr = 2 b_y = 1/8), M_* = 4.81481481e16 GeV, C_0 = 17377547/200, C_1 = -29883/40, and 23/23 pairwise Besicovitch-independent roots loaded from archived_action.json.",
+      "epistemic_status": "ESTABLISHED",
+      "reproduction_tier": "Tier 3",
+      "evidence_artifacts": [
+        "authorities/KANON_S135_EQ_SOURCE_UNIFIED_CLOSURE/results/KANON_S135_EQ_UNIFIED_SPECTRUM_AND_BETAS.json",
+        "reproduce/03_recompute_paper2_microscopic.py"
+      ]
+    },
+    {
+      "claim_id": "P2-C02",
+      "manuscript": "Paper II (Rev. 2)",
+      "section": "Sec. 3",
+      "statement": "Single authoritative effective functional V_eff^auth(Y) gives matching-map fixed point g_U(M_*) = 0.50056489 (distinct from UV RG fixed point, L2), positive distinct Hessians H_oct = +0.00250955 M_*^2 and H_trip = +0.00104582 M_*^2 (geodesic match <= 4.12e-8), h_rad^auth = 0.337245, 5D ray barrier min Delta V = +2.893e-5 M_*^4 (+-20% O(I_8) band [+2.626, +3.160]e-5, L3), Sheet-II radial resonance (Gamma/M = 0.0514 bare; 0.0979 selected 1-loop truncation, L4), and local G_3221 admissibility kappa_local = 1.6492 separated from off-vacuum 4.08 deg G_422 cap kappa_unif = 1.3466 (L5).",
+      "epistemic_status": "CONDITIONAL",
+      "reproduction_tier": "Tier 3",
+      "limitations": ["L2", "L3", "L4", "L5"],
+      "evidence_artifacts": [
+        "authorities/KANON_S135_EQ_SOURCE_UNIFIED_CLOSURE/results/KANON_S135_EQ_AUTHORITATIVE_FUNCTIONAL_AND_RG.json",
+        "authorities/KANON_S135_EQ_SOURCE_UNIFIED_CLOSURE/results/KANON_S135_EQ_UNIFIED_VACUUM_POLES_AND_THRESHOLDS.json",
+        "authorities/KANON_S135_EQ_SOURCE_UNIFIED_CLOSURE/authorities/KANON_S135_EQ_SOURCE_CONSISTENCY_AUDIT.zip"
+      ]
+    },
+    {
+      "claim_id": "P2-C03",
+      "manuscript": "Paper II (Rev. 2)",
+      "section": "Sec. 4",
+      "statement": "Two-10_H Dimopoulos-Wilczek Cauchy-interlacing bound proves frozen kappa_{45,10} = 0.0075 cannot generate BVP-matched triplet M_T = 2.3964e16 GeV without larger effective portal; M_T is retained explicitly as a threshold parameter (L1). Reconciled two-loop Spin(10) gauge+Yukawa+portal beta (-1477/6; portal shifts 0.1956 / 0.0001) and corrected 16_H B-L weights (0.25 vs 2.25).",
+      "epistemic_status": "CONDITIONAL",
+      "reproduction_tier": "Tier 3",
+      "limitations": ["L1"],
+      "evidence_artifacts": [
+        "authorities/KANON_S135_EQ_SOURCE_UNIFIED_CLOSURE/results/KANON_S135_EQ_UNIFIED_SPECTRUM_AND_BETAS.json",
+        "reproduce/03_recompute_paper2_microscopic.py"
+      ]
+    },
+    {
+      "claim_id": "P2-C04",
+      "manuscript": "Paper II (Rev. 2)",
+      "section": "Sec. 5",
+      "statement": "Single-scale mu_G = M_{XY}^pole = 1.07519e16 GeV higher-derivative Wilson proton-decay matching (sum Z_j/u_j = 1/h to < 1e-13, fresh 2-loop A_{R1} = 2.8844, A_{R2} = 2.9962) gives tau_p(p -> e+ pi0) = (1.745 - 2.224)e36 yr (72.7x - 92.7x Super-K; finite O(alpha_U) box/triangle thresholds omitted, L6).",
+      "epistemic_status": "CONDITIONAL",
+      "reproduction_tier": "Tier 3",
+      "limitations": ["L6"],
+      "evidence_artifacts": [
+        "authorities/KANON_S135_EQ_SOURCE_UNIFIED_CLOSURE/results/KANON_S135_EQ_CONSISTENT_WILSON_JORDAN_RELIC.json",
+        "reproduce/03_recompute_paper2_microscopic.py"
+      ]
+    },
+    {
+      "claim_id": "P2-C05",
+      "manuscript": "Paper II (Rev. 2)",
+      "section": "Sec. 6",
+      "statement": "Jordan-frame (M_*, C_0, C_1) inflation (|Delta A_s/A_s| <= 0.565%), 100-digit 9x9 seesaw (sum m_nu = 0.061671 eV), Schwinger-Keldysh CTP leptogenesis (eta_B = +6.120e-10 at target-informed delta_M = 0.031028), and conditional gravitational-only PeV Majorana DM (Omega_DM h^2 = 0.118985 at calibrated m_chi = 16.58884 PeV, conditional on vanishing dim-5 pair portals c_5(M_*) = 0, L7).",
+      "epistemic_status": "CONDITIONAL",
+      "reproduction_tier": "Tier 3",
+      "limitations": ["L7"],
+      "evidence_artifacts": [
+        "authorities/KANON_S135_EQ_SOURCE_UNIFIED_CLOSURE/results/KANON_S135_EQ_CONSISTENT_WILSON_JORDAN_RELIC.json",
+        "reproduce/03_recompute_paper2_microscopic.py"
+      ]
+    },
+    {
+      "claim_id": "P2-C06",
+      "manuscript": "Paper II (Rev. 2)",
+      "section": "Sec. 6.4",
+      "statement": "Live 7-dataset CLASS v3.2.3 + Cobaya v3.5.7 cosmological regression (Planck 2018 PR3 + BICEP/Keck 2018 + DESI DR2 BAO + Pantheon+) yields chi2_data = 2973.5906 (Delta chi2 = Delta AIC = +2.4623 vs LCDM_6p at honest k_eff = 6, H_0 = 67.834, S_8 = 0.8207).",
+      "epistemic_status": "CONDITIONAL",
+      "reproduction_tier": "Tier 4",
+      "limitations": ["L7", "L8"],
+      "evidence_artifacts": [
+        "authorities/KANON_S135_SAME_ACTION_ACCEPTANCE_REPAIR/results/KANON_S135_Z2_EQ_LIVE_7DATASET_COSMOLOGY.json",
+        "reproduce/04_reproduce_cosmology_likelihood.py"
+      ]
+    }
+  ]
+}

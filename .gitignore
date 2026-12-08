@@ -12,3 +12,4 @@ rclone.conf
 *.aux
 *.out
 *.synctex.gz
+reproduce/outputs/

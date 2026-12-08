@@ -1,0 +1,11 @@
+# Pinned Python dependencies for Tiers 1-3:
+#   Tier 1: Archive authentication & manuscript-to-JSON binding
+#   Tier 2: Paper I (Rev. 1) standalone symbolic & analytical recomputation
+#   Tier 3: Paper II (Rev. 2) KANON-ID1-S135-Z2-EQ microscopic numerical recomputation
+#
+# Tested on Python 3.12.3 (Linux x86_64)
+numpy==2.2.6
+scipy==1.16.2
+sympy==1.14.0
+mpmath==1.3.0
+PyYAML==6.0.2

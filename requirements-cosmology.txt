@@ -1,0 +1,10 @@
+# Pinned Python dependencies for Tier 4:
+#   Full 7-dataset live cosmological likelihood reproduction
+#   (Planck 2018 PR3 + BICEP/Keck 2018 + DESI DR2 BAO + Pantheon+)
+#
+# Requires external third-party datasets installed via cobaya-install
+# (see REPRODUCIBILITY.md; third-party likelihood data are NOT redistributed).
+-r requirements-core.txt
+cobaya==3.5.7
+classy==3.2.3
+matplotlib==3.9.1
