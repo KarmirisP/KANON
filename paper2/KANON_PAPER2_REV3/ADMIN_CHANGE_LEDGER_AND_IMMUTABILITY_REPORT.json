@@ -1,7 +1,7 @@
 {
   "manuscript": "KANON_PAPER2_REV3",
   "predecessor": "KANON_PAPER2_REV2",
-  "pdf_size_bytes": 671287,
+  "pdf_size_bytes": 671860,
   "display_equations_count_rev2": 17,
   "display_equations_count_rev3": 17,
   "display_equations_identical": true,
@@ -64,7 +64,7 @@
       ],
       "new_lines": [
         354,
-        382
+        396
       ],
       "category": "availability_acknowledgements_ai_disclosure_and_rev_label"
     },
@@ -75,8 +75,8 @@
         375
       ],
       "new_lines": [
-        406,
-        406
+        420,
+        420
       ],
       "category": "availability_acknowledgements_ai_disclosure_and_rev_label"
     }

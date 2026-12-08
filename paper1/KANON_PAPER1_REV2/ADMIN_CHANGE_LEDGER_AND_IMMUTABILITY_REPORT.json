@@ -1,7 +1,7 @@
 {
   "manuscript": "KANON_PAPER1_REV2",
   "predecessor": "KANON_PAPER1_REV1",
-  "pdf_size_bytes": 1137182,
+  "pdf_size_bytes": 1137764,
   "display_equations_count_rev1": 122,
   "display_equations_count_rev2": 122,
   "display_equations_identical": true,
@@ -208,7 +208,7 @@
       ],
       "new_lines": [
         1961,
-        1985
+        1999
       ],
       "category": "ai_assisted_methodology_and_v1_archive_citation"
     }
@@ -232,5 +232,5 @@
     "C7_IOP_AI_disclosure_present_and_zero_Paper3_content": true,
     "C8_all_historical_master_archives_untouched": true
   },
-  "elapsed_s": 0.043
+  "elapsed_s": 0.053
 }
