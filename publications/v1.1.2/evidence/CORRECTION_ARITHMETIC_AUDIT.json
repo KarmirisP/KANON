@@ -1,0 +1,126 @@
+{
+  "source_blobs": {
+    "Paper I REV4": "a7d3e31e9a66d42b818ccde3c3ac34cf06ae2c06",
+    "Paper II REV5": "6fe837df82f016011337caabf5846a714df7c855"
+  },
+  "squarefree_kernels": [
+    110,
+    530,
+    2290,
+    9710,
+    190,
+    1070,
+    4630,
+    12770,
+    130,
+    590,
+    2510,
+    170,
+    730,
+    610,
+    1390,
+    290,
+    1010,
+    310,
+    1090,
+    370,
+    1270,
+    410,
+    1370
+  ],
+  "sectors": [
+    {
+      "sector": "gauge",
+      "multiplicity": 45,
+      "roots": [
+        "13/10",
+        "59/10",
+        "251/10"
+      ],
+      "C0": "1799577/40",
+      "C1": "-2907/8"
+    },
+    {
+      "sector": "chiral Weyl",
+      "multiplicity": 48,
+      "roots": [
+        "17/10",
+        "73/10"
+      ],
+      "C0": "-134832/25",
+      "C1": "-144"
+    },
+    {
+      "sector": "adjoint real",
+      "multiplicity": 45,
+      "roots": [
+        "61/10",
+        "139/10"
+      ],
+      "C0": "103689/20",
+      "C1": "-150"
+    },
+    {
+      "sector": "spinor real components",
+      "multiplicity": 32,
+      "roots": [
+        "29/10",
+        "101/10"
+      ],
+      "C0": "44168/25",
+      "C1": "-208/3"
+    },
+    {
+      "sector": "vector real components",
+      "multiplicity": 40,
+      "roots": [
+        "31/10",
+        "109/10"
+      ],
+      "C0": "12842/5",
+      "C1": "-280/3"
+    },
+    {
+      "sector": "sterile Weyl",
+      "multiplicity": 3,
+      "roots": [
+        "37/10",
+        "127/10"
+      ],
+      "C0": "-26247/25",
+      "C1": "-82/5"
+    },
+    {
+      "sector": "Majorana Weyl",
+      "multiplicity": 1,
+      "roots": [
+        "41/10",
+        "137/10"
+      ],
+      "C0": "-409",
+      "C1": "-89/15"
+    }
+  ],
+  "C0_matter_exact": "9531367/200",
+  "C1_matter_exact": "-6739/8",
+  "C0_total_historical": "17377547/200",
+  "C1_total_historical": "-29883/40",
+  "c1unit_old_consistent_Mpl": -0.0018491720244763292,
+  "c1unit_corrected_consistent_Mpl": -0.0020850601132660677,
+  "Mpl_GeV": 2.43536e+18,
+  "Mstar_GeV": 4.814814814814814e+16,
+  "central_delta1_before_after": [
+    0,
+    0
+  ],
+  "scale_band_linear_response_percent": 0.6370737543084697,
+  "nonlinear_scale_band_reintegrated": true,
+  "central_cosmology_new_run": false,
+  "central_cosmology_proven_unchanged_in_archived_prescription": "u4 source: central delta_1=0 independent of C0 and C1; C1 only appears in two noncentral calls; C0 logged. No new full likelihood run.",
+  "O1_O2_resolved": false,
+  "central_primordial_reheating_replay": true,
+  "scale_band_replay_max_percent": 0.6373143023086031,
+  "legacy_bound_pass": false,
+  "central_max_relative_error": 5.516847383702425e-12,
+  "precision_band_abs_diff": 1.5442666589926546e-10
+}

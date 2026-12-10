@@ -61,3 +61,11 @@ python paper3/reproduce/verify_paper3_portable.py
 - **Paper III limitations:** **CB6-L1**–**L10**, **CB7-L1**–**L3**, **EMP-L1**–**L6**, and **COSMO-L1**–**L2** (verdict: `CONDITIONAL_EFT_WITH_MIXED_EMPIRICAL_RESULTS`).
 - **Funding:** This research received no external funding.
 - **Competing Interests:** The author declares no competing financial or non-financial interests.
+
+## Corrected Paper I and II publication release (v1.1.2)
+
+- [Paper I REV5](paper1/KANON_PAPER1_REV5/)
+- [Paper II REV6](paper2/KANON_PAPER2_REV6/)
+- [Correction and nonlinear replay evidence](publications/v1.1.2/)
+
+The historical v1.1.1 tag is preserved. Paper III is unchanged in this release. The previous 0.6% scalar-amplitude scale-band diagnostic is not satisfied after the residue correction; see the replay ledger. No new full cosmological likelihood is claimed.
