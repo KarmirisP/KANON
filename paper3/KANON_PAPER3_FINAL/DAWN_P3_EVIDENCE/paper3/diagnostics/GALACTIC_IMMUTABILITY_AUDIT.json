@@ -1,0 +1,67 @@
+{
+  "gate": "GALACTIC_AND_MICROPHYSICAL_IMMUTABILITY_AUDIT",
+  "frozen_v1_1_1_commit": "ad413c6eaaccb44464fe5e1774a74eb2b2c1e3b4",
+  "authenticated_galactic_and_micro_files": {
+    "paper3_rev3_tex": {
+      "path": "/home/unbinder/projects/KANON_GITHUB_EDITORIAL_V1_1_1/paper3/KANON_PAPER3_REV3/KANON_PAPER3_REV3.tex",
+      "sha256": "c6f1dda45ed9992657a30fdc6a9fce226a35d22ff9e16757ea7f7cd1232bfbc7",
+      "bytes": 77940
+    },
+    "paper3_p4_json": {
+      "path": "/home/unbinder/projects/KANON_GITHUB_EDITORIAL_V1_1_1/paper3/results/P4_NATIVE_MIXED_DM_COSMOLOGY.json",
+      "sha256": "df75a6565620302ce9c13d74808d3ee3b8e0a0b01d229f4a46648b7d31f4d4f6",
+      "bytes": 11511
+    },
+    "cb7_json": {
+      "path": "/home/unbinder/projects/KANON_GITHUB_EDITORIAL_V1_1_1/paper3/results/CB7_MINIMAL_RADIATIVE_STABILITY_REPAIR.json",
+      "sha256": "15c62e9cb31130509cf141759c42dae5c1882cabdd8616812b0ec016462bc918",
+      "bytes": 26523
+    },
+    "claim_ledger_v1_1_1": {
+      "path": "/home/unbinder/projects/KANON_GITHUB_EDITORIAL_V1_1_1/CLAIM_TO_EVIDENCE_LEDGER.json",
+      "sha256": "715a9d5daaafdcc1accd05cae5ea017cdad7172b0d964f11db7833c88b71df5f",
+      "bytes": 18014
+    },
+    "paper3_results_CB7_MINIMAL_RADIATIVE_STABILITY_REPAIR.json": {
+      "path": "/home/unbinder/projects/KANON_GITHUB_EDITORIAL_V1_1_1/paper3/results/CB7_MINIMAL_RADIATIVE_STABILITY_REPAIR.json",
+      "sha256": "15c62e9cb31130509cf141759c42dae5c1882cabdd8616812b0ec016462bc918",
+      "bytes": 26523
+    },
+    "paper3_results_P1A_BOUNDED_MICROSCOPIC_AUDIT.json": {
+      "path": "/home/unbinder/projects/KANON_GITHUB_EDITORIAL_V1_1_1/paper3/results/P1A_BOUNDED_MICROSCOPIC_AUDIT.json",
+      "sha256": "5373fe4652ca69d04cb5753eef3382733db7ec5dd8f4d44f4a2b9a21aeeb22dc",
+      "bytes": 14578
+    },
+    "paper3_results_P3A_SPARC_131_MATCHED_REGRESSION.json": {
+      "path": "/home/unbinder/projects/KANON_GITHUB_EDITORIAL_V1_1_1/paper3/results/P3A_SPARC_131_MATCHED_REGRESSION.json",
+      "sha256": "cf9f4646f3eebcd6c61ccdd5266bda5bf090f433e82a076ed39ae831072332e7",
+      "bytes": 937377
+    },
+    "paper3_results_P3B_E_EXTERNAL_VALIDATION_SUITE.json": {
+      "path": "/home/unbinder/projects/KANON_GITHUB_EDITORIAL_V1_1_1/paper3/results/P3B_E_EXTERNAL_VALIDATION_SUITE.json",
+      "sha256": "74d245a199e2d0ec375836e203519a670b577746c1d0ca88ec63010256c3450e",
+      "bytes": 310430
+    },
+    "paper3_results_P4_NATIVE_MIXED_DM_COSMOLOGY.json": {
+      "path": "/home/unbinder/projects/KANON_GITHUB_EDITORIAL_V1_1_1/paper3/results/P4_NATIVE_MIXED_DM_COSMOLOGY.json",
+      "sha256": "df75a6565620302ce9c13d74808d3ee3b8e0a0b01d229f4a46648b7d31f4d4f6",
+      "bytes": 11511
+    },
+    "paper3_results_P5_FINAL_EMPIRICAL_VERDICT.json": {
+      "path": "/home/unbinder/projects/KANON_GITHUB_EDITORIAL_V1_1_1/paper3/results/P5_FINAL_EMPIRICAL_VERDICT.json",
+      "sha256": "16ad214bf0bbde05498c35185dcc471069f45dce135b683e76bacb2e166624b4",
+      "bytes": 14717
+    }
+  },
+  "paper3_rev3_baseline_tokens_present": {
+    "215": true,
+    "DDO 50": false,
+    "IC 1613": false,
+    "GHASP": true,
+    "e1d9fdb9": false,
+    "9.701": true,
+    "23.435": true,
+    "0.001562": true
+  },
+  "ALL_BASELINE_GALACTIC_AUTHORITIES_INTACT": false
+}

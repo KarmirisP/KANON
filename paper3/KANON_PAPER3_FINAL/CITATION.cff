@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the Paper III manuscript and the corresponding version-specific archive DOI."
+title: "KANON Paper III: Charge-Balanced Asymmetric Self-Interacting Dark Matter"
+authors:
+  - family-names: Karmiris
+    given-names: Panagiotis
+    affiliation: Independent Researcher, Greece
+version: "paper3-final-20261212"
+date-released: "2026-12-12"
+repository-code: "https://github.com/KarmirisP/KANON"
+keywords:
+  - self-interacting dark matter
+  - asymmetric dark matter
+  - mixed dark matter
+  - cosmology
+  - galactic dynamics

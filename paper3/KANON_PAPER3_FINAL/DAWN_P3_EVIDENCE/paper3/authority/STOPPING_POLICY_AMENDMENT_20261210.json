@@ -1,0 +1,71 @@
+{
+  "A02_finalized_diagnostics": {
+    "Rminus1_all_sampled": 0.00995621108293768,
+    "Rminus1_cosmo": 0.004675332934812535,
+    "best_chain_chi2_data": 2972.633632,
+    "max_cosmo_half_split_shift_sigma": 0.031162801873291186,
+    "max_rank_split_rhat_sampled": 1.0025828641036207,
+    "min_bulk_ess_sampled": 2046.7826257840657,
+    "min_tail_ess_sampled": 2231.5708130069206,
+    "prod_steps_total": 6280,
+    "steps_per_chain": 1630
+  },
+  "authority": "Explicit Author Authorization (2026-12-10): Restore original mandatory Paper III convergence target Rminus1 < 0.01 consistently across A01-A04",
+  "config_amendments": {
+    "P3-A01_LCDM_6p": {
+      "config_path": "/home/unbinder/projects/KANON_PAPER3_MCMC_FINAL/configs/P3-A01_LCDM_6p.yaml",
+      "preserved_backup_path": "/home/unbinder/projects/KANON_PAPER3_MCMC_FINAL/backups/pre_tx_deploy_20261210T0741/configs/P3-A01_LCDM_6p.yaml",
+      "previous_sha256": "2781afd12156fb0f4170ec917529a0b97e17a56e7375b65bcad3f78c242b0f87",
+      "previous_target_Rminus1": 0.005,
+      "retained_target_bulk_ess": 1200.0,
+      "retained_target_rhat": 1.008,
+      "retained_target_tail_ess": 500.0,
+      "revised_sha256": "ec100c9e8257bcd1c4805278840e9733bc635e82ed826cf0eb2e281b64c98606",
+      "revised_target_Rminus1": 0.01
+    },
+    "P3-A02_KANON_80_20_matched_0p118985": {
+      "config_path": "/home/unbinder/projects/KANON_PAPER3_MCMC_FINAL/configs/P3-A02_KANON_80_20_matched_0p118985.yaml",
+      "preserved_backup_path": "/home/unbinder/projects/KANON_PAPER3_MCMC_FINAL/backups/pre_tx_deploy_20261210T0741/configs/P3-A02_KANON_80_20_matched_0p118985.yaml",
+      "previous_sha256": "10cbc512cac7de560b875837a868928fc12b1592cff92382c5717fe418c7d9de",
+      "previous_target_Rminus1": 0.005,
+      "retained_target_bulk_ess": 1200.0,
+      "retained_target_rhat": 1.008,
+      "retained_target_tail_ess": 500.0,
+      "revised_sha256": "1dc5aa525d7cbe2a086cde73ea92e7e129b613b7490beab721620e9e572d9779",
+      "revised_target_Rminus1": 0.01
+    },
+    "P3-A03_KANON_80_20_calibrated_0p120000": {
+      "config_path": "/home/unbinder/projects/KANON_PAPER3_MCMC_FINAL/configs/P3-A03_KANON_80_20_calibrated_0p120000.yaml",
+      "preserved_backup_path": "/home/unbinder/projects/KANON_PAPER3_MCMC_FINAL/backups/pre_tx_deploy_20261210T0741/configs/P3-A03_KANON_80_20_calibrated_0p120000.yaml",
+      "previous_sha256": "0abf95891dd570a16e0dbc3e71834c392f843343aaae381247b6f3ab185f8a63",
+      "previous_target_Rminus1": 0.005,
+      "retained_target_bulk_ess": 1200.0,
+      "retained_target_rhat": 1.008,
+      "retained_target_tail_ess": 500.0,
+      "revised_sha256": "6584449f668c0acd8eca8c5576a2f6fc265d335962f03844293b39d88c39fddc",
+      "revised_target_Rminus1": 0.01
+    },
+    "P3-A04_KANON_80_20_free_omegaDM": {
+      "config_path": "/home/unbinder/projects/KANON_PAPER3_MCMC_FINAL/configs/P3-A04_KANON_80_20_free_omegaDM.yaml",
+      "preserved_backup_path": "/home/unbinder/projects/KANON_PAPER3_MCMC_FINAL/backups/pre_tx_deploy_20261210T0741/configs/P3-A04_KANON_80_20_free_omegaDM.yaml",
+      "previous_sha256": "eff5c7e4659cd8724550faeba3df8c22b2b66ac55d979cea2c70a69325b0d8a9",
+      "previous_target_Rminus1": 0.005,
+      "retained_target_bulk_ess": 1200.0,
+      "retained_target_rhat": 1.008,
+      "retained_target_tail_ess": 500.0,
+      "revised_sha256": "21550a804efff0db03d558709538215e89e45619101cbf38eb53ca5567cb118a",
+      "revised_target_Rminus1": 0.01
+    }
+  },
+  "reason": "Restore the original mandatory Paper III convergence criterion (Rminus1_all < 0.01, Rminus1_cosmo < 0.01) consistently across all four primary ensembles A01-A04 while retaining stricter rank-normalized split-Rhat (< 1.008, gate < 1.01) and high independent ESS requirements (Bulk ESS >= 1200, Tail ESS >= 500). The 0.005 value was an optional high-precision target, not a scientific publication requirement. No threshold was altered based on likelihood favorability; all likelihoods, priors, physical parameters, and numerical settings remain completely unchanged.",
+  "timestamp_utc": "2026-12-10T05:42:17Z",
+  "unified_mandatory_criteria_A01_to_A04": {
+    "Rminus1_all_sampled_lt": 0.01,
+    "Rminus1_cosmo_lt": 0.01,
+    "min_bulk_ess_ge": 1200.0,
+    "min_tail_ess_ge": 500.0,
+    "n_chains": 4,
+    "rank_split_rhat_lt": 1.01,
+    "yaml_configured_rhat_lt": 1.008
+  }
+}

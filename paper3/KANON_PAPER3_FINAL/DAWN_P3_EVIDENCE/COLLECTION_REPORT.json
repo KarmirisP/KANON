@@ -1,0 +1,86 @@
+{
+  "frozen_hashes_verified": true,
+  "strict_convergence_metrics": [
+    {
+      "run": "P3-A01_LCDM_6p",
+      "Rminus1_all_sampled": 0.008976,
+      "max_rank_split_rhat_sampled": 1.0039101345651422,
+      "min_bulk_ess_sampled": 1747.1485172330904,
+      "min_tail_ess_sampled": 1401.7234669896052,
+      "source_paths": {
+        "Rminus1_all_sampled": "root.Rminus1_all_sampled",
+        "max_rank_split_rhat_sampled": "root.max_rank_split_rhat_sampled",
+        "min_bulk_ess_sampled": "root.min_bulk_ess_sampled",
+        "min_tail_ess_sampled": "root.min_tail_ess_sampled"
+      },
+      "strict_scope_verified": false,
+      "issues": [
+        "Explicit diagnostic scope not established: Rminus1_cosmo"
+      ]
+    },
+    {
+      "run": "P3-A02_KANON_80_20_matched_0p118985",
+      "Rminus1_cosmo": 0.004675332934812535,
+      "Rminus1_all_sampled": 0.00995621108293768,
+      "max_rank_split_rhat_sampled": 1.0025828641036207,
+      "min_bulk_ess_sampled": 2046.7826257840657,
+      "min_tail_ess_sampled": 2231.5708130069206,
+      "source_paths": {
+        "Rminus1_cosmo": "root.Rminus1_cosmo",
+        "Rminus1_all_sampled": "root.Rminus1_all_sampled",
+        "max_rank_split_rhat_sampled": "root.max_rank_split_rhat_sampled",
+        "min_bulk_ess_sampled": "root.min_bulk_ess_sampled",
+        "min_tail_ess_sampled": "root.min_tail_ess_sampled"
+      },
+      "strict_scope_verified": true,
+      "issues": []
+    },
+    {
+      "run": "P3-A03_KANON_80_20_calibrated_0p120000",
+      "Rminus1_cosmo": 0.003671247460553668,
+      "Rminus1_all_sampled": 0.009854998093688155,
+      "max_rank_split_rhat_sampled": 1.002075290458885,
+      "min_bulk_ess_sampled": 1429.5532542839667,
+      "min_tail_ess_sampled": 1346.7595402328745,
+      "source_paths": {
+        "Rminus1_cosmo": "root.Rminus1_cosmo",
+        "Rminus1_all_sampled": "root.Rminus1_all_sampled",
+        "max_rank_split_rhat_sampled": "root.max_rank_split_rhat_sampled",
+        "min_bulk_ess_sampled": "root.min_bulk_ess_sampled",
+        "min_tail_ess_sampled": "root.min_tail_ess_sampled"
+      },
+      "strict_scope_verified": true,
+      "issues": []
+    },
+    {
+      "run": "P3-A04_KANON_80_20_free_omegaDM",
+      "Rminus1_cosmo": 0.0068079789791558355,
+      "Rminus1_all_sampled": 0.009511487890441574,
+      "max_rank_split_rhat_sampled": 1.00239066204475,
+      "min_bulk_ess_sampled": 1546.8250556730222,
+      "min_tail_ess_sampled": 1565.601046508133,
+      "source_paths": {
+        "Rminus1_cosmo": "root.Rminus1_cosmo",
+        "Rminus1_all_sampled": "root.Rminus1_all_sampled",
+        "max_rank_split_rhat_sampled": "root.max_rank_split_rhat_sampled",
+        "min_bulk_ess_sampled": "root.min_bulk_ess_sampled",
+        "min_tail_ess_sampled": "root.min_tail_ess_sampled"
+      },
+      "strict_scope_verified": true,
+      "issues": []
+    }
+  ],
+  "reported_snapshot_discrepancies": [
+    {
+      "run": "P3-A01_LCDM_6p",
+      "field": "convergence_verification",
+      "issue": "Explicit diagnostic scope not established: Rminus1_cosmo"
+    }
+  ],
+  "full_artifacts_collected": false,
+  "missing_artifacts": [
+    "/home/unbinder/projects/KANON_PAPER3_MCMC_FINAL/source/class_v3_2_3_patched/external/RealSpaceInterface/Calc2D/__init__.py"
+  ],
+  "publication_certified": false,
+  "note": "Read-only collection and narrow numerical checks, not a full scientific audit. Review bestfits, likelihood settings, prior domains, license and data availability before publication."
+}

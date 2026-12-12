@@ -1,0 +1,27 @@
+{
+  "packages_path": "/home/unbinder/opt/cobaya_pkgs",
+  "cobaya_version": "3.5.7",
+  "classy_version": "v3.2.3",
+  "datasets_7": [
+    "planck_2018_lowl.TT",
+    "planck_2018_lowl.EE",
+    "planck_2018_highl_plik.TTTEEE_lite_native",
+    "planck_2018_lensing.native",
+    "bicep_keck_2018",
+    "bao.desi_dr2",
+    "sn.pantheonplus"
+  ],
+  "shared_nuisance_parameters_8": [
+    "A_planck",
+    "BBdust",
+    "BBsync",
+    "BBalphadust",
+    "BBalphasync",
+    "BBbetadust",
+    "BBbetasync",
+    "BBdustsynccorr"
+  ],
+  "nuisance_priors": "Native Cobaya likelihood defaults (Planck Gaussian A_planck ~ N(1.0, 0.0025); BK18 native foreground priors on all 7 BB nuisance parameters), identical across all models.",
+  "deviance_convention": "chi2_data = -2 * sum(loglikes); Delta_chi2 = chi2_KANON - chi2_LCDM (negative favors KANON).",
+  "desi_dr2_data_points": 13
+}

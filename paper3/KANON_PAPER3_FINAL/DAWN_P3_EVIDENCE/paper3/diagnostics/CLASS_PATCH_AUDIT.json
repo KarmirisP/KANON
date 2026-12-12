@@ -1,0 +1,183 @@
+{
+  "gate": "GATE_2_CLASS_V3_2_3_UNIFIED_NATIVE_ETHOS_TENSOR_AUDIT",
+  "upstream_bugs_identified": [
+    {
+      "bug_id": "CLASS-3.2.3-BUG-1",
+      "file": "source/perturbations.c",
+      "lines": "2485-2487 (allocation) & 2522-2535 (write)",
+      "sanitizer_error": "AddressSanitizer: heap-buffer-overflow WRITE of size 8 -> glibc realloc(): invalid next size",
+      "root_cause": "ppt->k[ppt->index_md_tensors] was allocated using MIN(k_step_super, k_step_sub) without accounting for the small-k step reduction factor ppr->k_step_super_reduction (=0.1) applied on line 2522.",
+      "minimal_fix": "Divide allocation estimate by MIN(ppr->k_step_super, ppr->k_step_sub) * MIN(1.0, ppr->k_step_super_reduction) + 3.",
+      "physics_impact": "ZERO change to wavenumber grid points, differential equations, or source terms."
+    },
+    {
+      "bug_id": "CLASS-3.2.3-BUG-2",
+      "file": "source/perturbations.c",
+      "lines": "7447-7450 (perturbations_sources)",
+      "sanitizer_error": "AddressSanitizer: SEGV on unknown address in perturbations_sources (line 7448)",
+      "root_cause": "Reads of scalar velocity divergence y[ppw->pv->index_pt_theta_idm] and dy[ppw->pv->index_pt_theta_idm] were placed 12 lines above `if (_scalars_)`, causing out-of-bounds reads of uninitialized scalar index during tensor-mode integration (_tensors_ == _TRUE_).",
+      "minimal_fix": "Move the 4-line `if (pba->has_idm == _TRUE_)` block inside `if (_scalars_)` directly beside `theta_b` and `theta_b_prime`.",
+      "physics_impact": "ZERO change to scalar or tensor perturbation equations; verified that every usage of theta_idm/theta_idm_prime in perturbations_sources occurs exclusively inside `if (_scalars_)`."
+    }
+  ],
+  "patch_file": "source/class_v3_2_3_ethos_tensor.patch",
+  "asan_ubsan_clean_unified_pass": true,
+  "regression_max_rel_diffs": {
+    "1_LCDM_scalar_patched_vs_unpatched": 7.853304847234078e-06,
+    "2_LCDM_scalar_tensor_patched_vs_unpatched": 2.472801673891811e-05,
+    "3_ETHOS_scalar_patched_vs_unpatched": 2.8076307727759294e-05,
+    "5_ETHOS_collisionless_unified_vs_LCDM_st": 2.230691999437592e-05
+  },
+  "regression_details": {
+    "case1_rel_diffs": {
+      "Omega_m": 0.0,
+      "rs_drag": 9.670165002924164e-09,
+      "sigma8": 4.0597973345584e-08,
+      "theta_s_100": 6.178834869119921e-10,
+      "tt_100": 1.0251296996333405e-06,
+      "tt_1000": 4.0404554035580285e-07,
+      "tt_2000": 7.853304847234078e-06,
+      "ee_100": 2.7186048820418113e-07,
+      "ee_1000": 2.8530703347793394e-06,
+      "te_500": 3.558253175930653e-06,
+      "bb_80": 1.4159751952330459e-06,
+      "bb_500": 9.7290241398166e-07,
+      "pp_100": 1.1122229558037549e-07,
+      "pk_0p1": 1.406475231042107e-07,
+      "pk_1p0": 1.1610535237580144e-07
+    },
+    "case2_rel_diffs": {
+      "Omega_m": 0.0,
+      "rs_drag": 4.810810822165793e-09,
+      "sigma8": 3.337663561018174e-08,
+      "theta_s_100": 1.536818308158247e-08,
+      "tt_100": 2.6882067139808405e-06,
+      "tt_1000": 4.50055853248157e-06,
+      "tt_2000": 1.1273727987676994e-05,
+      "ee_100": 1.3482643938848034e-06,
+      "ee_1000": 5.43633932637454e-07,
+      "te_500": 2.472801673891811e-05,
+      "bb_80": 5.000321398240329e-07,
+      "bb_500": 2.2767056949711002e-08,
+      "pp_100": 6.114064472741985e-08,
+      "pk_0p1": 1.576496603913132e-07,
+      "pk_1p0": 4.489404732395254e-10
+    },
+    "case3_rel_diffs": {
+      "Omega_m": 0.0,
+      "rs_drag": 1.3570493143213793e-09,
+      "sigma8": 1.2476556227460717e-07,
+      "theta_s_100": 8.608533084841293e-09,
+      "tt_100": 5.554969931467703e-07,
+      "tt_1000": 7.566941354583973e-07,
+      "tt_2000": 1.265500398658092e-06,
+      "ee_100": 4.0323369533013946e-07,
+      "ee_1000": 4.772859766518524e-07,
+      "te_500": 2.8076307727759294e-05,
+      "bb_80": 8.059027062501255e-07,
+      "bb_500": 2.0186729175492383e-06,
+      "pp_100": 1.2788430568865762e-07,
+      "pk_0p1": 9.088252471924949e-07,
+      "pk_1p0": 1.300422875945467e-07
+    },
+    "case5_collisionless_rel_diffs": {
+      "Omega_m": 0.0,
+      "rs_drag": 2.7091293750951687e-09,
+      "sigma8": 5.744131686154529e-08,
+      "theta_s_100": 5.1698514935983954e-09,
+      "tt_100": 5.344828704902234e-07,
+      "tt_1000": 2.468516595516354e-06,
+      "tt_2000": 1.3816905244867794e-06,
+      "ee_100": 4.5240610518532754e-07,
+      "ee_1000": 4.545270746472839e-06,
+      "te_500": 2.230691999437592e-05,
+      "bb_80": 1.4560913820999027e-06,
+      "bb_500": 2.31371358301286e-06,
+      "pp_100": 8.878178979647597e-08,
+      "pk_0p1": 1.1068944921240577e-08,
+      "pk_1p0": 5.062096736991492e-08
+    },
+    "case6_domain_7dataset_unified_vs_split": {
+      "P2_matched_0p118985": {
+        "split_chi2": 2973.108760208448,
+        "unified_chi2": 2973.108692906251,
+        "delta_chi2": -6.730219729433884e-05,
+        "max_comp_abs_diff": 0.00016829973833409895,
+        "component_diffs": {
+          "planck_2018_lowl.TT": -1.451716684641724e-06,
+          "planck_2018_lowl.EE": 0.0,
+          "planck_2018_highl_plik.TTTEEE_lite_native": -0.00016829973833409895,
+          "planck_2018_lensing.native": -1.208813511510698e-07,
+          "bicep_keck_2018": 0.00010257013900627499,
+          "bao.desi_dr2": 0.0,
+          "sn.pantheonplus": 0.0
+        },
+        "split_wall_s": 19.834,
+        "unified_wall_s": 19.282
+      },
+      "CB6B_0p120000": {
+        "split_chi2": 3001.590312597779,
+        "unified_chi2": 3001.590204147321,
+        "delta_chi2": -0.00010845045790119912,
+        "max_comp_abs_diff": 0.00020888579774691607,
+        "component_diffs": {
+          "planck_2018_lowl.TT": -1.5543866993539268e-06,
+          "planck_2018_lowl.EE": 0.0,
+          "planck_2018_highl_plik.TTTEEE_lite_native": -0.00020888579774691607,
+          "planck_2018_lensing.native": 2.856364430314784e-06,
+          "bicep_keck_2018": 9.913336214140145e-05,
+          "bao.desi_dr2": 0.0,
+          "sn.pantheonplus": 0.0
+        },
+        "split_wall_s": 19.231,
+        "unified_wall_s": 19.214
+      },
+      "low_omegaDM_0p1170": {
+        "split_chi2": 2991.850961079586,
+        "unified_chi2": 2991.851082879626,
+        "delta_chi2": 0.0001218000402332109,
+        "max_comp_abs_diff": 9.888797455914755e-05,
+        "component_diffs": {
+          "planck_2018_lowl.TT": -1.4481913694908144e-06,
+          "planck_2018_lowl.EE": 0.0,
+          "planck_2018_highl_plik.TTTEEE_lite_native": 2.5407052248738182e-05,
+          "planck_2018_lensing.native": -1.0467951643278184e-06,
+          "bicep_keck_2018": 9.888797455914755e-05,
+          "bao.desi_dr2": 0.0,
+          "sn.pantheonplus": 0.0
+        },
+        "split_wall_s": 19.48,
+        "unified_wall_s": 18.893
+      },
+      "high_omegaDM_0p1220": {
+        "split_chi2": 3141.3933366602932,
+        "unified_chi2": 3141.393083766491,
+        "delta_chi2": -0.00025289380209869705,
+        "max_comp_abs_diff": 0.000359145752781842,
+        "component_diffs": {
+          "planck_2018_lowl.TT": -1.1921981126761239e-06,
+          "planck_2018_lowl.EE": 0.0,
+          "planck_2018_highl_plik.TTTEEE_lite_native": -0.000359145752781842,
+          "planck_2018_lensing.native": 3.430223573630542e-06,
+          "bicep_keck_2018": 0.00010401392546555144,
+          "bao.desi_dr2": 0.0,
+          "sn.pantheonplus": 0.0
+        },
+        "split_wall_s": 19.138,
+        "unified_wall_s": 19.783
+      }
+    }
+  },
+  "timings_wall_s": {
+    "unpatched_LCDM_scalar": 5.8473,
+    "patched_O3_native_LCDM_scalar": 5.8803,
+    "unpatched_ETHOS_scalar": 18.3601,
+    "patched_O3_native_ETHOS_scalar": 18.0237,
+    "patched_O3_native_ETHOS_unified_st": 18.6845
+  },
+  "max_domain_unified_vs_split_abs_Delta_chi2": 0.00025289380209869705,
+  "max_domain_unified_vs_split_comp_diff": 0.000359145752781842,
+  "UNIFIED_NATIVE_CLASS_PASS": true,
+  "relative_spectral_tolerance": 0.0001,
+  "chi2_equivalence_tolerance": 0.01
+}

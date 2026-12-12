@@ -1,0 +1,121 @@
+run_id: P3-A04_KANON_80_20_free_omegaDM
+priority: A
+description: Phenomenological extended-abundance KANON 80/20 (Paper II visible/inflation/3-gen
+  m_nu locked, omega_DM_tot free)
+output_prefix: /home/unbinder/projects/KANON_PAPER3_MCMC_FINAL/chains/P3-A04_KANON_80_20_free_omegaDM/P3-A04_KANON_80_20_free_omegaDM
+cobaya_model:
+  packages_path: /home/unbinder/opt/cobaya_pkgs
+  likelihood:
+    planck_2018_lowl.TT: null
+    planck_2018_lowl.EE: null
+    planck_2018_highl_plik.TTTEEE_lite_native: null
+    planck_2018_lensing.native: null
+    bicep_keck_2018: null
+    bao.desi_dr2: null
+    sn.pantheonplus: null
+  theory:
+    kanon_ethos_theory.KanonEthosTheory:
+      use_ethos: true
+      f_sidm: 0.8
+      include_tensors: true
+      m_idm_eV: 30000000000.0
+      xi_idr: 0.13435880725619098
+      stat_f_idr: 1.75
+      idr_nature: free_streaming
+      a_idm_dr: 8.89490553356002e-06
+      nindex_idm_dr: 4
+      N_ur_base: 0.00641
+      dNeff_nu: 0.001600841538747463
+      dNeff_f: 0.002511143203732536
+      N_ncdm: 3
+      m_ncdm: 0.002500, 0.008969, 0.050202
+      T_ncdm: 0.71611, 0.71611, 0.71611
+      non_linear: hmcode
+      nonlinear_min_k_max: 5.0
+      l_max_scalars: 2508
+      l_max_tensors: 600
+  params:
+    H0:
+      prior:
+        min: 55.0
+        max: 80.0
+    tau_reio:
+      prior:
+        min: 0.02
+        max: 0.1
+    omega_DM_tot:
+      prior:
+        min: 0.095
+        max: 0.145
+    omega_b: 0.02234375122837746
+    A_s: 2.097039846275392e-09
+    n_s: 0.9698307362864581
+    r: 0.0048829597766135
+    Omega_m: null
+    Omega_Lambda: null
+    sigma8: null
+    S8: null
+    rs_drag: null
+    z_drag: null
+    z_eq: null
+    age: null
+    theta_s_100: null
+    Neff: null
+    fsigma8_z0: null
+mcmc_options:
+  cosmo_params:
+  - H0
+  - tau_reio
+  - omega_DM_tot
+  - A_planck
+  nuis_params:
+  - BBdust
+  - BBsync
+  - BBalphadust
+  - BBbetadust
+  - BBalphasync
+  - BBbetasync
+  - BBdustsynccorr
+  derived_monitor:
+  - Omega_m
+  - sigma8
+  - S8
+  - rs_drag
+  init_point:
+    H0: 68.1
+    tau_reio: 0.055
+    omega_DM_tot: 0.1184
+    A_planck: 1.0010873028428322
+    BBdust: 4.41
+    BBsync: 0.68
+    BBalphadust: -0.65
+    BBbetadust: 1.45
+    BBalphasync: -0.45
+    BBbetasync: -3.05
+    BBdustsynccorr: -0.08
+  hessian_steps_cosmo:
+    H0: 0.08
+    tau_reio: 0.004
+    omega_DM_tot: 0.00025
+    A_planck: 0.002
+  hessian_steps_nuis:
+    BBdust: 0.25
+    BBsync: 0.35
+    BBalphadust: 0.1
+    BBbetadust: 0.06
+    BBalphasync: 0.15
+    BBbetasync: 0.15
+    BBdustsynccorr: 0.12
+  seed: 10401
+  n_adapt_per_chain: 60
+  check_every_per_chain: 60
+  min_prod_steps_per_chain: 340
+  max_steps_per_chain: 2800
+  p_independence: 0.7
+  student_t_df: 5.0
+  student_t_scale: 1.03
+  k_fast_steps: 20
+  target_Rminus1: 0.01
+  target_rhat: 1.008
+  target_bulk_ess: 1200.0
+  target_tail_ess: 500.0

@@ -1,0 +1,292 @@
+{
+  "phase": "PHASE_4_NATIVE_MIXED_DM_COSMOLOGY",
+  "microscopic_to_ETHOS_mapping": {
+    "I_FD_numeric": 709.5967857341533,
+    "I_FD_exact_31pi6_over_42": 709.5967857341532,
+    "T_D_at_z1e7_GeV": 3.1556240591329034e-07,
+    "Gamma_mom_at_z1e7_invMpc": 16.725352366651105,
+    "omega_idr": 1.4102467664055498e-08,
+    "dNeff_f_exact": 0.0025111432037325365,
+    "nindex_idm_dr": 4,
+    "stat_f_idr_Dirac_4dof": 1.75,
+    "a_idm_dr_invMpc": 8.89490553356002e-06
+  },
+  "limit_and_convergence_validations": {
+    "CDM_recovery_sigma8_rel_err": 3.056138991037948e-08,
+    "CDM_recovery_TT_max_rel_err": 1.509274982880179e-05,
+    "zero_DR_limit_sigma8_rel_err": 4.776923987700242e-07,
+    "vanishing_interaction_vs_CB80_sigma8_rel_diff": 9.458654980734029e-08,
+    "tight_coupling_a1e6_Pk_ratio_k10": 0.5269792457916255,
+    "CB80_p1_Pk_ratio_k10": 0.9991968143687853,
+    "high_precision_sigma8_rel_err": 3.798766296361588e-08
+  },
+  "spectra_and_observables": {
+    "Paper2_baseline": {
+      "h": 0.6783378696798568,
+      "Omega_m": 0.30857888286959323,
+      "sigma8": 0.8093441257143928,
+      "S8": 0.8208346721201841,
+      "rs_drag_Mpc": 147.40696293061205,
+      "Omega_sum_z0": 0.9999999999999999,
+      "bao": {
+        "z=0.51": {
+          "DM_over_rd": 13.409032180683374,
+          "DH_over_rd": 22.637624121244723
+        },
+        "z=0.706": {
+          "DM_over_rd": 17.59309698673843,
+          "DH_over_rd": 20.104236451080375
+        },
+        "z=1.317": {
+          "DM_over_rd": 27.897923589761355,
+          "DH_over_rd": 14.084429798694176
+        }
+      },
+      "kd_and_Neff": {
+        "Neff_CLASS_total": 3.044004664360296
+      },
+      "Dl_TT_ell220_uK2": 5715.413912118838,
+      "Dl_TT_ell1000_uK2": 1063.2764607608942,
+      "Dl_EE_ell1000_uK2": 42.26626656773062,
+      "cl_pp_ell100": 6.144774450701438e-15
+    },
+    "CB80_p1_free_streaming": {
+      "h": 0.6783378696798568,
+      "Omega_m": 0.3107840702063872,
+      "sigma8": 0.8134910373072317,
+      "S8": 0.8279831908990398,
+      "rs_drag_Mpc": 147.1172055534713,
+      "Omega_sum_z0": 1.0,
+      "bao": {
+        "z=0.51": {
+          "DM_over_rd": 13.4251060445279,
+          "DH_over_rd": 22.647458288826424
+        },
+        "z=0.706": {
+          "DM_over_rd": 17.610074429992483,
+          "DH_over_rd": 20.104348742048135
+        },
+        "z=1.317": {
+          "DM_over_rd": 27.910450993661062,
+          "DH_over_rd": 14.073052643737022
+        }
+      },
+      "kd_and_Neff": {
+        "z_kd_Tidm_0p9_Tidr": 796838079.0569252,
+        "T_vis_kd_keV": 187.14970856049328,
+        "dmu_idm_dr_at_z1e7": 8.51794595999298e-07,
+        "Neff_CLASS_total": 3.0481166491027754
+      },
+      "Dl_TT_ell220_uK2": 5691.829275761475,
+      "Dl_TT_ell1000_uK2": 1059.9111575456677,
+      "Dl_EE_ell1000_uK2": 42.10062820840386,
+      "cl_pp_ell100": 6.190639249305559e-15
+    },
+    "CB80_p1_fluid": {
+      "h": 0.6783378696798568,
+      "Omega_m": 0.3107840702063872,
+      "sigma8": 0.813496317622781,
+      "S8": 0.8279885652821822,
+      "rs_drag_Mpc": 147.1172055534713,
+      "Omega_sum_z0": 1.0,
+      "bao": {
+        "z=0.51": {
+          "DM_over_rd": 13.4251060445279,
+          "DH_over_rd": 22.647458288826424
+        },
+        "z=0.706": {
+          "DM_over_rd": 17.610074429992483,
+          "DH_over_rd": 20.104348742048135
+        },
+        "z=1.317": {
+          "DM_over_rd": 27.910450993661062,
+          "DH_over_rd": 14.073052643737022
+        }
+      },
+      "kd_and_Neff": {
+        "z_kd_Tidm_0p9_Tidr": 796838079.0569252,
+        "T_vis_kd_keV": 187.14970856049328,
+        "dmu_idm_dr_at_z1e7": 8.51794595999298e-07,
+        "Neff_CLASS_total": 3.0481166491027754
+      },
+      "Dl_TT_ell220_uK2": 5692.348441459469,
+      "Dl_TT_ell1000_uK2": 1060.136002628867,
+      "Dl_EE_ell1000_uK2": 42.108627987830786,
+      "cl_pp_ell100": 6.190908608384867e-15
+    },
+    "CB80_p0p80_control": {
+      "h": 0.6783378696798568,
+      "Omega_m": 0.3107840702063872,
+      "sigma8": 0.8107110452672859,
+      "S8": 0.8251536739475962,
+      "rs_drag_Mpc": 146.89270828276835,
+      "Omega_sum_z0": 1.0,
+      "bao": {
+        "z=0.51": {
+          "DM_over_rd": 13.445619708516578,
+          "DH_over_rd": 22.68205579386606
+        },
+        "z=0.706": {
+          "DM_over_rd": 17.63698074166944,
+          "DH_over_rd": 20.13505597672747
+        },
+        "z=1.317": {
+          "DM_over_rd": 27.95308627783587,
+          "DH_over_rd": 14.094537099352092
+        }
+      },
+      "kd_and_Neff": {
+        "z_kd_Tidm_0p9_Tidr": 265074648.43532458,
+        "T_vis_kd_keV": 62.25686812075937,
+        "dmu_idm_dr_at_z1e7": 3.7095525360871735e-06,
+        "Neff_CLASS_total": 3.0928646643602957
+      },
+      "Dl_TT_ell220_uK2": 5703.828073773875,
+      "Dl_TT_ell1000_uK2": 1061.0663261197492,
+      "Dl_EE_ell1000_uK2": 42.199374299764784,
+      "cl_pp_ell100": 6.164956133823173e-15
+    },
+    "CB80_p1_vs_Paper2_max_rel_shifts": {
+      "TT": 0.00845488101412514,
+      "EE": 0.01453826122187874,
+      "lensing_PP": 0.017067131545921033
+    }
+  },
+  "live_7dataset_Cobaya_comparison": {
+    "Paper2_reference_live_repro": {
+      "scenario": "Paper2_S135_Z2_EQ_ref",
+      "forward_chi2_data": 2973.8423359924736,
+      "forward_per_likelihood": {
+        "planck_2018_lowl.TT": 22.67702394609927,
+        "planck_2018_lowl.EE": 396.056455873088,
+        "planck_2018_highl_plik.TTTEEE_lite_native": 586.9885404974661,
+        "planck_2018_lensing.native": 9.123780567103205,
+        "bao.desi_dr2": 18.032542675562443,
+        "sn.pantheonplus": 1404.5556583716811,
+        "bicep_keck_2018": 536.4083340614734
+      },
+      "forward_sigma8": 0.8092200205252572,
+      "forward_Omega_m": 0.30857888286959323,
+      "forward_S8": 0.8207088049655388
+    },
+    "Paper2_exact_repro_err": 0.2517858812029772,
+    "CB80_p1_free_streaming": {
+      "scenario": "CB80_p1_freestream",
+      "forward_chi2_data": 2997.6724768674926,
+      "forward_per_likelihood": {
+        "planck_2018_lowl.TT": 22.579844465495512,
+        "planck_2018_lowl.EE": 396.0765663459183,
+        "planck_2018_highl_plik.TTTEEE_lite_native": 609.7239417411411,
+        "planck_2018_lensing.native": 9.485303299103464,
+        "bao.desi_dr2": 19.285490505848347,
+        "sn.pantheonplus": 1404.2516538229916,
+        "bicep_keck_2018": 536.2696766869946
+      },
+      "forward_sigma8": 0.8133663151606687,
+      "forward_Omega_m": 0.3107840702063872,
+      "forward_S8": 0.8278562468564492,
+      "refit_chi2_data": 2981.532955822732,
+      "refit_per_likelihood": {
+        "planck_2018_lowl.TT": 22.630191030963147,
+        "planck_2018_lowl.EE": 395.96310965900665,
+        "planck_2018_highl_plik.TTTEEE_lite_native": 587.4079761029818,
+        "planck_2018_lensing.native": 9.077086294348565,
+        "bao.desi_dr2": 26.347127415593864,
+        "sn.pantheonplus": 1403.877970833319,
+        "bicep_keck_2018": 536.2294944865192
+      },
+      "refit_params": {
+        "H0": 67.49763857079665,
+        "tau_reio": 0.05359966144093288,
+        "A_planck": 1.0011239637548015
+      },
+      "refit_sigma8": 0.8124328301603363,
+      "refit_Omega_m": 0.3138872811148476,
+      "refit_S8": 0.8310242490091283
+    },
+    "CB80_p1_fluid": {
+      "scenario": "CB80_p1_fluid",
+      "forward_chi2_data": 2996.998022540737,
+      "forward_per_likelihood": {
+        "planck_2018_lowl.TT": 22.579844465495512,
+        "planck_2018_lowl.EE": 396.0765663459183,
+        "planck_2018_highl_plik.TTTEEE_lite_native": 609.0706837370936,
+        "planck_2018_lensing.native": 9.464106976395218,
+        "bao.desi_dr2": 19.285490505848347,
+        "sn.pantheonplus": 1404.2516538229916,
+        "bicep_keck_2018": 536.2696766869946
+      },
+      "forward_sigma8": 0.8133715889712949,
+      "forward_Omega_m": 0.3107840702063872,
+      "forward_S8": 0.8278616146187848
+    },
+    "CB80_p1_matched_omegaDM_Paper2": {
+      "scenario": "CB80_p1_matched_omDM_P2",
+      "forward_chi2_data": 2973.373922536863,
+      "forward_per_likelihood": {
+        "planck_2018_lowl.TT": 22.676841821383277,
+        "planck_2018_lowl.EE": 396.0705487946039,
+        "planck_2018_highl_plik.TTTEEE_lite_native": 586.2628638296882,
+        "planck_2018_lensing.native": 9.102961490632234,
+        "bao.desi_dr2": 18.288043287619494,
+        "sn.pantheonplus": 1404.5556473068789,
+        "bicep_keck_2018": 536.4170160060573
+      },
+      "forward_sigma8": 0.8089643892403402,
+      "forward_Omega_m": 0.30857888286959323,
+      "forward_S8": 0.8204495443923514
+    },
+    "CB80_p0p80_control": {
+      "scenario": "CB80_p0p80_control",
+      "forward_chi2_data": 2978.8471264933246,
+      "forward_per_likelihood": {
+        "planck_2018_lowl.TT": 22.586441980777067,
+        "planck_2018_lowl.EE": 396.0756072086028,
+        "planck_2018_highl_plik.TTTEEE_lite_native": 587.9095557679929,
+        "planck_2018_lensing.native": 9.214482795107962,
+        "bao.desi_dr2": 22.45999212004961,
+        "sn.pantheonplus": 1404.2515430750125,
+        "bicep_keck_2018": 536.3495035457818
+      },
+      "forward_sigma8": 0.8105875395855445,
+      "forward_Omega_m": 0.3107840702063872,
+      "forward_S8": 0.825027968040865,
+      "refit_chi2_data": 2974.5551798133943,
+      "refit_per_likelihood": {
+        "planck_2018_lowl.TT": 22.73422224047914,
+        "planck_2018_lowl.EE": 395.93076966024614,
+        "planck_2018_highl_plik.TTTEEE_lite_native": 585.9841380178741,
+        "planck_2018_lensing.native": 9.122853522035575,
+        "bao.desi_dr2": 20.062469602643986,
+        "sn.pantheonplus": 1404.3992554598588,
+        "bicep_keck_2018": 536.3214713102565
+      },
+      "refit_params": {
+        "H0": 67.95420062797822,
+        "tau_reio": 0.05351082475546931,
+        "A_planck": 1.0011117434508119
+      },
+      "refit_sigma8": 0.8109186544103425,
+      "refit_Omega_m": 0.3096836381249049,
+      "refit_S8": 0.8239024492267669
+    },
+    "LCDM_6p_reference_chi2": 2971.12822192903,
+    "Delta_chi2_CB80_fwd_vs_Paper2": 23.83014087501897,
+    "Delta_chi2_CB80_refit_vs_Paper2": 7.6906198302585835,
+    "Delta_chi2_CB80_matchedDM_vs_Paper2": -0.4684134556105164,
+    "Delta_chi2_CB80_refit_vs_LCDM_6p": 10.404733893702087,
+    "Delta_chi2_CB80_p0p80_refit_vs_Paper2": 0.7128438209206251,
+    "elapsed_s": 846.99,
+    "CLASS_v323_tensor_idm_dr_note": "CLASS v3.2.3 segfaults in perturbations_sources when idm_dr and modes='s,t' are enabled simultaneously. All 6 scalar/lensing/BAO/SN likelihoods are evaluated with native CLASS ETHOS (modes='s', non linear='hmcode'), while bicep_keck_2018 is evaluated with matched total omega_DM and N_ur + dNeff_tot (modes='s,t', l_max_tensors=600); scalar lensing C_ell^BB parity verified to 5.37e-5.",
+    "grav_threshold_caveat": "Adding Spin(10)-singlet dark fields (8 Weyl, 1 vector, 2 complex scalars) shifts Paper II's gravitational counterterms (C_0, C_1) at the O(1e-5) level (CB7) and slightly alters total radiation content (Delta N_eff = +0.00411); complete Paper I+II+III joint gravity-matter threshold rematching is explicitly tracked as an open theoretical obligation."
+  },
+  "checks": {
+    "P4_C1_CDM_recovery_lt_1e-4": true,
+    "P4_C2_zero_DR_limit_lt_1e-4": true,
+    "P4_C3_high_precision_convergence_lt_1e-4": true,
+    "P4_C4_background_Omega_conservation_lt_1e-4": true,
+    "P4_C5_tight_coupling_shows_DAO_suppression_while_CB80_passes": true,
+    "P4_C6_live_Cobaya_evaluated_if_requested": true,
+    "P4_C6_live_Cobaya_evaluated_and_Paper2_reproduced": true
+  }
+}

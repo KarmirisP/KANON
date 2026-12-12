@@ -1,0 +1,25 @@
+{
+  "title": "Charge-Balanced Asymmetric Self-Interacting Dark Matter: Microscopic Realization, Cosmology and Galactic Dynamics",
+  "author": "Panagiotis Karmiris",
+  "affiliation": "Independent Researcher, Greece",
+  "keywords": [
+    "self-interacting dark matter",
+    "asymmetric dark matter",
+    "mixed dark matter",
+    "gravothermal evolution",
+    "galaxy rotation curves",
+    "dark radiation",
+    "ETHOS cosmology",
+    "cosmic microwave background",
+    "baryon acoustic oscillations",
+    "Markov chain Monte Carlo"
+  ],
+  "suggested_categories": [
+    "astro-ph.CO",
+    "astro-ph.GA",
+    "hep-ph"
+  ],
+  "date": "2026-12-12",
+  "status": "Final manuscript; numerical chain replay verified; standalone CLASS rebuild not certified",
+  "archive_scope": "Paper III only; archived author calculations, numerical evidence, patch and acquisition instructions"
+}

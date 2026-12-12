@@ -1,0 +1,63 @@
+{
+  "input_zip_sha256": "ef09c2c26bc9faa0546b24125418169f0e11ddb6e2a9c4e81cdd28ca2428139d",
+  "original_evidence_archive_sha256": "7cf11897814dd190915d2e4e09524f6bd19cd095ebc842806971da20d0a362c0",
+  "historical_hashes_verified": 8,
+  "original_evidence_manifest_verified": true,
+  "empty_marker_confirmed": true,
+  "all_four_chain_replay_pass": true,
+  "chain_count": 16,
+  "retained_unit_weight_states": 29080,
+  "source_hash_checks": [
+    {
+      "run": "P3-A01_LCDM_6p",
+      "recorded_hash_checks": {},
+      "configuration_matches_stopping_amendment": true
+    },
+    {
+      "run": "P3-A02_KANON_80_20_matched_0p118985",
+      "recorded_hash_checks": {
+        "config_sha256": true,
+        "engine_sha256_deployed": true,
+        "chain_files_sha256": true
+      },
+      "configuration_matches_stopping_amendment": true
+    },
+    {
+      "run": "P3-A03_KANON_80_20_calibrated_0p120000",
+      "recorded_hash_checks": {
+        "config_sha256": true,
+        "engine_sha256": true,
+        "frozen_proposal_sha256": true
+      },
+      "configuration_matches_stopping_amendment": true
+    },
+    {
+      "run": "P3-A04_KANON_80_20_free_omegaDM",
+      "recorded_hash_checks": {
+        "config_sha256": true,
+        "engine_sha256": true,
+        "frozen_proposal_sha256": true
+      },
+      "configuration_matches_stopping_amendment": true
+    }
+  ],
+  "galactic_sections_byte_identical": true,
+  "numerical_audit_pass": true,
+  "class_build_inputs_present_in_original_snapshot": false,
+  "missing_confirmed_class_files": [
+    "python/classy.pyx",
+    "python/cclassy.pxd"
+  ],
+  "runtime_data_present": false,
+  "clean_build_replayed": false,
+  "common_domain_global_minimum_certificate": false,
+  "bk18_window_audit_replayed": false,
+  "new_D01_actual_optimization_replayed": false,
+  "publication_certified": false,
+  "remaining": [
+    "complete CLASS build/runtime source provenance and redistribution review",
+    "author approval",
+    "public archive identifier and data availability update if needed"
+  ],
+  "manuscript_status": "Audited author-review revision 4.1. Not a claim of definitive model superiority."
+}

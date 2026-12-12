@@ -1,0 +1,13 @@
+{
+  "historical_authority_verified": true,
+  "source_manifest_entries_verified": 219,
+  "source_entries_copied": 77,
+  "upstream_class_files_omitted": 142,
+  "chain_count": 16,
+  "numerical_audit_pass": true,
+  "class_patch_included": true,
+  "standalone_class_rebuild_certified": false,
+  "original_zero_byte_package_marker_verified": true,
+  "paper4_included": false,
+  "source_scope": "Upstream CLASS separately acquired; archived patch and exact source fingerprints included; restricted observational likelihood packages not redistributed."
+}

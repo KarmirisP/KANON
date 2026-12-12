@@ -1,0 +1,129 @@
+{
+  "campaign_id": "KANON_P3_MCMC_FINAL",
+  "runs": {
+    "P3-A01_LCDM_6p": {
+      "priority": "A",
+      "description": "Standard flat 6-parameter LCDM baseline (identical 7-dataset likelihood + 8 nuisances)",
+      "config_path": "/home/unbinder/projects/KANON_PAPER3_MCMC_FINAL/configs/P3-A01_LCDM_6p.yaml",
+      "chain_prefix": "/home/unbinder/projects/KANON_PAPER3_MCMC_FINAL/chains/P3-A01_LCDM_6p/P3-A01_LCDM_6p",
+      "sampled_cosmo": [
+        "H0",
+        "omega_b",
+        "omega_cdm",
+        "logA",
+        "n_s",
+        "tau_reio"
+      ],
+      "sampled_nuis": [
+        "A_planck",
+        "BBdust",
+        "BBsync",
+        "BBalphadust",
+        "BBbetadust",
+        "BBalphasync",
+        "BBbetasync",
+        "BBdustsynccorr"
+      ],
+      "derived_monitor": [
+        "Omega_m",
+        "sigma8",
+        "S8",
+        "rs_drag"
+      ],
+      "status": "QUEUED",
+      "ensemble_code": "MCMC-01"
+    },
+    "P3-A02_KANON_80_20_matched_0p118985": {
+      "priority": "A",
+      "description": "Paper II matched-abundance KANON 80/20 (locked Paper II visible/inflation/3-gen m_nu + native ETHOS 80/20 at omega_DM=0.1189853)",
+      "config_path": "/home/unbinder/projects/KANON_PAPER3_MCMC_FINAL/configs/P3-A02_KANON_80_20_matched_0p118985.yaml",
+      "chain_prefix": "/home/unbinder/projects/KANON_PAPER3_MCMC_FINAL/chains/P3-A02_KANON_80_20_matched_0p118985/P3-A02_KANON_80_20_matched_0p118985",
+      "sampled_cosmo": [
+        "H0",
+        "tau_reio"
+      ],
+      "sampled_nuis": [
+        "A_planck",
+        "BBdust",
+        "BBsync",
+        "BBalphadust",
+        "BBbetadust",
+        "BBalphasync",
+        "BBbetasync",
+        "BBdustsynccorr"
+      ],
+      "derived_monitor": [
+        "Omega_m",
+        "sigma8",
+        "S8",
+        "rs_drag"
+      ],
+      "status": "QUEUED",
+      "ensemble_code": "MCMC-02a"
+    },
+    "P3-A03_KANON_80_20_calibrated_0p120000": {
+      "priority": "A",
+      "description": "Authoritative CB6B calibrated KANON 80/20 (locked Paper II visible/inflation/3-gen m_nu + native ETHOS 80/20 at omega_DM=0.120000)",
+      "config_path": "/home/unbinder/projects/KANON_PAPER3_MCMC_FINAL/configs/P3-A03_KANON_80_20_calibrated_0p120000.yaml",
+      "chain_prefix": "/home/unbinder/projects/KANON_PAPER3_MCMC_FINAL/chains/P3-A03_KANON_80_20_calibrated_0p120000/P3-A03_KANON_80_20_calibrated_0p120000",
+      "sampled_cosmo": [
+        "H0",
+        "tau_reio"
+      ],
+      "sampled_nuis": [
+        "A_planck",
+        "BBdust",
+        "BBsync",
+        "BBalphadust",
+        "BBbetadust",
+        "BBalphasync",
+        "BBbetasync",
+        "BBdustsynccorr"
+      ],
+      "derived_monitor": [
+        "Omega_m",
+        "sigma8",
+        "S8",
+        "rs_drag"
+      ],
+      "status": "QUEUED",
+      "ensemble_code": "MCMC-02b"
+    },
+    "P3-A04_KANON_80_20_free_omegaDM": {
+      "priority": "A",
+      "description": "Phenomenological extended-abundance KANON 80/20 (Paper II visible/inflation/3-gen m_nu locked, omega_DM_tot free)",
+      "config_path": "/home/unbinder/projects/KANON_PAPER3_MCMC_FINAL/configs/P3-A04_KANON_80_20_free_omegaDM.yaml",
+      "chain_prefix": "/home/unbinder/projects/KANON_PAPER3_MCMC_FINAL/chains/P3-A04_KANON_80_20_free_omegaDM/P3-A04_KANON_80_20_free_omegaDM",
+      "sampled_cosmo": [
+        "H0",
+        "tau_reio",
+        "omega_DM_tot"
+      ],
+      "sampled_nuis": [
+        "A_planck",
+        "BBdust",
+        "BBsync",
+        "BBalphadust",
+        "BBbetadust",
+        "BBalphasync",
+        "BBbetasync",
+        "BBdustsynccorr"
+      ],
+      "derived_monitor": [
+        "Omega_m",
+        "sigma8",
+        "S8",
+        "rs_drag"
+      ],
+      "status": "QUEUED",
+      "ensemble_code": "MCMC-03"
+    }
+  },
+  "excluded_from_production_mcmc": [
+    "f_SIDM = 0.75, 0.90, 1.00 (evaluated via matched-parameter likelihood & transfer-function controls only)",
+    "Continuously varying f_SIDM",
+    "Free Delta_N_eff",
+    "Leave-one-dataset-out production campaigns",
+    "Fixed-abundance LCDM full MCMCs (evaluated via inexpensive matched-abundance minimizations only)"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "paper2_same_action_visible_and_inflation": {
+    "M_star_GeV": 4.814814814814814e+16,
+    "M_phi_GeV": 35013539404895.63,
+    "omega_b": 0.02234375122837746,
+    "A_s": 2.097039846275392e-09,
+    "ln10_10_As": 3.043111846295243,
+    "n_s": 0.9698307362864581,
+    "r": 0.0048829597766135,
+    "exact_3gen_NO_m_nu_eV": [
+      0.002499999999999999,
+      0.008969392398596458,
+      0.05020209158989293
+    ],
+    "sum_m_nu_eV": 0.06167148398848939,
+    "N_ur_base": 0.00641,
+    "paper2_pure_CDM_m_chi_PeV": 16.58884,
+    "paper2_pure_CDM_omega_DM": 0.11898530010312405,
+    "paper2_pure_CDM_rounded_0p1200_m_chi_PeV": 16.6359
+  },
+  "cb6b_fiducial_80_20_lock": {
+    "f_SIDM": 0.8,
+    "f_PeV_CDM": 0.2,
+    "m_D_GeV": 30.0,
+    "m_V_GeV": 0.023435159186074507,
+    "alpha_D": 0.0015623439457383005,
+    "M_1_GeV": 4500000000000.0,
+    "M_2_GeV": 4640000000000.0,
+    "g_cog_calibrated": 0.011661043935064796,
+    "sin_phi_CP_calibrated": 0.5000000000037139,
+    "m_PeV_PeV": 9.701082876220921,
+    "p_dress": 1.0,
+    "eta_each": 5.8351394974834765e-12,
+    "Omega_SIDM_h2": 0.09600000000761143,
+    "Omega_PeV_h2": 0.023999999999999834,
+    "Omega_DM_total_h2": 0.12000000000761127,
+    "minority_r_no_Sommerfeld": 1.4843092499639478e-06,
+    "minority_r_with_Sommerfeld": 1.1724766809466077e-06,
+    "xi_RH_dark_charged": 0.2579932060844581,
+    "xi_idr_z0": 0.13435880725619098,
+    "stat_f_idr": 1.75,
+    "idr_nature": "free_streaming",
+    "Delta_Neff_f": 0.002511143203732536,
+    "Delta_Neff_nu": 0.001600841538747463,
+    "Delta_Neff_total": 0.004111984742479999,
+    "a_idm_dr_invMpc": 8.89490553356002e-06,
+    "nindex_idm_dr": 4,
+    "note_on_a_idm_dr_scaling_with_omega_idm": "In CLASS thermodynamics.c, a_idm_dr = (3/4)*(rho_idm/rho_idr)*Gamma_mom/(omega_idm*(1+z)). Because rho_idm/rho_idr is directly proportional to omega_idm, omega_idm cancels identically out of a_idm_dr! Thus a_idm_dr = 8.89490553e-6 Mpc^-1 depends ONLY on (alpha_D, m_V, m_D, xi_idr) and is invariant across f_SIDM and omega_DM_tot at fixed (m_D, m_V, alpha_D, p=1)."
+  },
+  "cb6b_all_discrete_branches": {
+    "0.75": {
+      "f_SIDM": 0.75,
+      "f_PeV": 0.25,
+      "Omega_SIDM_h2": 0.09000000001447823,
+      "Omega_PeV_h2": 0.029999999999999815,
+      "Omega_total_h2": 0.12000000001447805,
+      "sin_phi_CP": 0.4687481807450289,
+      "m_PeV_PeV": 10.45017473970257,
+      "Delta_Neff_total": 0.004111984742479975,
+      "xi_RH_dark_charged": 0.25799320608445775
+    },
+    "0.8": {
+      "f_SIDM": 0.8,
+      "f_PeV": 0.2,
+      "Omega_SIDM_h2": 0.09600000000761143,
+      "Omega_PeV_h2": 0.023999999999999834,
+      "Omega_total_h2": 0.12000000000761127,
+      "sin_phi_CP": 0.5000000000037139,
+      "m_PeV_PeV": 9.701082876220921,
+      "Delta_Neff_total": 0.004111984742479994,
+      "xi_RH_dark_charged": 0.2579932060844581
+    },
+    "0.9": {
+      "f_SIDM": 0.9,
+      "f_PeV": 0.1,
+      "Omega_SIDM_h2": 0.10800000000176277,
+      "Omega_PeV_h2": 0.011999999999999922,
+      "Omega_total_h2": 0.1200000000017627,
+      "sin_phi_CP": 0.5625013556238487,
+      "m_PeV_PeV": 7.699754581471462,
+      "Delta_Neff_total": 0.004111984742479983,
+      "xi_RH_dark_charged": 0.25799320608445786
+    },
+    "1.0": {
+      "f_SIDM": 1.0,
+      "f_PeV": 0.0,
+      "Omega_SIDM_h2": 0.11999999999646271,
+      "Omega_PeV_h2": 0.0,
+      "Omega_total_h2": 0.11999999999646271,
+      "sin_phi_CP": 0.6250017894947527,
+      "m_PeV_PeV": 0.0,
+      "Delta_Neff_total": 0.004111984742480002,
+      "xi_RH_dark_charged": 0.2579932060844581
+    }
+  },
+  "strict_vs_calibrated_finding": "In CB6B, there is NO independent uncalibrated prediction of omega_DM for the 80/20 branch: the authoritative CB6B calibration locks (g_cog, sin phi_CP, m_PeV) to Omega_DM h^2 = 0.120000 (0.096 + 0.024). The historical Paper III Table 4 point at omega_DM = 0.1189853 (Delta chi2 = -0.47 vs Paper II) was a matched-abundance diagnostic applying the 80/20 split to Paper II's total dark-matter density (corresponding to a -0.85% recalibration of g_cog and m_PeV)."
+}

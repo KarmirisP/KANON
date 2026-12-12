@@ -1,0 +1,163 @@
+{
+  "P3-A01_LCDM_6p": {
+    "sampled_cosmo_6": [
+      "H0",
+      "omega_b",
+      "omega_cdm",
+      "logA",
+      "n_s",
+      "tau_reio"
+    ],
+    "sampled_nuisances_8": [
+      "A_planck",
+      "BBdust",
+      "BBsync",
+      "BBalphadust",
+      "BBalphasync",
+      "BBbetadust",
+      "BBbetasync",
+      "BBdustsynccorr"
+    ],
+    "fixed_inputs": {
+      "Omega_k": 0.0,
+      "r": 0.0,
+      "N_ncdm": 1,
+      "m_ncdm": 0.06,
+      "N_ur": 2.0328
+    },
+    "priors": {
+      "H0": [
+        55.0,
+        80.0
+      ],
+      "omega_b": [
+        0.02,
+        0.025
+      ],
+      "omega_cdm": [
+        0.095,
+        0.145
+      ],
+      "logA": [
+        2.8,
+        3.3
+      ],
+      "n_s": [
+        0.92,
+        1.02
+      ],
+      "tau_reio": [
+        0.02,
+        0.1
+      ]
+    }
+  },
+  "P3-A02_KANON_80_20_matched_0p118985": {
+    "description": "Paper II matched-abundance KANON 80/20 (strict Paper II visible/inflation/neutrino inputs + ETHOS 80/20 at Paper II total omega_DM = 0.1189853)",
+    "sampled_cosmo_2": [
+      "H0",
+      "tau_reio"
+    ],
+    "sampled_nuisances_8": [
+      "A_planck",
+      "BBdust",
+      "BBsync",
+      "BBalphadust",
+      "BBalphasync",
+      "BBbetadust",
+      "BBbetasync",
+      "BBdustsynccorr"
+    ],
+    "fixed_micro_inputs": {
+      "omega_DM_tot": 0.11898530010312405,
+      "f_SIDM": 0.8,
+      "omega_b": 0.02234375122837746,
+      "A_s": 2.097039846275392e-09,
+      "n_s": 0.9698307362864581,
+      "r": 0.0048829597766135,
+      "m_ncdm": [
+        0.002499999999999999,
+        0.008969392398596458,
+        0.05020209158989293
+      ],
+      "Delta_Neff_total": 0.004111984742479999,
+      "a_idm_dr": 8.89490553356002e-06
+    }
+  },
+  "P3-A03_KANON_80_20_calibrated_0p120000": {
+    "description": "Authoritative CB6B calibrated KANON 80/20 (strict Paper II visible/inflation/neutrino inputs + CB6B locked omega_DM = 0.120000)",
+    "sampled_cosmo_2": [
+      "H0",
+      "tau_reio"
+    ],
+    "sampled_nuisances_8": [
+      "A_planck",
+      "BBdust",
+      "BBsync",
+      "BBalphadust",
+      "BBalphasync",
+      "BBbetadust",
+      "BBbetasync",
+      "BBdustsynccorr"
+    ],
+    "fixed_micro_inputs": {
+      "omega_DM_tot": 0.12,
+      "f_SIDM": 0.8,
+      "omega_b": 0.02234375122837746,
+      "A_s": 2.097039846275392e-09,
+      "n_s": 0.9698307362864581,
+      "r": 0.0048829597766135,
+      "m_ncdm": [
+        0.002499999999999999,
+        0.008969392398596458,
+        0.05020209158989293
+      ],
+      "Delta_Neff_total": 0.004111984742479999,
+      "a_idm_dr": 8.89490553356002e-06
+    }
+  },
+  "P3-A04_KANON_80_20_extended_free_omegaDM": {
+    "description": "Phenomenological extended-abundance diagnostic (Paper II visible/inflation/neutrino inputs locked, ETHOS 80/20 with omega_DM_tot free; corresponds to recalibrating g_cog and m_PeV)",
+    "sampled_cosmo_3": [
+      "H0",
+      "tau_reio",
+      "omega_DM_tot"
+    ],
+    "sampled_nuisances_8": [
+      "A_planck",
+      "BBdust",
+      "BBsync",
+      "BBalphadust",
+      "BBalphasync",
+      "BBbetadust",
+      "BBbetasync",
+      "BBdustsynccorr"
+    ]
+  },
+  "P3-A05_LCDM_fixed_0p118985": {
+    "description": "Matched fixed-abundance LCDM control at omega_cdm = 0.1189853",
+    "sampled_cosmo_5": [
+      "H0",
+      "omega_b",
+      "logA",
+      "n_s",
+      "tau_reio"
+    ],
+    "fixed": {
+      "omega_cdm": 0.11898530010312405
+    }
+  },
+  "P3-A06_LCDM_fixed_0p120000": {
+    "description": "Matched fixed-abundance LCDM control at omega_cdm = 0.120000",
+    "sampled_cosmo_5": [
+      "H0",
+      "omega_b",
+      "logA",
+      "n_s",
+      "tau_reio"
+    ],
+    "fixed": {
+      "omega_cdm": 0.12
+    }
+  }
+}

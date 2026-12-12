@@ -1,0 +1,30 @@
+{
+  "title": "KANON Paper III \u2014 final manuscript and numerical reproducibility evidence",
+  "creators": [
+    {
+      "name": "Karmiris, Panagiotis",
+      "affiliation": "Independent Researcher, Greece"
+    }
+  ],
+  "description": "Calibrated charge-balanced asymmetric mixed dark-matter EFT, galactic tests, seven-dataset cosmology, and sixteen verified MCMC chains. Includes numerical evidence, patch and acquisition instructions; full standalone CLASS build not certified. Paper IV excluded. Original third-party terms remain applicable.",
+  "upload_type": "software",
+  "keywords": [
+    "self-interacting dark matter",
+    "asymmetric dark matter",
+    "mixed dark matter",
+    "gravothermal evolution",
+    "galaxy rotation curves",
+    "dark radiation",
+    "ETHOS cosmology",
+    "cosmic microwave background",
+    "baryon acoustic oscillations",
+    "Markov chain Monte Carlo"
+  ],
+  "license": "cc-by-4.0",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24972188",
+      "relation": "cites"
+    }
+  ]
+}

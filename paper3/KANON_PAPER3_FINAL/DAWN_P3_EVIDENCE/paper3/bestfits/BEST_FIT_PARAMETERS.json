@@ -1,0 +1,460 @@
+{
+  "P3-A01_LCDM_6p": {
+    "best_fit_likelihood": {
+      "chi2_data_total": 2966.5722289651994,
+      "minusloglike_total": 1483.2861144825997,
+      "minuslogprior_total": 2.4631851899251602,
+      "minuslogpost_total": 1485.7492996725248,
+      "chi2_by_dataset": {
+        "planck_2018_lowl.TT": 22.216681882646185,
+        "planck_2018_lowl.EE": 396.4604525824606,
+        "planck_2018_highl_plik.TTTEEE_lite_native": 584.6169343710593,
+        "planck_2018_lensing.native": 8.673070494118912,
+        "bicep_keck_2018": 534.8080231655448,
+        "bao.desi_dr2": 14.632388450931709,
+        "sn.pantheonplus": 1405.164678018438
+      },
+      "derived": {
+        "Omega_m": 0.3046943730220573,
+        "Omega_Lambda": 0.6952276158348761,
+        "sigma8": 0.8133953026117469,
+        "S8": 0.819734568084179,
+        "rs_drag": 147.41140283938296,
+        "z_drag": 1060.0384569759083,
+        "z_eq": 3365.3603352684786,
+        "age": 13.771311428155656,
+        "theta_s_100": 1.0420147684061463,
+        "Neff": 3.045998221453432,
+        "fsigma8_z0": 0.4195862959098445,
+        "chi2__BAO": 14.632388450931709,
+        "chi2__CMB": 1546.7751624958298,
+        "chi2__SN": 1405.164678018438
+      },
+      "params": {
+        "H0": 68.13161916,
+        "omega_b": 0.02249368402,
+        "omega_cdm": 0.1182987952,
+        "logA": 3.060822821,
+        "n_s": 0.9713061356,
+        "tau_reio": 0.05715960118,
+        "A_planck": 1.008192776,
+        "BBdust": 4.383539672739311,
+        "BBsync": 0.20289460464365255,
+        "BBalphadust": -0.6422889019263691,
+        "BBbetadust": 1.4882219498955356,
+        "BBalphasync": -1e-08,
+        "BBbetasync": -2.1265538623699713,
+        "BBdustsynccorr": 0.013621332614361631
+      },
+      "multistart_peaks": [
+        {
+          "start": "chain_best_chi2",
+          "chi2_data": 2966.5722289651994,
+          "minuslogpost": 1485.7492996725248
+        },
+        {
+          "start": "chain_dispersed_peak",
+          "chi2_data": 2970.51186805527,
+          "minuslogpost": 1482.7134775205648
+        }
+      ]
+    },
+    "best_fit_posterior": {
+      "chi2_data_total": 2970.6894804597496,
+      "minusloglike_total": 1485.3447402298748,
+      "minuslogprior_total": -7.7409064010986635,
+      "minuslogpost_total": 1477.603833828776,
+      "chi2_by_dataset": {
+        "planck_2018_lowl.TT": 23.16797956745154,
+        "planck_2018_lowl.EE": 397.5370245697525,
+        "planck_2018_highl_plik.TTTEEE_lite_native": 585.4676579994912,
+        "planck_2018_lensing.native": 8.560390088019798,
+        "bicep_keck_2018": 536.9193234820431,
+        "bao.desi_dr2": 13.67854945568475,
+        "sn.pantheonplus": 1405.3585552973066
+      },
+      "derived": {
+        "Omega_m": 0.3035852969974579,
+        "Omega_Lambda": 0.6963369260746677,
+        "sigma8": 0.8099699851663487,
+        "S8": 0.8147955819156607,
+        "rs_drag": 147.3999406595858,
+        "z_drag": 1060.1209032304212,
+        "z_eq": 3363.1989402946488,
+        "age": 13.764677568823195,
+        "theta_s_100": 1.0420641835706999,
+        "Neff": 3.045998221453432,
+        "fsigma8_z0": 0.4169598038623694,
+        "chi2__BAO": 13.67854945568475,
+        "chi2__CMB": 1551.652375706758,
+        "chi2__SN": 1405.3585552973066
+      },
+      "params": {
+        "H0": 68.23412683998542,
+        "omega_b": 0.02253625562244898,
+        "omega_cdm": 0.11816576746151602,
+        "logA": 3.0564699873994168,
+        "n_s": 0.9678680141198251,
+        "tau_reio": 0.06049844370970845,
+        "A_planck": 1.0017039632798834,
+        "BBdust": 4.264675409619983,
+        "BBsync": 0.7389795254927346,
+        "BBalphadust": -0.6541537939957763,
+        "BBbetadust": 1.4371436002875595,
+        "BBalphasync": -1e-08,
+        "BBbetasync": -2.9113167740600177,
+        "BBdustsynccorr": -0.06030373279182441
+      },
+      "multistart_peaks": [
+        {
+          "start": "chain_best_post",
+          "chi2_data": 2970.6894804597496,
+          "minuslogpost": 1477.603833828776
+        },
+        {
+          "start": "chain_dispersed_peak",
+          "chi2_data": 2972.615302647081,
+          "minuslogpost": 1478.5292006059133
+        }
+      ]
+    }
+  },
+  "P3-A02_KANON_80_20_matched_0p118985": {
+    "best_fit_likelihood": {
+      "chi2_data_total": 2971.519445050661,
+      "minusloglike_total": 1485.7597225253307,
+      "minuslogprior_total": 7.196465956000299,
+      "minuslogpost_total": 1492.956188481331,
+      "chi2_by_dataset": {
+        "planck_2018_lowl.TT": 22.454506125420835,
+        "planck_2018_lowl.EE": 395.86619213641364,
+        "planck_2018_highl_plik.TTTEEE_lite_native": 585.8275787662944,
+        "planck_2018_lensing.native": 9.126224582167131,
+        "bicep_keck_2018": 535.1594907831161,
+        "bao.desi_dr2": 18.549738729246336,
+        "sn.pantheonplus": 1404.5357139280027
+      },
+      "derived": {
+        "Omega_m": 0.3087165915631386,
+        "Omega_Lambda": 0.6912251789812355,
+        "sigma8": 0.8089237632680429,
+        "S8": 0.8205913819655676,
+        "rs_drag": 147.37592870164028,
+        "z_drag": 1059.75776325971,
+        "z_eq": 3376.0136347825855,
+        "age": 13.784837878534344,
+        "theta_s_100": 1.0419918384445925,
+        "Neff": 3.050116649102775,
+        "fsigma8_z0": 0.42035492206064484,
+        "chi2__BAO": 18.549738729246336,
+        "chi2__CMB": 1548.4339923934122,
+        "chi2__SN": 1404.5357139280027
+      },
+      "params": {
+        "H0": 67.81865602850256,
+        "tau_reio": 0.05296854383154582,
+        "A_planck": 1.0029757482935278,
+        "BBdust": 4.366666068216919,
+        "BBsync": 0.2844923541580476,
+        "BBalphadust": -0.6400662930073593,
+        "BBbetadust": 1.4815674716354013,
+        "BBalphasync": -1e-08,
+        "BBbetasync": -2.32124150977947,
+        "BBdustsynccorr": -0.006054265886040704
+      },
+      "multistart_peaks": [
+        {
+          "start": "chain_best_chi2",
+          "chi2_data": 2971.519445050661,
+          "minuslogpost": 1492.956188481331
+        },
+        {
+          "start": "chain_dispersed_peak",
+          "chi2_data": 2973.071543248826,
+          "minuslogpost": 1495.1839220380518
+        }
+      ]
+    },
+    "best_fit_posterior": {
+      "chi2_data_total": 2973.6548530767327,
+      "minusloglike_total": 1486.8274265383664,
+      "minuslogprior_total": 3.2040215059991723,
+      "minuslogpost_total": 1490.0314480443656,
+      "chi2_by_dataset": {
+        "planck_2018_lowl.TT": 22.52869003475513,
+        "planck_2018_lowl.EE": 396.39526823637374,
+        "planck_2018_highl_plik.TTTEEE_lite_native": 586.5790879119323,
+        "planck_2018_lensing.native": 9.213119702449887,
+        "bicep_keck_2018": 536.501674608902,
+        "bao.desi_dr2": 17.846574543084245,
+        "sn.pantheonplus": 1404.5904380392353
+      },
+      "derived": {
+        "Omega_m": 0.3083405844540861,
+        "Omega_Lambda": 0.6916012570119353,
+        "sigma8": 0.8090340854755539,
+        "S8": 0.8202033477292788,
+        "rs_drag": 147.37621136939876,
+        "z_drag": 1059.7546501764873,
+        "z_eq": 3376.0136347825855,
+        "age": 13.781156487073154,
+        "theta_s_100": 1.0421152120818413,
+        "Neff": 3.0501166491027765,
+        "fsigma8_z0": 0.420123378358987,
+        "chi2__BAO": 17.846574543084245,
+        "chi2__CMB": 1551.2178404944132,
+        "chi2__SN": 1404.5904380392353
+      },
+      "params": {
+        "H0": 67.85999429,
+        "tau_reio": 0.05620603887,
+        "A_planck": 0.9999516566,
+        "BBdust": 4.3488950895872325,
+        "BBsync": 0.6702964240507577,
+        "BBalphadust": -0.655388902800722,
+        "BBbetadust": 1.4561687927240607,
+        "BBalphasync": -1e-08,
+        "BBbetasync": -2.976289640980482,
+        "BBdustsynccorr": -0.0723534927716133
+      },
+      "multistart_peaks": [
+        {
+          "start": "chain_best_post",
+          "chi2_data": 2973.6548530767327,
+          "minuslogpost": 1490.0314480443656
+        },
+        {
+          "start": "chain_dispersed_peak",
+          "chi2_data": 2974.488221929077,
+          "minuslogpost": 1490.971476917824
+        }
+      ]
+    }
+  },
+  "P3-A03_KANON_80_20_calibrated_0p120000": {
+    "best_fit_likelihood": {
+      "chi2_data_total": 2979.820778628296,
+      "minusloglike_total": 1489.9103893141478,
+      "minuslogprior_total": 7.942654212973251,
+      "minuslogpost_total": 1497.853043527121,
+      "chi2_by_dataset": {
+        "planck_2018_lowl.TT": 22.44895688071955,
+        "planck_2018_lowl.EE": 395.7734665152787,
+        "planck_2018_highl_plik.TTTEEE_lite_native": 587.4999779316021,
+        "planck_2018_lensing.native": 9.084843108874274,
+        "bicep_keck_2018": 535.0999674045174,
+        "bao.desi_dr2": 26.0215212383806,
+        "sn.pantheonplus": 1403.8920455489233
+      },
+      "derived": {
+        "Omega_m": 0.3137601269823348,
+        "Omega_Lambda": 0.6861811121819681,
+        "sigma8": 0.8124718413297982,
+        "S8": 0.8308958059258819,
+        "rs_drag": 147.10686434633482,
+        "z_drag": 1059.8360628079138,
+        "z_eq": 3400.2481758396034,
+        "age": 13.784659414506603,
+        "theta_s_100": 1.0421493814607201,
+        "Neff": 3.050116649102776,
+        "fsigma8_z0": 0.4260828670748922,
+        "chi2__BAO": 26.0215212383806,
+        "chi2__CMB": 1549.907211840992,
+        "chi2__SN": 1403.8920455489233
+      },
+      "params": {
+        "H0": 67.5113142,
+        "tau_reio": 0.0513929511,
+        "A_planck": 1.0031046160000001,
+        "BBdust": 4.403904947136783,
+        "BBsync": 0.22306915760560223,
+        "BBalphadust": -0.643763973094497,
+        "BBbetadust": 1.4925269678261313,
+        "BBalphasync": -1e-08,
+        "BBbetasync": -2.245894988370309,
+        "BBdustsynccorr": 0.0003499701167535255
+      },
+      "multistart_peaks": [
+        {
+          "start": "chain_best_chi2",
+          "chi2_data": 2979.820778628296,
+          "minuslogpost": 1497.853043527121
+        },
+        {
+          "start": "chain_dispersed_peak",
+          "chi2_data": 2981.179168576548,
+          "minuslogpost": 1498.2177956523078
+        }
+      ]
+    },
+    "best_fit_posterior": {
+      "chi2_data_total": 2981.486989445308,
+      "minusloglike_total": 1490.7434947226543,
+      "minuslogprior_total": 3.260103135511919,
+      "minuslogpost_total": 1494.0035978581661,
+      "chi2_by_dataset": {
+        "planck_2018_lowl.TT": 22.538374313374447,
+        "planck_2018_lowl.EE": 395.9288747380951,
+        "planck_2018_highl_plik.TTTEEE_lite_native": 587.8052926716381,
+        "planck_2018_lensing.native": 9.075017820110482,
+        "bicep_keck_2018": 536.273005346412,
+        "bao.desi_dr2": 25.972370756658947,
+        "sn.pantheonplus": 1403.8940537990193
+      },
+      "derived": {
+        "Omega_m": 0.3137420613236725,
+        "Omega_Lambda": 0.6861991812239576,
+        "sigma8": 0.8124761688232621,
+        "S8": 0.8308763104494018,
+        "rs_drag": 147.10701993100034,
+        "z_drag": 1059.8343444638697,
+        "z_eq": 3400.2481758396034,
+        "age": 13.784486046255914,
+        "theta_s_100": 1.0421551761571248,
+        "Neff": 3.050116649102775,
+        "fsigma8_z0": 0.4260713065219026,
+        "chi2__BAO": 25.972370756658947,
+        "chi2__CMB": 1551.6205648896303,
+        "chi2__SN": 1403.8940537990193
+      },
+      "params": {
+        "H0": 67.51325786479983,
+        "tau_reio": 0.0532403439837381,
+        "A_planck": 1.0009720585389899,
+        "BBdust": 4.301677931128345,
+        "BBsync": 0.6538091682102048,
+        "BBalphadust": -0.6584692969350122,
+        "BBbetadust": 1.4533040320866886,
+        "BBalphasync": -1e-08,
+        "BBbetasync": -2.9912522557067076,
+        "BBdustsynccorr": -0.08883294533288896
+      },
+      "multistart_peaks": [
+        {
+          "start": "chain_best_post",
+          "chi2_data": 2981.486989445308,
+          "minuslogpost": 1494.0035978581661
+        },
+        {
+          "start": "chain_dispersed_peak",
+          "chi2_data": 2982.427743694868,
+          "minuslogpost": 1494.793617591869
+        }
+      ]
+    }
+  },
+  "P3-A04_KANON_80_20_free_omegaDM": {
+    "best_fit_likelihood": {
+      "chi2_data_total": 2969.3426601938436,
+      "minusloglike_total": 1484.6713300969218,
+      "minuslogprior_total": 4.864817520170474,
+      "minuslogpost_total": 1489.5361476170922,
+      "chi2_by_dataset": {
+        "planck_2018_lowl.TT": 22.47315523356218,
+        "planck_2018_lowl.EE": 395.99708470298356,
+        "planck_2018_highl_plik.TTTEEE_lite_native": 587.337408971063,
+        "planck_2018_lensing.native": 9.513907133383466,
+        "bicep_keck_2018": 535.178050916741,
+        "bao.desi_dr2": 13.582677605620608,
+        "sn.pantheonplus": 1405.2603756304898
+      },
+      "derived": {
+        "Omega_m": 0.30417273270628714,
+        "Omega_Lambda": 0.6957695630451288,
+        "sigma8": 0.8061833053978688,
+        "S8": 0.8117705896966999,
+        "rs_drag": 147.5936889480335,
+        "z_drag": 1059.694682343315,
+        "z_eq": 3356.5114478755972,
+        "age": 13.779708509435448,
+        "theta_s_100": 1.0420375150952337,
+        "Neff": 3.050116649102776,
+        "fsigma8_z0": 0.4154343061721067,
+        "chi2__BAO": 13.582677605620608,
+        "chi2__CMB": 1550.4996069577332,
+        "chi2__SN": 1405.2603756304898
+      },
+      "params": {
+        "H0": 68.1265896323289,
+        "tau_reio": 0.05413458453828434,
+        "omega_DM_tot": 0.11816874246603186,
+        "A_planck": 1.002769504569091,
+        "BBdust": 4.4414018122128365,
+        "BBsync": 0.2423631260081172,
+        "BBalphadust": -0.6343308124278133,
+        "BBbetadust": 1.4976447664259793,
+        "BBalphasync": -1e-08,
+        "BBbetasync": -2.2379891191549595,
+        "BBdustsynccorr": 0.02237001658138557
+      },
+      "multistart_peaks": [
+        {
+          "start": "chain_best_chi2",
+          "chi2_data": 2969.3426601938436,
+          "minuslogpost": 1489.5361476170922
+        },
+        {
+          "start": "chain_dispersed_peak",
+          "chi2_data": 2972.326243610741,
+          "minuslogpost": 1490.9932898360912
+        }
+      ]
+    },
+    "best_fit_posterior": {
+      "chi2_data_total": 2971.146278832895,
+      "minusloglike_total": 1485.5731394164472,
+      "minuslogprior_total": 0.30564959301552896,
+      "minuslogpost_total": 1485.8787890094627,
+      "chi2_by_dataset": {
+        "planck_2018_lowl.TT": 22.546667997958707,
+        "planck_2018_lowl.EE": 396.2558003776833,
+        "planck_2018_highl_plik.TTTEEE_lite_native": 587.5169654586246,
+        "planck_2018_lensing.native": 9.474353429622258,
+        "bicep_keck_2018": 536.642606361503,
+        "bao.desi_dr2": 13.422737777562245,
+        "sn.pantheonplus": 1405.287147429941
+      },
+      "derived": {
+        "Omega_m": 0.304020027948599,
+        "Omega_Lambda": 0.6959222915919645,
+        "sigma8": 0.8061639963281002,
+        "S8": 0.8115473582816873,
+        "rs_drag": 147.5972150437539,
+        "z_drag": 1059.6922064842556,
+        "z_eq": 3356.208607502294,
+        "age": 13.77880607101801,
+        "theta_s_100": 1.0420657861555855,
+        "Neff": 3.050116649102775,
+        "fsigma8_z0": 0.4153065583436673,
+        "chi2__BAO": 13.422737777562245,
+        "chi2__CMB": 1552.4363936253917,
+        "chi2__SN": 1405.287147429941
+      },
+      "params": {
+        "H0": 68.14063690625,
+        "tau_reio": 0.0556806428725,
+        "omega_DM_tot": 0.118156063640625,
+        "A_planck": 1.00105614640625,
+        "BBdust": 4.310019052811319,
+        "BBsync": 0.6790341156693833,
+        "BBalphadust": -0.6513856140090668,
+        "BBbetadust": 1.4493789014437477,
+        "BBalphasync": -1e-08,
+        "BBbetasync": -2.9703837953302124,
+        "BBdustsynccorr": -0.07092470801022281
+      },
+      "multistart_peaks": [
+        {
+          "start": "chain_best_post",
+          "chi2_data": 2971.146278832895,
+          "minuslogpost": 1485.8787890094627
+        },
+        {
+          "start": "chain_dispersed_peak",
+          "chi2_data": 2973.75901105799,
+          "minuslogpost": 1487.351476256179
+        }
+      ]
+    }
+  }
+}

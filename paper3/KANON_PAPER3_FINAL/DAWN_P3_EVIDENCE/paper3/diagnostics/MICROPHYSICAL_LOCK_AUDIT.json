@@ -1,0 +1,47 @@
+{
+  "reference_lock_sha_source": "authority/MICROPHYSICAL_PARAMETER_LOCK.json",
+  "configs_audited": {
+    "P3-A02_KANON_80_20_matched_0p118985": {
+      "N_ncdm": 3,
+      "m_ncdm": "0.002500, 0.008969, 0.050202",
+      "use_ethos": true,
+      "f_sidm": 0.8,
+      "a_idm_dr": 8.89490553356002e-06,
+      "dNeff_tot": 0.004111984742479999,
+      "omega_b_locked": true,
+      "A_s_locked": true,
+      "n_s_locked": true,
+      "r_locked": 0.0048829597766135,
+      "omega_DM_locked": true,
+      "LOCK_INTEGRITY_PASS": true
+    },
+    "P3-A03_KANON_80_20_calibrated_0p120000": {
+      "N_ncdm": 3,
+      "m_ncdm": "0.002500, 0.008969, 0.050202",
+      "use_ethos": true,
+      "f_sidm": 0.8,
+      "a_idm_dr": 8.89490553356002e-06,
+      "dNeff_tot": 0.004111984742479999,
+      "omega_b_locked": true,
+      "A_s_locked": true,
+      "n_s_locked": true,
+      "r_locked": 0.0048829597766135,
+      "omega_DM_locked": true,
+      "LOCK_INTEGRITY_PASS": true
+    },
+    "P3-A04_KANON_80_20_free_omegaDM": {
+      "N_ncdm": 3,
+      "m_ncdm": "0.002500, 0.008969, 0.050202",
+      "use_ethos": true,
+      "f_sidm": 0.8,
+      "a_idm_dr": 8.89490553356002e-06,
+      "dNeff_tot": 0.004111984742479999,
+      "omega_b_locked": true,
+      "A_s_locked": true,
+      "n_s_locked": true,
+      "r_locked": 0.0048829597766135,
+      "omega_DM_locked": false,
+      "LOCK_INTEGRITY_PASS": true
+    }
+  }
+}

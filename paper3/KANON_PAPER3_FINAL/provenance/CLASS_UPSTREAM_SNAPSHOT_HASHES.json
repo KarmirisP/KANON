@@ -1,0 +1,570 @@
+[
+  {
+    "path": "paper3/source/class_v3_2_3_patched/.github/workflows/test_nightly.yml",
+    "sha256": "290f414dbda3dbe2c43c5259d8a9d1344700223d0ad6da4e4dfff36593ef7135"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/.github/workflows/test_on_pull_request.yml",
+    "sha256": "60f91153a23ec51dacc7f3530b5e6859c03934ae2046c17c988d9fd67959f2e8"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/.github/workflows/test_on_push.yml",
+    "sha256": "1b0a6a2fedbee2f872fcba771cf929de126ee6bdc5ad4594f618d8113a68543d"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/CLASS_rename.py",
+    "sha256": "36989f3299c06db413c174867f0026a243d73836baf1e741413ff87693e41c7c"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/CPU.py",
+    "sha256": "334757b78a021286fb414be4f1af4650379e7a4268c1c39a99713f01b3460bc0"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/Makefile",
+    "sha256": "b998469edd575f0985d20610925b4a90ff7dd8ebeca770cbc51666bba0e52a63"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/README.md",
+    "sha256": "24738c5700f7f0754ad29f14874d35b7fd5a314b8d6cb7e6729b93b7158c1bf9"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/base_2015_plikHM_TT_lowTEB_lensing.ini",
+    "sha256": "6f31777986f07b614d4cb516761a77b1a2837d160558b4455df3a6b2ee5dae94"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/base_2018_plikHM_TTTEEE_lowl_lowE_lensing.ini",
+    "sha256": "549160924345dad88be62b182c53e13f419a47dfabc032fe5303ad57a2ff2d7d"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/cpp/Makefile",
+    "sha256": "fe5c9786d5210f5d835f0b74955f255eb7ff25f59fd32462f5f5ffddc857a18f"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/cpp/README",
+    "sha256": "e674234ea2b7d98c36213887b39def618cdddb30c74ebd264d1a99c7b798984a"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/default.ini",
+    "sha256": "4a2d8629f9aa5489daf2b9b80a907bb7e630ce923641811179081fc973cfc1f9"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/doc/README",
+    "sha256": "c8470eb58244ac87128464b24f09acaa45cd6546959ef55646d24d3a8442ae17"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/doc/input/chap2.md",
+    "sha256": "8b288678aab52a5d586e429fd37c093d4aacc471c0e50c3d368ee1b8c9987852"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/doc/input/chap3.md",
+    "sha256": "8a0fa8c87f6e993d9f50876eafd499e3482fd005ef589827ed16c45d5f46ce37"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/doc/input/intro.md",
+    "sha256": "453d4c403af1067470db1cc54db0d76ef56e51a5e47fbb354aae49fbf14e0c1b"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/doc/input/make1.sh",
+    "sha256": "700d0d9c9d76432f5ea3915a202f37645b63841632a52f26cbf7ab8e1248ad19"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/doc/input/make2.sh",
+    "sha256": "812e2d2dbe8b9a27fa3ec04907188b67133733148faed6de2b91db0716d50b7f"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/doc/input/mod.md",
+    "sha256": "7da153367d39903be8e6636af7b9bb7770f7a88fd3ce49ce517011dbe3d39963"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/explanatory.ini",
+    "sha256": "1482e1763dbe1da99a35feef5bb7ee0e131008677cd9bc9458dfaa5b2fae5380"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/HyRec2020/README.md",
+    "sha256": "96449f75558ae6a42a6f739bcc96fece761b591dfd182f5103a6fcf7d273fb21"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/HyRec2020/energy_injection.c",
+    "sha256": "3c72ef3b47e055e62e37ebb9c698bcfbde8f9507e960cd2d6492a321fd6274c4"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/HyRec2020/energy_injection.h",
+    "sha256": "e2f0603b2bfe730814bdd57d46eff9f53d8bb1e10315524b395aa4dde97de2ea"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/HyRec2020/helium.c",
+    "sha256": "cc113cdc4b2d4ffa0762ab82d5485816bbbb3bbf63cd3441be5206c4c3bf6587"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/HyRec2020/helium.h",
+    "sha256": "ca5cbebf2ad0c256c55ad425bce2c26da7d56463f7e7a5fa9112d7cb6970619c"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/HyRec2020/history.c",
+    "sha256": "14d11b3663fcebd5a4072969237f4041549adb4449ddef875f3ca4caff948fe4"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/HyRec2020/history.h",
+    "sha256": "b1331aed246610d2b1d598f8bedfa951974da0d2845b5c8f3d672bf33bf316f1"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/HyRec2020/hydrogen.c",
+    "sha256": "734800ccd69b41d60b519f200003ce27c3b7640f76a70353499424842ba19616"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/HyRec2020/hydrogen.h",
+    "sha256": "1b2c64d108078722dd546f4e8b9bddca2cbe6abdf4b63e44e76fe0e9d58f4e52"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/HyRec2020/hyrec.c",
+    "sha256": "a00281f0fc5828a8a60c7fa53bd28c04f41298c990ee31dcd72c302b5da278c1"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/HyRec2020/hyrectools.c",
+    "sha256": "868a4f5104e90c18b84948843cb2090b22732e54d88b5f658323a38394275ce4"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/HyRec2020/hyrectools.h",
+    "sha256": "00e71fdbaef4831f41822e00750a24e03c9954175b6a9680c67fb0ffc1be5715"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/HyRec2020/wrap_hyrec.c",
+    "sha256": "4747baba37424f05f168bb68d4b9bccb2c0f003bdba95ccf56fe0a4c30cc01bd"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/HyRec2020/wrap_hyrec.h",
+    "sha256": "eac436c13e1f89516ae5fa1ffb66f7e265c63211152982629876577a2538999b"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/RealSpaceInterface/Calc2D/CalculationClass.py",
+    "sha256": "639c7c5d35ce2b998b1946e15c48d24df06f801228dfdba93603da8ce0764c1c"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/RealSpaceInterface/Calc2D/DataGeneration.py",
+    "sha256": "a7ea21e994801423a54bc827f31412d7073de76fa780721b7c4b51ee65289de0"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/RealSpaceInterface/Calc2D/DataPropagation.py",
+    "sha256": "6cd42b969db53cd2fbc930dd061bb2aabfbd3557d6e9f2f340d982f8c4c6a53b"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/RealSpaceInterface/Calc2D/Database.py",
+    "sha256": "c8cb972322a1e893b654597a53a445078ae0e459ee322a679a5118ce45d95d26"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/RealSpaceInterface/Calc2D/TransferFunction.py",
+    "sha256": "e6a99440f5b0886a08df9b00057a3cdc2f3f269560cbc5144d94c9fd57e708ca"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/RealSpaceInterface/Calc2D/rFourier.py",
+    "sha256": "c96627e78d76fb19e10518dbc672b56c72c55ba435de66637ce90491a850cdb5"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/RealSpaceInterface/README",
+    "sha256": "d04c6803b84987e82e7a8bbebf3aedce28f36c83207dbc497dc437de4bdd49fb"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/RealSpaceInterface/colormap_converter.py",
+    "sha256": "40dcc59ab96005430da0db44109437f643310c563d0972659030dcd0a094c3d6"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/RealSpaceInterface/config.py",
+    "sha256": "d8898f9b90ef27fe55d9fe04f396d4ea4cfb1182a868ef6439b415fe3dde46d4"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/RealSpaceInterface/static/fonts/open-iconic/README.md",
+    "sha256": "f7074d5d0144efc2c2347a3e1ead9e5cc4f1f9805fda08ecb9f55325cf1d015d"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/RealSpaceInterface/tornadoserver.py",
+    "sha256": "24648a4f1181e0d4058e024def619743ecc62ceebf6008cfc6704dcd1f422848"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/RecfastCLASS/wrap_recfast.c",
+    "sha256": "e5ea80edd4652eb1a752cb4a2b835f4b74db91ca90248e5b5d04a8a3eada7cd5"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/RecfastCLASS/wrap_recfast.h",
+    "sha256": "1e5609a3e5b1ddd8f7ad99df336311a9f769867e52f203e0cb6481b617e2de73"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/distortions/README",
+    "sha256": "260ed99eda528a37bc1719ee3e4f0d779399d015e9eb7cc23ac61431d9561396"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/distortions/generate_PCA_files.py",
+    "sha256": "2e7164e122f4156cb4a62493b3bf828a5ea4ee78a7d27c1263d0609cc88057e9"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/external_Pk/README.md",
+    "sha256": "7f9a72324812c886e39098f8123d8c99d26aa6facacf3dfe54008fd9c9b8e251"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/external_Pk/generate_Pk_example.py",
+    "sha256": "78e67176412a55249693facef853139592eceebaf8e93853efd5104036eb6649"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/external_Pk/generate_Pk_example_w_tensors.py",
+    "sha256": "0f8d3aab2f418b7015265d76a4c3d7686b7659bc049c0aa15320e54178e2efab"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/heating/README",
+    "sha256": "ae43de1c03fa959692bb41954b498b88c10976a4905e9dd4de7ae98bccfd78cb"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/heating/injection.c",
+    "sha256": "7d5705c4b0dd478021eb1f167be54cd4fda6b5545eb98fe4a32ca8bcdc51ed63"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/heating/injection.h",
+    "sha256": "5e20554b838f887971ef0f4c5e62a7eb6cdd97c7f5ce77849ca656ea0fe292f9"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/heating/noninjection.c",
+    "sha256": "32175a70c82bc7194703696ae320f60a53e102c71c395b312daa755d88b8933f"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/external/heating/noninjection.h",
+    "sha256": "4c33b9504ecba728f323bf8a1b6bd09e319848c434de55cfcfd638f69a19adee"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/arrays.h",
+    "sha256": "2d8f69df23bae1a8bda98c47079ded8b27a5e59985ccc2d70bd2709cd7f12a6d"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/background.h",
+    "sha256": "b78102ae67d5a27d26ed4c8104e8f792701267f62c2d7a5895a6f908eadf4827"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/class.h",
+    "sha256": "d2848d216f673e28a14a5e145c0ab561962ffa38ec423e0f4d9b116843bb9edc"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/common.h",
+    "sha256": "064de4a7332e012a3c311feed451805f8ec18270c0ceb5f938ec5d6c11dd41b9"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/dei_rkck.h",
+    "sha256": "77c56981a3c7e26e57531bb56d6af38bb7468e5457cd195f70b95b8a497973b3"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/distortions.h",
+    "sha256": "88ca84c63f35e0fa40f3c713e9fe46d3a288ac31ffe3708b9124d3746652557b"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/evolver_ndf15.h",
+    "sha256": "069846924e0593b8bcd98f0430edec3bcda50ad9f4b2355a393d54737d7b45d4"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/evolver_rkck.h",
+    "sha256": "9270f1cfa1d602dc4a19539263223fe86976db5c930b5c13eade824ac840a2ce"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/fourier.h",
+    "sha256": "6b241f648f3863b9bc5657eb75da2ba8df30399f139286f86a4ebae2f183c405"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/growTable.h",
+    "sha256": "7f58701538838ff651289c99ec0fa1ea2b72afc72471b65b5878c460b5da47b9"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/harmonic.h",
+    "sha256": "6ca68b04d962ba0047f4cce6be87d024a8f9a7b5b755fe3d95f339083e3f3f10"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/hermite3_interpolation_csource.h",
+    "sha256": "da5920f23387f97f6090d2d6fe2c9b073b90b7f6ff27d12e8ac6450f3e93ec43"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/hermite4_interpolation_csource.h",
+    "sha256": "0f7fa7d3f781749f517c048c53d55f0a70ad944bdced86d6e311bfdb6d48079a"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/hermite6_interpolation_csource.h",
+    "sha256": "f3462fe9c622e84c49a0e4a06c743cb2d38f5b9016023f74d4c1a1a9ee6830ff"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/hyperspherical.h",
+    "sha256": "4a4ea6ddb11cb04b4173a637cedf32ee2cd326f6e3cca10a1028cc7669d93869"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/input.h",
+    "sha256": "ed15cff616844b2b512331433f98d1f07e054af72c43dc9303ef494c09b5f34c"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/lensing.h",
+    "sha256": "c45b1de8675c5edeca3bc0b9dc96f8369ec98346d8822a825869a8f9418bcd71"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/macros_precision.h",
+    "sha256": "14a6887545b0f090bf15d2f70d8329e7d7f582eaa0f9c5d6952da8990890bfd6"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/output.h",
+    "sha256": "1a1b52ffdb26aa6e6ffc2f7889d009f97fe515d2568c9d8402495d11a6b2c27b"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/parallel.h",
+    "sha256": "6df1a7b68ed6201cdfa9597bc6fe77ddaab2a1666698ef76fa083ab909ab4956"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/parser.h",
+    "sha256": "1c20b33f0f30041490c7eda8a5bb8fa1ef1bea0ae399a7552f03dc991a8750b3"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/perturbations.h",
+    "sha256": "79f2f536aec79c2739862782326f8d2391a1f79a775ae9f2a8bf7395e94c432c"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/precisions.h",
+    "sha256": "1c2416a207330e295bf3087806a0936e49e396dc22db3331bbc282bb14562cfe"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/primordial.h",
+    "sha256": "fbb72148601c309b05ad5a9e947bdde5c6e2ddb99e7088fcefc88b282a699846"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/quadrature.h",
+    "sha256": "245f9025cc6049ea9c09ccd57faa28d2d970e05fe96093be1c54eccde97fd075"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/sparse.h",
+    "sha256": "830c38ddea0268270c5c6e8d07631c4667b69e6904d7950816701c2e371c56f7"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/svnversion.h",
+    "sha256": "6455940c5fe90b4786147482f2fcf8492b15e10f4b8f4139b9129145f0b728e8"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/thermodynamics.h",
+    "sha256": "f000e372c0db60663cc49f4bb95ab9f1d63238201ee7b3b51ca791c0f45ba0f0"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/transfer.h",
+    "sha256": "1f526b7c0b49da6e6ea9b936b76c9c6ee490dc5fe3a46e03def949ff477ef749"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/include/trigonometric_integrals.h",
+    "sha256": "221fbff5c2140ac3e7b8fda1c3cccc40e612f48d5ce8f66e759ebe96563e09a6"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/main/class.c",
+    "sha256": "db8f17ec1984c574a6a33be963f5252501a5383962b52357b7795829bd0c8a3c"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/output/explanatory00_parameters.ini",
+    "sha256": "2aed453b5f0ca25b4bca5358a5b64ab7454773182853fbc86f3c964c28537457"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/python/README",
+    "sha256": "32ed6ef2c0e13ea46e98a3289d7407b51741c61ecc63f0362871528ef49acf05"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/python/classy.cpp",
+    "sha256": "160af05d604a6deba175d55e6c16b387ebdd658b5ec90bb552bf2754618ea36b"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/python/extract_errors.py",
+    "sha256": "e7c9ff1f35e5b1a083227617bbea8a031d6100eac422a9246b3b911a93dc28f4"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/python/interface_generator.py",
+    "sha256": "f3645d7636da689d1c2dd9a30143631987fe2aae5274c60d0a52de99ae30ec19"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/python/setup.py",
+    "sha256": "2c79b5420d7d6dfd1f47ea53396d57ec81c8d235ca1b85f96443c8d65849298d"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/python/test_class.py",
+    "sha256": "c555372be130c7262f4a7368b4bd704576e1cf15653a6fe783c6c0ac48e21b31"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/scripts/Growth_with_w.py",
+    "sha256": "597e548a97c04a7a7cf3e1ce484fa7e91971e6b840e515f0725b93b258e7f86b"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/scripts/check_PPF_approx.py",
+    "sha256": "574f1fae0c1762f0ae3e01027bff1de4154edb307a6f93f1f90442560eac23a0"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/scripts/cl_ST.py",
+    "sha256": "9030c698ed09e5efda7dba49d4325f5290d3302b2a8af9f520c3be370383ec81"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/scripts/cltt_terms.py",
+    "sha256": "b9aeabee1bda1c604bdd624800930d50b50685733cf14ef50a13982e44c2e0c8"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/scripts/distances.py",
+    "sha256": "2e46a62ee81ba82dad119b3ee6ce46a51fdf1bc836be4ea2e41b9dc2071aad33"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/scripts/many_times.py",
+    "sha256": "a7957f24cfbc3fe60c4a03d28bc660d8b089b3f949cf53cc1fddaeb9c940221e"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/scripts/neutrinohierarchy.py",
+    "sha256": "5612ebd5e40ab789c0692cac31a32f54d19b4644c097dfd285be15d030617cbc"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/scripts/one_k.py",
+    "sha256": "2f7a97b40bd1df9cc0e08324b937c9ca11de34b266ade2fd045b47fb29858630"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/scripts/one_time.py",
+    "sha256": "221fa3bd376e6d1a1aeb1d5069068c256a2752898fe890e946ab47940137c589"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/scripts/thermo.py",
+    "sha256": "abb64f23542a71de9468000ed055edb02b0f571b91f0b9c071768f68097951ab"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/scripts/varying_neff.py",
+    "sha256": "0984575d6a0e99a966f0a18b094adaa0f2f3bfc47922051144d57de29805dc44"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/scripts/varying_pann.py",
+    "sha256": "9ced09e24b84d52946c383fe15ba67970750f90e9fc38c046728cdc3213c436a"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/scripts/warmup.py",
+    "sha256": "d02bd42da9470341d20409908776bd5b37e4c74fb8edeaaaf777d9209adb9f9f"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/source/background.c",
+    "sha256": "b159f02db1d9f092e89b92a1ad905cf10918203389cd195a22b643c5e9b3fa90"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/source/distortions.c",
+    "sha256": "eaf8e41d7c04b838b60d40e66c9870dd82deea58a03f82702adcf4dbf0905e09"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/source/fourier.c",
+    "sha256": "30fce5f55d241cb96babd6a4419c67496ce69c0a6f3df6aa9191a8743647bcfc"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/source/harmonic.c",
+    "sha256": "cb002ec1927f13c60964e00efe5c4d0bfe6d25e1a920f75cf7f5335968600be2"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/source/input.c",
+    "sha256": "b947874a2cbbfc059db1e92362954331a198b0be96ac1e48d42c6a44f270bd0e"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/source/lensing.c",
+    "sha256": "05002c048c4ae06e70b2b6bb9211a0017d51d52757fa640dce250b40204feb51"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/source/output.c",
+    "sha256": "fd665440ee9145bd6d92fed0ebd4c0730d05d1e83ee580f882d76d537b5603b9"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/source/perturbations.c",
+    "sha256": "55315ce28e0dc43e232436a084f02d4e3a2bfd054380228c04d642c441d4a180"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/source/primordial.c",
+    "sha256": "bd3d24cb3a907bebbb035d3485f117be8484b4a54574dcc7af2edae2a8db735e"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/source/thermodynamics.c",
+    "sha256": "b4015ba4e673022a7b2087bc506279f3de2abc1ff5374c4ab6a67309726a6d5f"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/source/transfer.c",
+    "sha256": "d08ab5f31acdf15b25641200a4ba7a5866c7a0a2617684cdf6c4f5983218fe35"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/test/test_background.c",
+    "sha256": "2a1bd0a1b7e10a831b72c222b271c68297919bd2df4b4d727e4302b1dfc54d3c"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/test/test_fourier.c",
+    "sha256": "85f8c4d482cc66a97859feb5986a1204ba4a4690842ca826fac7373b534f2c03"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/test/test_harmonic.c",
+    "sha256": "3a4e176eebfcad0d84f67de7f783c89a46ecad5621db6d85697e3cdc4300fde2"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/test/test_hyperspherical.c",
+    "sha256": "bd69bfd72125ad4527ea6aef70bb8c3e7827c5c401ce33ffcfbde7f852410e2e"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/test/test_loops.c",
+    "sha256": "884904f98d51c01977ee77021de25fa03d7c53f891786979a3905ac9bb716855"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/test/test_loops_omp.c",
+    "sha256": "0deb670ea87c4bb94f4b914f316d491951a2c8c167a8cfccd1d7fe405f7f6b96"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/test/test_perturbations.c",
+    "sha256": "3e83a08db3063987b9391e61e4570edc8fc34cc417e28a207db2e5caab2e11d6"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/test/test_thermodynamics.c",
+    "sha256": "d48f858569fea580c74d730ffcfc06b4e12a69c595cb72767ec0159963e6dae8"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/test/test_transfer.c",
+    "sha256": "c2c01790dc93fdf4df7e76aecb89601d3320c187b51f5dd58efa8a4d201fe984"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/tools/arrays.c",
+    "sha256": "21b01469f78f1a7dd511cf67606f858e7a79cf53968198e8ab63de326a9b9606"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/tools/common.c",
+    "sha256": "a5bc9a194f0e1add93c30498e9f25ad2a117d6a41852ac562a9e97f5ccb460fd"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/tools/dei_rkck.c",
+    "sha256": "9bb6a199211454bc77ebb36ab722f367aba766a31477c3bd9d44d72da76cb84c"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/tools/evolver_ndf15.c",
+    "sha256": "eaa907b6a785a2d29f194ba19e1a28f0c5f9938e59770695bd543aaecc4f1604"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/tools/evolver_rkck.c",
+    "sha256": "8ce702831a486fc70fdf947b4dbd8343f00e760feb4bce0b45e278adb908d3a7"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/tools/growTable.c",
+    "sha256": "7b97a0111aad8065c2404d48a857823f2f9f2f257b6fcd234b25e6ecd769ad1c"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/tools/hermite3_interpolation_csource.h",
+    "sha256": "da5920f23387f97f6090d2d6fe2c9b073b90b7f6ff27d12e8ac6450f3e93ec43"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/tools/hermite4_interpolation_csource.h",
+    "sha256": "0f7fa7d3f781749f517c048c53d55f0a70ad944bdced86d6e311bfdb6d48079a"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/tools/hermite6_interpolation_csource.h",
+    "sha256": "f3462fe9c622e84c49a0e4a06c743cb2d38f5b9016023f74d4c1a1a9ee6830ff"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/tools/hyperspherical.c",
+    "sha256": "04422c6bb554688703a4e055b292d82f51be450dffc317af4e2af35e4758b66c"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/tools/parser.c",
+    "sha256": "4d553c804d48a8fd81a7ea3e57cff5239193f110f46389e672b615df06469fb8"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/tools/quadrature.c",
+    "sha256": "cc368b17b460f866f1594e366e842de6b63c2976fbd2bb25f8fc45e58b9d1e5c"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/tools/sparse.c",
+    "sha256": "a5a72d6c2849bdbd5ebbd578c04d5a09ef095bba735c6072dad5558957003eb3"
+  },
+  {
+    "path": "paper3/source/class_v3_2_3_patched/tools/trigonometric_integrals.c",
+    "sha256": "3b194a8506a3048d4f9ce1bb67005b7e5e9f9e4120df008104be29592b370563"
+  }
+]

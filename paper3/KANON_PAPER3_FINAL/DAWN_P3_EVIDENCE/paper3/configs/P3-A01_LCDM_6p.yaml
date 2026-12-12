@@ -1,0 +1,132 @@
+run_id: P3-A01_LCDM_6p
+priority: A
+description: Standard flat 6-parameter LCDM baseline (identical 7-dataset likelihood
+  + 8 nuisances)
+output_prefix: /home/unbinder/projects/KANON_PAPER3_MCMC_FINAL/chains/P3-A01_LCDM_6p/P3-A01_LCDM_6p
+cobaya_model:
+  packages_path: /home/unbinder/opt/cobaya_pkgs
+  likelihood:
+    planck_2018_lowl.TT: null
+    planck_2018_lowl.EE: null
+    planck_2018_highl_plik.TTTEEE_lite_native: null
+    planck_2018_lensing.native: null
+    bicep_keck_2018: null
+    bao.desi_dr2: null
+    sn.pantheonplus: null
+  theory:
+    kanon_ethos_theory.KanonEthosTheory:
+      use_ethos: false
+      f_sidm: 0.0
+      include_tensors: false
+      N_ncdm: 1
+      deg_ncdm: 1.0
+      m_ncdm: 0.06
+      T_ncdm: 0.71611
+      N_ur_base: 2.0328
+      non_linear: hmcode
+      nonlinear_min_k_max: 5.0
+      l_max_scalars: 2508
+  params:
+    H0:
+      prior:
+        min: 55.0
+        max: 80.0
+    omega_b:
+      prior:
+        min: 0.02
+        max: 0.025
+    omega_cdm:
+      prior:
+        min: 0.095
+        max: 0.145
+    logA:
+      prior:
+        min: 2.8
+        max: 3.3
+    n_s:
+      prior:
+        min: 0.92
+        max: 1.02
+    tau_reio:
+      prior:
+        min: 0.02
+        max: 0.1
+    r: 0.0
+    Omega_m: null
+    Omega_Lambda: null
+    sigma8: null
+    S8: null
+    rs_drag: null
+    z_drag: null
+    z_eq: null
+    age: null
+    theta_s_100: null
+    Neff: null
+    fsigma8_z0: null
+mcmc_options:
+  cosmo_params:
+  - H0
+  - omega_b
+  - omega_cdm
+  - logA
+  - n_s
+  - tau_reio
+  - A_planck
+  nuis_params:
+  - BBdust
+  - BBsync
+  - BBalphadust
+  - BBbetadust
+  - BBalphasync
+  - BBbetasync
+  - BBdustsynccorr
+  derived_monitor:
+  - Omega_m
+  - sigma8
+  - S8
+  - rs_drag
+  init_point:
+    H0: 68.13018124002944
+    omega_b: 0.02245603472894597
+    omega_cdm: 0.11827128522070654
+    logA: 3.044327654953704
+    n_s: 0.9680721487378267
+    tau_reio: 0.0561364776674074
+    A_planck: 1.000856577750821
+    BBdust: 4.268124780187132
+    BBsync: 0.7466961592813917
+    BBalphadust: -0.6502651912699677
+    BBbetadust: 1.4365361235567653
+    BBalphasync: -6.610696135189609e-05
+    BBbetasync: -2.9022291913311893
+    BBdustsynccorr: -0.0540700789677806
+  hessian_steps_cosmo:
+    H0: 0.25
+    omega_b: 0.0001
+    omega_cdm: 0.0006
+    logA: 0.01
+    n_s: 0.003
+    tau_reio: 0.005
+    A_planck: 0.002
+  hessian_steps_nuis:
+    BBdust: 0.25
+    BBsync: 0.35
+    BBalphadust: 0.1
+    BBbetadust: 0.06
+    BBalphasync: 0.15
+    BBbetasync: 0.15
+    BBdustsynccorr: 0.12
+  seed: 10101
+  n_adapt_per_chain: 80
+  check_every_per_chain: 60
+  min_prod_steps_per_chain: 360
+  max_steps_per_chain: 3500
+  p_independence: 0.7
+  student_t_df: 6.0
+  student_t_scale: 1.02
+  k_fast_steps: 20
+  target_Rminus1: 0.01
+  target_rhat: 1.008
+  target_bulk_ess: 1200.0
+  target_tail_ess: 500.0
+  skip_map_opt: true

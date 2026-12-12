@@ -1,76 +1,16 @@
 cff-version: 1.2.0
-message: "If you use the KANON manuscripts, proofs, or computational verification suites, please cite the KANON Zenodo concept archive (or release-specific version DOI) and manuscripts below."
-title: "KANON: Academic Manuscript and Reproducibility Revision (Papers I-III, v1.1.1)"
-version: "1.1.1"
-date-released: "2026-12-08"
-type: software
-doi: "10.5281/zenodo.24968102"
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.24968102"
-    description: "Zenodo concept DOI resolving to all archived versions of the KANON reproducibility repository."
-  - type: doi
-    value: "10.5281/zenodo.24972188"
-    description: "Zenodo version-specific DOI for KANON computational reproducibility release v1.1.0 (Papers I-III, commit 0ad7628746da890272554c95ef801eaa80a6c94b)."
-  - type: doi
-    value: "10.5281/zenodo.24968103"
-    description: "Historical Zenodo version-specific DOI for KANON computational reproducibility release v1.0.0 (Papers I & II only, commit 27600ea0046b9a39517aa132cb148ce1c7ec4cf0; NOT assigned to Paper III)."
+message: "Please cite the Paper III manuscript and the corresponding version-specific archive DOI."
+title: "KANON Paper III: Charge-Balanced Asymmetric Self-Interacting Dark Matter"
 authors:
-  - family-names: "Karmiris"
-    given-names: "Panagiotis"
-    email: "unbinder@msn.com"
-    affiliation: "Independent Researcher, Greece"
+  - family-names: Karmiris
+    given-names: Panagiotis
+    affiliation: Independent Researcher, Greece
+version: "paper3-final-20261212"
+date-released: "2026-12-12"
 repository-code: "https://github.com/KarmirisP/KANON"
-url: "https://github.com/KarmirisP/KANON/releases/tag/v1.1.1"
-license: "CC-BY-4.0"
 keywords:
-  - "higher-derivative quantum gravity"
-  - "Factored Decic Gravity"
-  - "purely virtual particles"
-  - "fakeon quantization"
-  - "Batalin-Vilkovisky formalism"
-  - "Spin(10) grand unification"
-  - "Starobinsky inflation"
-  - "self-interacting dark matter"
-  - "asymmetric dark matter"
-  - "galactic rotation curves"
-  - "reproducible research"
-abstract: >-
-  Authenticated research manuscripts and portable computational verification
-  suites for KANON Paper I (universal benchmark-independent mathematical
-  foundations, Rev. 2), Paper II (KANON-ID1-S135-Z2-EQ conditional matched
-  perturbative Spin(10) realization and observational cosmology, Rev. 3), and
-  Paper III (KANON-CB80 charge-balanced asymmetric SIDM + PeV CDM calibrated
-  EFT extension, CB7 radiative-stability audit, native CLASS ETHOS / Cobaya
-  cosmology, and pre-registered external galactic validation, Rev. 1). Open
-  mathematical obligations (B1, B2-4, Q1, Q2, Q3, UVC4, UVC6), Paper II Stage A
-  limitations (L1-L8), and Paper III verdicts
-  (PARTIAL_YUKAWA_SECTOR_IMPROVEMENT_WITH_UNRESOLVED_THRESHOLDS and
-  CONDITIONAL_EFT_WITH_MIXED_EMPIRICAL_RESULTS) are preserved explicitly;
-  unconditional UV completion, radiative naturalness, and journal acceptance
-  are not claimed.
-references:
-  - type: article
-    title: "A Superrenormalizable Quantum Gravity-Matter Framework with Nonresonant Purely Virtual Degrees of Freedom"
-    authors:
-      - family-names: "Karmiris"
-        given-names: "Panagiotis"
-    year: 2026
-    url: "https://github.com/KarmirisP/KANON/tree/main/paper1"
-    notes: "Final 12 pt pre-submission academic edition (paper1/KANON_PAPER1_REV4/), preserving Rev. 3 in paper1/KANON_PAPER1_REV3/, Rev. 2 in paper1/KANON_PAPER1_REV2/, and the v1.0.0 Rev. 1 baseline in paper1/KANON_PAPER1_REV1/."
-  - type: article
-    title: "Spin(10) Unification in the KANON Quantum Gravity Framework: Radiative Symmetry Breaking and Cosmology"
-    authors:
-      - family-names: "Karmiris"
-        given-names: "Panagiotis"
-    year: 2026
-    url: "https://github.com/KarmirisP/KANON/tree/main/paper2"
-    notes: "Final 12 pt pre-submission academic edition (paper2/KANON_PAPER2_REV5/), preserving Rev. 4 in paper2/KANON_PAPER2_REV4/, Rev. 3 in paper2/KANON_PAPER2_REV3/, and the v1.0.0 Rev. 2 baseline in paper2/KANON_PAPER2_REV2/."
-  - type: article
-    title: "Charge-Balanced Asymmetric Self-Interacting Dark Matter: Microscopic Realization, Cosmology and Galactic Dynamics"
-    authors:
-      - family-names: "Karmiris"
-        given-names: "Panagiotis"
-    year: 2026
-    url: "https://github.com/KarmirisP/KANON/tree/main/paper3"
-    notes: "Final 12 pt pre-submission academic edition (paper3/KANON_PAPER3_REV3/), preserving Rev. 2 in paper3/KANON_PAPER3_REV2/, Rev. 1 in paper3/KANON_PAPER3_REV1/, and Rev. 0 in paper3/manuscript/."
+  - self-interacting dark matter
+  - asymmetric dark matter
+  - mixed dark matter
+  - cosmology
+  - galactic dynamics

@@ -1,0 +1,36 @@
+--- /home/unbinder/projects/GRAVAUDIT_TOURNAMENT/RC8_SOURCE_AUDIT_CLOSURE_20261202/class_official_unmod/source/perturbations.c	2026-12-01 14:53:52.289630127 +0200
++++ /home/unbinder/projects/KANON_PAPER3_MCMC_FINAL/source/class_v3_2_3_patched/source/perturbations.c	2026-12-08 20:24:29.683562958 +0200
+@@ -2481,9 +2481,9 @@
+        k_min, we define exactly the same sampling in the three cases
+        K=0, K<0, K>0 */
+ 
+-    /* allocate array with, for the moment, the largest possible size */
++    /* allocate array with, for the moment, the largest possible size (accounting for k_step_super_reduction < 1) */
+     class_alloc(ppt->k[ppt->index_md_tensors],
+-                ((int)((k_max_cmb[ppt->index_md_tensors]-k_min)/k_rec/MIN(ppr->k_step_super,ppr->k_step_sub))+1)
++                ((int)((k_max_cmb[ppt->index_md_tensors]-k_min)/k_rec/(MIN(ppr->k_step_super,ppr->k_step_sub)*MIN(1.0,ppr->k_step_super_reduction)))+3)
+                 *sizeof(double),ppt->error_message);
+ 
+     /* first value */
+@@ -7444,10 +7444,6 @@
+   g = pvecthermo[pth->index_th_g];
+   g_prime = pvecthermo[pth->index_th_dg];
+ 
+-  if (pba->has_idm == _TRUE_) {
+-    theta_idm= y[ppw->pv->index_pt_theta_idm];
+-    theta_idm_prime = dy[ppw->pv->index_pt_theta_idm];
+-  }
+   if (pth->has_idm_g == _TRUE_) {
+     dmu_idm_g = pvecthermo[pth->index_th_dmu_idm_g];
+     ddmu_idm_g = pvecthermo[pth->index_th_ddmu_idm_g];
+@@ -7459,6 +7455,10 @@
+ 
+     theta_b = y[ppw->pv->index_pt_theta_b];
+     theta_b_prime = dy[ppw->pv->index_pt_theta_b];
++    if (pba->has_idm == _TRUE_) {
++      theta_idm = y[ppw->pv->index_pt_theta_idm];
++      theta_idm_prime = dy[ppw->pv->index_pt_theta_idm];
++    }
+ 
+     /** - --> compute metric perturbations */
+ 
