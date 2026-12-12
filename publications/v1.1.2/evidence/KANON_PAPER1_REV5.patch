@@ -1,0 +1,51 @@
+--- KANON_PAPER1_REV4.tex
++++ KANON_PAPER1_REV5.tex
+@@ -65,7 +65,7 @@
+ \author{Panagiotis Karmiris\thanks{Email: \texttt{unbinder@msn.com}.}\\
+ \small Independent Researcher, Greece}
+ 
+-\date{December 8, 2026}
++\date{December 10, 2026}
+ 
+ \begin{document}
+ \maketitle
+@@ -1359,12 +1359,12 @@
+ \begin{proof}
+ We execute all six analytic steps explicitly (details of the Landau-level matrix algebra are compiled in Appendix~\ref{app:landau}).
+ 
+-\emph{Step 1 (Background-field Hessian):} Expand $A_\mu = \bar A_\mu + a_\mu$ around a covariantly constant background $\bar D_\alpha \bar F_{\beta\gamma} = 0$, on which $\bar E_\mu = \bar D^\nu \bar F_{\nu\mu} = 0$. Linearizing $E_\mu$ and commuting $-\bar D_\nu \bar D_\mu = -\bar D_\mu \bar D_\nu - [\bar D_\nu, \bar D_\mu]$ gives $(\delta E)_\mu = \Pi_{\mu\nu} a^\nu$ with
+-\begin{equation}
+-  \Pi_{\mu\nu} \;=\; \bar\Delta_{\mathrm{vec},\mu\nu} - \bar D_\mu \bar D_\nu,
++\emph{Step 1 (Background-field Hessian):} Expand $A_\mu = \bar A_\mu + a_\mu$ around a covariantly constant background $\bar D_\alpha \bar F_{\beta\gamma} = 0$, on which $\bar E_\mu = \bar D^\nu \bar F_{\nu\mu} = 0$. With the Euclidean convention $\bar\Delta_0=-\bar D^2$ and $E_\mu=D^\nu F_{\nu\mu}$, the first variation of the ordinary positive Yang--Mills action is $-\int a^\mu E_\mu$. Linearizing $E_\mu$ gives $(\delta E)_\mu=-\Pi_{\mu\nu}a^\nu$, where the positive-sign Hessian operator is
++\begin{equation}
++  \Pi_{\mu\nu} \;=\; \bar\Delta_{\mathrm{vec},\mu\nu} + \bar D_\mu \bar D_\nu,
+   \qquad \bar\Delta_{\mathrm{vec},\mu\nu} \;:=\; \bar\Delta_0 \delta_{\mu\nu} + 2\ii g\,\mathrm{ad}(\bar F_{\mu\nu}).
+ \end{equation}
+-Since $\bar E_\mu = 0$, the exact quadratic fluctuation operator is $K = \Pi + \Mstar^{-2}\Pi P_{N-1}(\bar\Delta_0/\Mstar^2)\Pi$. Because $\bar D^\mu \bar\Delta_{\mathrm{vec},\mu\nu} = \bar\Delta_0 \bar D_\nu$ on a covariantly constant background, $\Pi$ satisfies $\bar D^\mu \Pi_{\mu\nu} = \Pi_{\mu\nu}\bar D^\nu = 0$. For $N \ge 1$, all subleading terms of $P_{N-1}$ are UV-finite at $O(\bar F^2)$, so the exact UV logarithmic residue is governed entirely by the leading operator $K^{\mathrm{UV}} = p_{N-1}\Mstar^{-2N}\,\Pi\,\bar\Delta_0^{N-1}\,\Pi$.
++Since $\bar E_\mu = 0$, the exact quadratic fluctuation operator is $K = \Pi + \Mstar^{-2}\Pi P_{N-1}(\bar\Delta_0/\Mstar^2)\Pi$. Because $\bar D^\mu \bar\Delta_{\mathrm{vec},\mu\nu} = \bar\Delta_0 \bar D_\nu$ on a covariantly constant background, $\Pi$ satisfies $\bar D^\mu \Pi_{\mu\nu} = \Pi_{\mu\nu}\bar D^\nu = 0$. In the free Abelian limit it reduces to $p^2\delta_{\mu\nu}-p_\mu p_\nu$. The determinant below uses its restriction to the transverse subspace, on which $\Pi=\bar\Delta_{\mathrm{vec}}$. For $N \ge 1$, all subleading terms of $P_{N-1}$ are UV-finite at $O(\bar F^2)$, so the exact UV logarithmic residue is governed entirely by the leading operator $K^{\mathrm{UV}} = p_{N-1}\Mstar^{-2N}\,\Pi\,\bar\Delta_0^{N-1}\,\Pi$.
+ 
+ \emph{Step 2 (Transverse compression and Schur complement):} Decompose $\mathcal{H}_{\mathrm{vec}} = \mathcal{H}_\perp \oplus \mathcal{H}_\parallel$ with $P_\parallel = u u^\dagger$, $u = \bar D\bar\Delta_0^{-1/2}$, and $P_\perp = \mathbf{1} - u u^\dagger$. While $\bar\Delta_{\mathrm{vec}}$ commutes with $P_\perp$, the rough Laplacian $\bar\Delta_0$ fails to commute: $[\bar\Delta_0,\bar D_\mu] = 2\ii g\,\mathrm{ad}(\bar F_{\mu\nu})\bar D^\nu \neq 0$. By the exact rank-1-per-mode Schur-complement (matrix determinant) lemma,
+ \begin{equation}
+@@ -1445,6 +1445,22 @@
+ \caption{Exact general-$N$ decomposition of the EOM-square Yang--Mills one-loop beta function (Theorem~\ref{thm:ym_reconciliation}) and numerical verification via infinite Landau-level Euler--Maclaurin summation with $3$-point Richardson extrapolation at $B \in \{0.01, 0.005, 0.0025\}$.}
+ \label{tab:ym_reconciliation}
+ \end{table}
++
++\paragraph{Scoped mixed gravity--gauge check.}
++For the native gauge action, take a flat Euclidean metric, a stationary constant scalaron, vanishing matter backgrounds and a covariantly constant Cartan field strength with $\bar E=0$. This is a background-field counterterm calculation; the metric need not solve the coupled Einstein equation. With the standard perturbative background-field measure, metric-only de Donder gauge and background Yang--Mills gauge, the metric variation of the gauge equation is $Lh$, where, suppressing the common metric-fluctuation normalization,
++\begin{equation*}
++ (Lh)^\nu=\bar D_\mu\left(\tfrac12 h\bar F^{\mu\nu}-h^{\mu\alpha}\bar F_\alpha{}^\nu-h^{\nu\beta}\bar F^\mu{}_\beta\right).
++\end{equation*}
++The expression in parentheses is antisymmetric and lies in the neutral Cartan sector, so $\bar D_\nu(Lh)^\nu=0$. The linear variation is $\delta E=-\Pi a+Lh$. Including the ordinary Yang--Mills mixed Hessian, let $P$ denote the dimensionful higher-derivative polynomial and $M$ the ordinary Yang--Mills metric Hessian. On the transverse space the coupled blocks are
++\begin{align*}
++ A&=\Pi+\Pi P\Pi,\qquad B=-(I+\Pi P)L,\\
++ C&=K_{\mathrm{grav}}+M+L^\dagger PL .
++\end{align*}
++For invertible nonzero-momentum neutral modes the exact algebraic Schur identity is
++\begin{equation*}
++ C-B^\dagger A^{-1}B=K_{\mathrm{grav}}+M-L^\dagger\Pi^{-1}L,
++\end{equation*}
++without requiring $[\Pi,P]=0$. The unitriangular shift is within the transverse quotient and has unit Jacobian mode by mode. The Faddeev--Popov matrix is block triangular because the metric-only gauge condition is independent of the internal gauge transformation. The remaining insertions are $O(\bar F^2p^0)$; with gauge-fixed gravitational propagator falloff $O(p^{-10})$ their one-loop $\bar F^2$ contribution is UV convergent. The four-dimensional conformal variation of the densitized field strength vanishes, and the corresponding scalaron mixing on $\bar E=0$ vanishes as well; dimensional continuation of these evanescent vertices does not generate a logarithmic $F^2$ pole in this UV-convergent sector. Thus the mixed graviton/scalaron contribution to the local one-loop $F^2$ logarithmic residue is zero in this specific background and measure. This is consistent with the higher-derivative superconvergence mechanism of Ref.~\cite{AsoreyLopezShapiro1997}. It is not a proof of arbitrary-curved-background gauge/measure equivalence, and it leaves Hypotheses~H1--H5 and Open Problems~O1--O2 unchanged.
+ 
+ \paragraph{Consequences for UV Gauge Running (Superrenormalizability vs.\ Asymptotic Freedom).} Combining Theorem~\ref{thm:ym_reconciliation} with exact $Q_2$ Weyl fermion screening ($1 + 2 N_F = 5\times$ standard SM) and $Q_2$ scalar screening ($1 + N_H = 3\times$ standard SM) yields, in the screening-positive convention $\mu\,\dd g_i/\dd\mu = +\frac{b_i^{\mathrm{UV}}}{16\pi^2} g_i^3$, the ununified Standard Model ultraviolet beta coefficients
+ \begin{equation}

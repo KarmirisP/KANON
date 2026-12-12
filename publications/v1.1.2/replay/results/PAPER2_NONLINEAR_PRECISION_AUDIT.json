@@ -1,0 +1,141 @@
+{
+  "status": "PASS",
+  "scope": "precision refinement of original solver; not new action or likelihood",
+  "original_sha256": "82b10e4116e6021def26ad66d9fb6659a24852b436e381251794ef30a77ccd50",
+  "refined_sha256": "101887122954cecc2913331f7a677927837ac86b46e17643b65a52575551b221",
+  "replacements": {
+    "q_grid = np.linspace(-0.8, 6.5, 1461)": 1,
+    "rtol=1e-11, atol=[1e-14, 1e-14, 1e-14]": 1,
+    "rtol=1e-12, atol=1e-14": 2,
+    "rtol=1e-11, atol=1e-14": 1,
+    "t_post, 4000)": 1
+  },
+  "results": [
+    {
+      "log2_muJ_over_Mstar": -1,
+      "refined": {
+        "label": "precision_-1",
+        "inputs": {
+          "delta_1_MPl_eff": 0.00289050707761675,
+          "include_scalaron_1L": true,
+          "n_real_minimal_scalars": 4,
+          "g_star_rh": 110.25,
+          "m_chi_PeV": 16.5888401054068,
+          "extra_sterile_gamma_GeV": 0.04106419593019433
+        },
+        "reheating": {
+          "Gamma_total_GeV": 48.104578939470166,
+          "BR_phi_to_chichi": 1.1201149719319752e-13,
+          "T_max_GeV": 354222380734.9868,
+          "T_rh_conventional_GeV": 5804084586.575895,
+          "Omega_DM_h2_direct": 0.11898524845152385,
+          "Omega_DM_h2_total": 0.11898530010318234,
+          "m_chi_for_Omega_0p1200_PeV": 16.635865325035585
+        },
+        "exact_Mukhanov_Sasaki_spectra": {
+          "N_star": 51.55259916163419,
+          "phi_star_canonical_MPl": 5.305056451468874,
+          "H_star_GeV": 17363308231197.137,
+          "A_s": 2.1104045555146496e-09,
+          "ln10_10_As": 3.0494647545750975,
+          "n_s": 0.9698810851166937,
+          "alpha_s": -0.0008488019882105821,
+          "r": 0.00488067655725888,
+          "n_t": -0.0006295762540383049,
+          "consistency_ratio_minus_r_over_8nt": 0.9690399943518851
+        }
+      },
+      "relative_errors": {
+        "A_s": 1.21427915500405e-08,
+        "n_s": 3.527950154236237e-10,
+        "r": 1.1873648730897912e-08,
+        "N_star": 7.903412591048209e-09
+      }
+    },
+    {
+      "log2_muJ_over_Mstar": 0,
+      "refined": {
+        "label": "precision_0",
+        "inputs": {
+          "delta_1_MPl_eff": -0.0,
+          "include_scalaron_1L": true,
+          "n_real_minimal_scalars": 4,
+          "g_star_rh": 110.25,
+          "m_chi_PeV": 16.5888401054068,
+          "extra_sterile_gamma_GeV": 0.04106419593019433
+        },
+        "reheating": {
+          "Gamma_total_GeV": 48.104578939470166,
+          "BR_phi_to_chichi": 1.1201149719319752e-13,
+          "T_max_GeV": 354222380734.9868,
+          "T_rh_conventional_GeV": 5804084586.575895,
+          "Omega_DM_h2_direct": 0.11898524845152385,
+          "Omega_DM_h2_total": 0.11898530010318234,
+          "m_chi_for_Omega_0p1200_PeV": 16.635865325035585
+        },
+        "exact_Mukhanov_Sasaki_spectra": {
+          "N_star": 51.55123226357603,
+          "phi_star_canonical_MPl": 5.3041511916563175,
+          "H_star_GeV": 17312290787439.996,
+          "A_s": 2.0970398204897232e-09,
+          "ln10_10_As": 3.04311183399902,
+          "n_s": 0.9698307359414536,
+          "alpha_s": -0.0008471664516780346,
+          "r": 0.0048829598353269344,
+          "n_t": -0.0006299024725318816,
+          "consistency_ratio_minus_r_over_8nt": 0.968991242346606
+        }
+      },
+      "relative_errors": {
+        "A_s": 1.2296240248232948e-08,
+        "n_s": 3.551007266011652e-10,
+        "r": 1.2023992246312787e-08,
+        "N_star": 7.898478648904472e-09
+      }
+    },
+    {
+      "log2_muJ_over_Mstar": 1,
+      "refined": {
+        "label": "precision_1",
+        "inputs": {
+          "delta_1_MPl_eff": -0.00289050707761675,
+          "include_scalaron_1L": true,
+          "n_real_minimal_scalars": 4,
+          "g_star_rh": 110.25,
+          "m_chi_PeV": 16.5888401054068,
+          "extra_sterile_gamma_GeV": 0.04106419593019433
+        },
+        "reheating": {
+          "Gamma_total_GeV": 48.104578939470166,
+          "BR_phi_to_chichi": 1.1201149719319752e-13,
+          "T_max_GeV": 354222380734.9868,
+          "T_rh_conventional_GeV": 5804084586.575895,
+          "Omega_DM_h2_direct": 0.11898524845152385,
+          "Omega_DM_h2_total": 0.11898530010318234,
+          "m_chi_for_Omega_0p1200_PeV": 16.635865325035585
+        },
+        "exact_Mukhanov_Sasaki_spectra": {
+          "N_star": 51.549869288552365,
+          "phi_star_canonical_MPl": 5.303241196674601,
+          "H_star_GeV": 17261574865769.984,
+          "A_s": 2.083794010141482e-09,
+          "ln10_10_As": 3.0367753684976573,
+          "n_s": 0.9697812830803128,
+          "alpha_s": -0.0008455554174499399,
+          "r": 0.004885249615732531,
+          "n_t": -0.0006302289921538837,
+          "consistency_ratio_minus_r_over_8nt": 0.9689433675203913
+        }
+      },
+      "relative_errors": {
+        "A_s": 1.2464987153570917e-08,
+        "n_s": 3.577945717481157e-10,
+        "r": 1.2189762310654828e-08,
+        "N_star": 7.904406129632946e-09
+      }
+    }
+  ],
+  "refined_endpoint_band": 0.006373143177512697,
+  "original_band": 0.006373143023086031,
+  "absolute_fractional_band_difference": 1.5442666589926546e-10
+}
