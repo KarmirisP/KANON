@@ -1,3 +1,9 @@
+# Data and Code Availability — v1.1.4
+
+See the [consolidated publication index](README.md) for the current three manuscripts, source packages and evidence. Paper I REV5 and Paper II REV6 are archived at https://doi.org/10.5281/zenodo.25047901; Paper III final REV4.1 is archived at https://doi.org/10.5281/zenodo.25115514. The new consolidated DOI is assigned upon release. Restricted third-party likelihood data are not redistributed. The following historical statements are preserved for provenance.
+
+---
+
 # Data and Code Availability — KANON Papers I, II & III (`v1.1.0`)
 
 ## Public Repository and Permanent Zenodo Archives

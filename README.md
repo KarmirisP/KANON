@@ -1,3 +1,23 @@
+# KANON — Consolidated Publication Release v1.1.4
+
+| Paper | Final revision | Manuscript | LaTeX source |
+|---|---|---|---|
+| I — Quantum Gravity | REV5 | [PDF](paper1/KANON_PAPER1_REV5/KANON_PAPER1_REV5.pdf) | [ZIP](publications/v1.1.2/KANON_PAPER1_REV5_ARXIV_SOURCE.zip) |
+| II — Spin(10) Unification | REV6 | [PDF](paper2/KANON_PAPER2_REV6/KANON_PAPER2_REV6.pdf) | [ZIP](publications/v1.1.2/KANON_PAPER2_REV6_ARXIV_SOURCE.zip) |
+| III — Dark Matter | Final REV4.1 | [PDF](paper3/KANON_PAPER3_FINAL/KANON_PAPER3_FINAL.pdf) | [ZIP](paper3/KANON_PAPER3_FINAL/KANON_PAPER3_FINAL_LATEX.zip) |
+
+Papers I and II correction archive: https://doi.org/10.5281/zenodo.25047901. Final Paper III archive: https://doi.org/10.5281/zenodo.25115514. The v1.1.3 tag did not consolidate the corrected Papers I and II; v1.1.4 does.
+
+Verify the selected final manuscript, source, metadata and evidence files with `sha256sum -c SHA256SUMS_V1_1_4.txt`. See [Papers I and II correction evidence](publications/v1.1.2/) and [Paper III reproducibility notes](paper3/KANON_PAPER3_FINAL/README.md).
+
+Consolidated release of Paper I REV5, Paper II REV6 and Paper III final REV4.1. Includes manuscripts, LaTeX source packages, mathematical and numerical audits, cosmological and galactic evidence, and sixteen Paper III MCMC chains. Historical revisions and conditional scientific claims are preserved. Full standalone CLASS rebuild, unconditional ultraviolet completion and peer-review acceptance are not claimed. Paper IV is excluded. Third-party material retains its original terms.
+
+---
+
+## Historical repository documentation
+
+The following material describes earlier releases and is preserved for provenance.
+
 # KANON
 
 ## Factored Decic Gravity and a Coupled Higher-Derivative Quantum Gravity–Matter Framework

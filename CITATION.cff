@@ -1,16 +1,18 @@
 cff-version: 1.2.0
-message: "Please cite the Paper III manuscript and the corresponding version-specific archive DOI."
-title: "KANON Paper III: Charge-Balanced Asymmetric Self-Interacting Dark Matter"
+message: "Please cite the relevant manuscript and the corresponding version-specific archive DOI."
+title: "KANON: Quantum Gravity-Matter Framework (Papers I-III)"
+version: "1.1.4"
+type: software
 authors:
   - family-names: Karmiris
     given-names: Panagiotis
     affiliation: Independent Researcher, Greece
-version: "paper3-final-20261212"
-date-released: "2026-12-12"
 repository-code: "https://github.com/KarmirisP/KANON"
+url: "https://github.com/KarmirisP/KANON/releases/tag/v1.1.4"
+license: CC-BY-4.0
 keywords:
+  - quantum gravity
+  - Spin(10) unification
   - self-interacting dark matter
-  - asymmetric dark matter
-  - mixed dark matter
   - cosmology
-  - galactic dynamics
+  - reproducible research

@@ -1,30 +1,37 @@
 {
-  "title": "KANON Paper III \u2014 final manuscript and numerical reproducibility evidence",
+  "title": "KANON: Factored Decic Gravity and a Coupled Higher-Derivative Quantum Gravity-Matter Framework (Papers I-III, v1.1.4)",
   "creators": [
     {
       "name": "Karmiris, Panagiotis",
       "affiliation": "Independent Researcher, Greece"
     }
   ],
-  "description": "Calibrated charge-balanced asymmetric mixed dark-matter EFT, galactic tests, seven-dataset cosmology, and sixteen verified MCMC chains. Includes numerical evidence, patch and acquisition instructions; full standalone CLASS build not certified. Paper IV excluded. Original third-party terms remain applicable.",
+  "description": "Consolidated release of Paper I REV5, Paper II REV6 and Paper III final REV4.1. Includes manuscripts, LaTeX source packages, mathematical and numerical audits, cosmological and galactic evidence, and sixteen Paper III MCMC chains. Historical revisions and conditional scientific claims are preserved. Full standalone CLASS rebuild, unconditional ultraviolet completion and peer-review acceptance are not claimed. Paper IV is excluded. Third-party material retains its original terms.",
   "upload_type": "software",
   "keywords": [
+    "quantum gravity",
+    "Factored Decic Gravity",
+    "higher-derivative gravity",
+    "fakeon quantization",
+    "Batalin-Vilkovisky formalism",
+    "Spin(10) unification",
+    "Starobinsky inflation",
     "self-interacting dark matter",
     "asymmetric dark matter",
-    "mixed dark matter",
-    "gravothermal evolution",
-    "galaxy rotation curves",
-    "dark radiation",
-    "ETHOS cosmology",
-    "cosmic microwave background",
-    "baryon acoustic oscillations",
-    "Markov chain Monte Carlo"
+    "cosmology",
+    "galactic dynamics",
+    "reproducible research"
   ],
   "license": "cc-by-4.0",
   "related_identifiers": [
     {
-      "identifier": "10.5281/zenodo.24972188",
+      "identifier": "10.5281/zenodo.25047901",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.5281/zenodo.25115514",
       "relation": "cites"
     }
-  ]
+  ],
+  "version": "1.1.4"
 }
