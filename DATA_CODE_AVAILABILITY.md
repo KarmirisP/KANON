@@ -1,3 +1,9 @@
+# Data and Code Availability — v1.1.5
+
+See the [publication index](README.md) for the current manuscripts, source packages, and reproducibility evidence. Paper I REV6 and its independent verification suite are published in GitHub release `v1.1.5` (`https://github.com/KarmirisP/KANON/releases/tag/v1.1.5`) and archived on Zenodo under Concept DOI https://doi.org/10.5281/zenodo.24968102 (version-specific `v1.1.5` DOI assigned upon release). Paper II REV6 (unchanged, `v1.1.2` archive https://doi.org/10.5281/zenodo.25047901), Paper III final REV4.1 (unchanged, https://doi.org/10.5281/zenodo.25115514), and the consolidated `v1.1.4` archive (https://doi.org/10.5281/zenodo.25136569) remain preserved unchanged. Restricted third-party likelihood data are not redistributed.
+
+---
+
 # Data and Code Availability — v1.1.4
 
 See the [consolidated publication index](README.md) for the current three manuscripts, source packages and evidence. Paper I REV5 and Paper II REV6 are archived at https://doi.org/10.5281/zenodo.25047901; Paper III final REV4.1 is archived at https://doi.org/10.5281/zenodo.25115514. The new consolidated DOI is assigned upon release. Restricted third-party likelihood data are not redistributed. The following historical statements are preserved for provenance.

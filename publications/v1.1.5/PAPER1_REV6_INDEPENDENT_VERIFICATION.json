@@ -1,0 +1,142 @@
+{
+  "suite": "PAPER1_REV6_INDEPENDENT_VERIFICATION",
+  "timestamp_utc": "2026-12-14T09:33:43Z",
+  "authority_rev5_sha256": "d53581599d8ead4e46c638496810be4bee5aff5cf9fdc6f3466b5a7911664785",
+  "checks": {
+    "1_power_counting_and_quartic_sunrise": {
+      "sunrise_topology": {
+        "L": 2,
+        "V": 2,
+        "I": 3,
+        "E": 2,
+        "vertex_degree": 4
+      },
+      "vertex_type_required": "QUARTIC (degree 4: 3 internal + 1 external leg per vertex)",
+      "cubic_topology_external_legs": 0,
+      "D_W_sunrise_direct": -2,
+      "D_W_sunrise_master": -2,
+      "D_W_bubble_subgraph": 4,
+      "D_W_subtracted_outer_loop": -2,
+      "PASS": true
+    },
+    "2_vandermonde_superconvergence_neutral_Rxi": {
+      "vandermonde_and_superconvergence": {
+        "N=2": {
+          "partial_fraction_identity_zero": true,
+          "sum_rule_m0_zero": true,
+          "sum_rules_1_to_Nm1_zero": true,
+          "sum_rule_mN_matches_prod_r": true,
+          "lorentzian_sum_R_over_neg_r_equals_plus_Qprime0": true
+        },
+        "N=3": {
+          "partial_fraction_identity_zero": true,
+          "sum_rule_m0_zero": true,
+          "sum_rules_1_to_Nm1_zero": true,
+          "sum_rule_mN_matches_prod_r": true,
+          "lorentzian_sum_R_over_neg_r_equals_plus_Qprime0": true
+        },
+        "N=4": {
+          "partial_fraction_identity_zero": true,
+          "sum_rule_m0_zero": true,
+          "sum_rules_1_to_Nm1_zero": true,
+          "sum_rule_mN_matches_prod_r": true,
+          "lorentzian_sum_R_over_neg_r_equals_plus_Qprime0": true
+        }
+      },
+      "neutral_det_exact": true,
+      "broken_Rxi_det_exact": true,
+      "broken_Rxi_double_pole_residue_cancels_identically": true,
+      "PASS": true
+    },
+    "3_wilson_sign_audit_summary": {
+      "PASS": true,
+      "audit_file": "PAPER1_PAPER2_WILSON_SIGN_AUDIT.json"
+    },
+    "4_theorem81_native_vs_matter_coupled_EOM": {
+      "dS_HD_on_pure_vacuum_E_pure_0_J_0": "0",
+      "dS_HD_on_matter_coupled_E_full_0": "J*L*P/M2",
+      "matter_coupled_solutions_NOT_exact_solutions": true,
+      "PASS": true
+    },
+    "5_M3_elastic_crossing_and_boost_noncompactness": {
+      "elastic_2to2_dOm_at_equal_vel": "0",
+      "elastic_2to2_grad_all_zero": true,
+      "elastic_2to2_hessian_exact_signature_3_3": true,
+      "superthreshold_decay_equator_u": "0",
+      "superthreshold_decay_grad_sq": "4/(Qabs**2 + 5)",
+      "superthreshold_decay_boost_limit_Q_to_inf": "0",
+      "PASS": true
+    },
+    "6_resonant_P1_P2_P3_distributional_audit": {
+      "P1_richardson_coeff_rel_err": 1.146199205809467e-09,
+      "P2_correlated_fakeon_avg_F_fk": "-Bfk**2*R2**4/tau**3",
+      "P2_cutkosky_defect_exact": true,
+      "P2_defect_formula": "-2*Bfk**2*ImSp*R2**4/tau**3",
+      "P3_L2_coeff_rel_err": 3.0671388633651816e-06,
+      "P3_L3_coeff_rel_err": 9.11487979157196e-08,
+      "PASS": true
+    },
+    "7_yang_mills_hessian_compression_measure_general_N": {
+      "bulk_transversality_exact": true,
+      "boundary_transversality_exact": true,
+      "schur_determinant_matrix_identity_exact": true,
+      "functional_measure_alpha_W_cancellation": "det(K_gf)^(-1/2) * det_0(Delta_0)^(+1) * det_0(W/alpha)^(+1/2) = det_perp(K_perp)^(-1/2) * det_0(Delta_0)^(+1/2)",
+      "symbolic_r1_zero": true,
+      "symbolic_r2_exact": true,
+      "symbolic_C_orb": "N/4 + 1/6",
+      "symbolic_C_bulk_NC": "N**2/2 - 7*N/2 + 3",
+      "symbolic_C_bdy": "2*N - 6",
+      "symbolic_C_tot": "N**2/2 - 5*N/4 - 17/6",
+      "symbolic_b_YM_over_CA": "-N**2 + 5*N/2 + 17/3",
+      "symbolic_general_N_exact": true,
+      "independent_35digit_numerical_landau_table_B_008_004_002": {
+        "N=1": {
+          "b_exact_over_CA": 7.166666666666667,
+          "b_richardson_over_CA": 7.166666666666885,
+          "abs_err": 2.1771789365190844e-13
+        },
+        "N=2": {
+          "b_exact_over_CA": 6.666666666666667,
+          "b_richardson_over_CA": 6.666666666667311,
+          "abs_err": 6.439557647678332e-13
+        },
+        "N=3": {
+          "b_exact_over_CA": 4.166666666666667,
+          "b_richardson_over_CA": 4.166666666665733,
+          "abs_err": 9.34416982578857e-13
+        },
+        "N=4": {
+          "b_exact_over_CA": -0.3333333333333333,
+          "b_richardson_over_CA": -0.33333333334687054,
+          "abs_err": 1.353719224204136e-11
+        },
+        "N=5": {
+          "b_exact_over_CA": -6.833333333333333,
+          "b_richardson_over_CA": -6.833333333381371,
+          "abs_err": 4.803749895912665e-11
+        },
+        "N=6": {
+          "b_exact_over_CA": -15.333333333333334,
+          "b_richardson_over_CA": -15.33333333344479,
+          "abs_err": 1.1145695279421376e-10
+        }
+      },
+      "noncommuting_flat_cartan_schur_check": {
+        "commutator_Pi_P_inf_norm": 35.612981767421346,
+        "schur_cancellation_err": 1.1105072400345733e-13
+      },
+      "PASS": true
+    },
+    "8_free_gaussian_scalaron_tower_and_J5x5": {
+      "free_HD_field_dimension": -3,
+      "free_gaussian_theta_n_formula": "4 + 3*n",
+      "vandermonde_rank_n3_to_16": 14,
+      "vandermonde_rank_n0_to_24": 25,
+      "broken_phase_J5x5_det": "2*v**2",
+      "scope_clarification": "Applies strictly to the FREE leading-HD Gaussian fixed point (L^5 phi = 0); interacting essential BV quotient remains Open Problem O1.",
+      "PASS": true
+    }
+  },
+  "ALL_CHECKS_PASS": true,
+  "elapsed_s": 22.81
+}

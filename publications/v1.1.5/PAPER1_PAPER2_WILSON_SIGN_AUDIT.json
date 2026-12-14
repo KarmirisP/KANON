@@ -1,0 +1,79 @@
+{
+  "audit_title": "PAPER I & PAPER II DOWNSTREAM WILSON COEFFICIENT SIGN AUDIT",
+  "timestamp_utc": "2026-12-14T09:33:21Z",
+  "conventions": {
+    "lorentzian_signature": "(+,-,-,-)",
+    "momentum_variable": "z = -p^2/M*^2 = p_E^2/M*^2",
+    "Q_N_expansion": "Q_N(z) = 1 + Q'_N(0) z + O(z^2) = 1 - Q'_N(0) p^2/M*^2 + O(p^4/M*^4)"
+  },
+  "exact_propagator_identities": {
+    "lorentzian_heavy_constant": "1/(M2*r3) + 1/(M2*r2) + 1/(M2*r1)",
+    "lorentzian_sign": "+Q'_N(0)/M*^2 (POSITIVE)",
+    "euclidean_heavy_constant_times_M2": "-1/r3 - 1/r2 - 1/r1",
+    "euclidean_sign": "-Q'_N(0)/M*^2 (NEGATIVE)"
+  },
+  "entries": [
+    {
+      "paper": "Paper I",
+      "location": "Theorem 8.1 proof (REV5 line 1042)",
+      "quantity": "Lorentzian heavy-propagator low-energy constant sum_j R_j / (p^2 - r_j M*^2)|_{p^2=0}",
+      "rev5_formula": "-Q'_N(0)/M*^2",
+      "correct_formula": "+Q'_N(0)/M*^2",
+      "status": "SIGN_ERROR_IN_REV5_FIXED_IN_REV6",
+      "note": "REV5 wrote sum_j R_j/(-r_j) = +Q'_N(0) in parentheses yet printed -Q'_N(0)/M*^2 before it."
+    },
+    {
+      "paper": "Paper I",
+      "location": "Proposition 8.3(1), Eq. (8.6) & proof (REV5 lines 1075-1077, 1100)",
+      "quantity": "Tree-level electroweak oblique parameters (W_hat_tree, Y_hat_tree)",
+      "rev5_formula": "W_hat = +Q'_{3,2}(0) m_W^2/M*^2, Y_hat = +Q'_{3,1}(0) m_W^2/M*^2",
+      "correct_formula_BPRS": "W_hat_BPRS = -Q'_{3,2}(0) m_W^2/M*^2 < 0, Y_hat_BPRS = -Q'_{3,1}(0) m_W^2/M*^2 < 0",
+      "symbolic_BPRS_check": "-mW2/(M2*r3) - mW2/(M2*r2) - mW2/(M2*r1)",
+      "status": "SIGN_CONVENTION_ERROR_IN_REV5_FIXED_IN_REV6",
+      "note": "Under standard Barbieri-Pomarol-Rattazzi-Strumia (BPRS, hep-ph/0405040) convention L_BPRS = -(1/4) W^2 - (W_hat/(2 m_W^2))(D^nu W_{nu mu})^2 (where a unitary positive-norm W' gives W_hat > 0 and Lee-Wick gives W_hat = -m_W^2/M_LW^2 < 0), KANON's native +Q'_3(0)/(2 M*^2) E^2 term yields negative W_hat_BPRS = -Q'_{3,2}(0) m_W^2/M*^2 and Y_hat_BPRS = -Q'_{3,1}(0) m_W^2/M*^2."
+    },
+    {
+      "paper": "Paper I",
+      "location": "Proposition 8.3(2), Eqs. (8.7)-(8.8) (REV5 lines 1083-1095)",
+      "quantity": "Static Q_{4,g} Newtonian potential V_grav(r) and origin depth V_grav(0)",
+      "rev5_formula": "V_grav(0) = +G_N m1 m2 sum R_{g,j} M_{g,j} = -(2 G_N m1 m2/pi) int dk/Q_{4,g}(k^2/M*^2) < 0",
+      "numerical_rel_err": 0.0,
+      "status": "CONSISTENT_NO_CHANGE_REQUIRED"
+    },
+    {
+      "paper": "Paper I",
+      "location": "Theorem 8.2 (Vieta matching, REV5 lines 1047-1058)",
+      "quantity": "First-derivative matching Q'_N(0) = sum r_j^{-1}",
+      "status": "CONSISTENT_NO_CHANGE_REQUIRED"
+    },
+    {
+      "paper": "Paper II (v1.1.2/v1.1.4 REV6)",
+      "location": "Section 4.3, lines 257-264 (Proton-decay dimension-6 QQQL Wilson matching)",
+      "quantity": "Broken-phase Q3 partial-fraction sum sum_{j=0}^3 Z_j / u_j = 1/h_XY and C_tree = 3/V_BL^2",
+      "verified_roots_u": [
+        0.04986659786903766,
+        1.2334998239616093,
+        5.917430170906659,
+        25.099203407262696
+      ],
+      "verified_residues_Z": [
+        1.1066184370602463,
+        -1.4550143182146977,
+        0.36518430242347655,
+        -0.016788421269025147
+      ],
+      "sum_Z_over_u_vs_1_over_h_rel_err": 4.058668049686882e-51,
+      "lorentzian_heavy_contribution_positive": true,
+      "status": "CONSISTENT_NO_CHANGE_REQUIRED",
+      "note": "Exact zero-momentum tree propagator 1/(z Q3(z)+h)|_{z=0} = 1/h = sum_{j=0}^3 Z_j/u_j verified to <1e-49; proton lifetime tau_p = (1.745-2.224)e36 yr depends on |C_tree|^2 and is completely unaffected by Paper I's line-1042 sign typo."
+    },
+    {
+      "paper": "Paper II (v1.1.2/v1.1.4 REV6)",
+      "location": "Section 3.1 (W_10 kinetic operator), Section 5.1 (c_{1,unit} heat kernel), Section 5.2 (c_5 portals)",
+      "quantity": "Downstream effective operators in Paper II",
+      "status": "CONSISTENT_NO_CHANGE_REQUIRED",
+      "note": "None of W_10, c_{1,unit}, or c_5=0 invokes Paper I's Lorentzian heavy-propagator low-energy constant sign."
+    }
+  ],
+  "PASS": true
+}

@@ -1,12 +1,12 @@
 {
-  "title": "KANON: Factored Decic Gravity and a Coupled Higher-Derivative Quantum Gravity-Matter Framework (Papers I-III, v1.1.4)",
+  "title": "KANON v1.1.5 — Paper I REV6 Mathematical Corrections and Reproducibility",
   "creators": [
     {
       "name": "Karmiris, Panagiotis",
       "affiliation": "Independent Researcher, Greece"
     }
   ],
-  "description": "Consolidated release of Paper I REV5, Paper II REV6 and Paper III final REV4.1. Includes manuscripts, LaTeX source packages, mathematical and numerical audits, cosmological and galactic evidence, and sixteen Paper III MCMC chains. Historical revisions and conditional scientific claims are preserved. Full standalone CLASS rebuild, unconditional ultraviolet completion and peer-review acceptance are not claimed. Paper IV is excluded. Third-party material retains its original terms.",
+  "description": "This release contains the mathematically revised Paper I REV6, incorporating corrections to the Lorentzian propagator sign, native EOM-square theorem scope, nonresonance conditions, decay-manifold compactness, sunrise topology, correlated fakeon continuation and essential operator classification. The weighted power-counting identity, spectral sum rules, resonant distributional coefficients and general-N EOM-square Yang-Mills beta function have been independently recomputed within the documented assumptions. The release constitutes internal mathematical and computational verification, not independent human peer review or unconditional UV completion. Paper II REV6 and Paper III final REV4.1 are preserved unchanged; Paper IV is excluded. Third-party material retains its original terms.",
   "upload_type": "software",
   "keywords": [
     "quantum gravity",
@@ -25,6 +25,10 @@
   "license": "cc-by-4.0",
   "related_identifiers": [
     {
+      "identifier": "10.5281/zenodo.25136569",
+      "relation": "cites"
+    },
+    {
       "identifier": "10.5281/zenodo.25047901",
       "relation": "cites"
     },
@@ -33,5 +37,5 @@
       "relation": "cites"
     }
   ],
-  "version": "1.1.4"
+  "version": "1.1.5"
 }

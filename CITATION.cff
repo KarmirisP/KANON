@@ -1,14 +1,14 @@
 cff-version: 1.2.0
 message: "Please cite the relevant manuscript and the corresponding version-specific archive DOI."
 title: "KANON: Quantum Gravity-Matter Framework (Papers I-III)"
-version: "1.1.4"
+version: "1.1.5"
 type: software
 authors:
   - family-names: Karmiris
     given-names: Panagiotis
     affiliation: Independent Researcher, Greece
 repository-code: "https://github.com/KarmirisP/KANON"
-url: "https://github.com/KarmirisP/KANON/releases/tag/v1.1.4"
+url: "https://github.com/KarmirisP/KANON/releases/tag/v1.1.5"
 license: CC-BY-4.0
 keywords:
   - quantum gravity

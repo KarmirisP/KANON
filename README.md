@@ -1,16 +1,16 @@
-# KANON — Consolidated Publication Release v1.1.4
+# KANON — Publication Release v1.1.5 (Paper I REV6 Mathematical Corrections)
 
-| Paper | Final revision | Manuscript | LaTeX source |
+| Paper | Current revision | Manuscript | LaTeX source |
 |---|---|---|---|
-| I — Quantum Gravity | REV5 | [PDF](paper1/KANON_PAPER1_REV5/KANON_PAPER1_REV5.pdf) | [ZIP](publications/v1.1.2/KANON_PAPER1_REV5_ARXIV_SOURCE.zip) |
-| II — Spin(10) Unification | REV6 | [PDF](paper2/KANON_PAPER2_REV6/KANON_PAPER2_REV6.pdf) | [ZIP](publications/v1.1.2/KANON_PAPER2_REV6_ARXIV_SOURCE.zip) |
-| III — Dark Matter | Final REV4.1 | [PDF](paper3/KANON_PAPER3_FINAL/KANON_PAPER3_FINAL.pdf) | [ZIP](paper3/KANON_PAPER3_FINAL/KANON_PAPER3_FINAL_LATEX.zip) |
+| I — Quantum Gravity | REV6 | [PDF](paper1/KANON_PAPER1_REV6/PAPER1_REV6.pdf) | [ZIP](publications/v1.1.5/PAPER1_REV6_LATEX_SOURCE.zip) |
+| II — Spin(10) Unification | REV6 (unchanged) | [PDF](paper2/KANON_PAPER2_REV6/KANON_PAPER2_REV6.pdf) | [ZIP](publications/v1.1.2/KANON_PAPER2_REV6_ARXIV_SOURCE.zip) |
+| III — Dark Matter | Final REV4.1 (unchanged) | [PDF](paper3/KANON_PAPER3_FINAL/KANON_PAPER3_FINAL.pdf) | [ZIP](paper3/KANON_PAPER3_FINAL/KANON_PAPER3_FINAL_LATEX.zip) |
 
-Papers I and II correction archive: https://doi.org/10.5281/zenodo.25047901. Final Paper III archive: https://doi.org/10.5281/zenodo.25115514. The v1.1.3 tag did not consolidate the corrected Papers I and II; v1.1.4 does.
+This release (`v1.1.5`) publishes the mathematically revised Paper I REV6 and its independent verification suite (`publications/v1.1.5/`), incorporating corrections to the Lorentzian propagator sign, native EOM-square theorem scope, nonresonance conditions, decay-manifold compactness, sunrise topology, correlated fakeon continuation, and essential operator classification. Paper II REV6 (including all `v1.1.2` supplementary links), Paper III final REV4.1, and all earlier historical revisions (`paper1/KANON_PAPER1_REV5/`, `v1.1.4` https://doi.org/10.5281/zenodo.25136569, `v1.1.2` https://doi.org/10.5281/zenodo.25047901, Paper III https://doi.org/10.5281/zenodo.25115514) are preserved unchanged.
 
-Verify the selected final manuscript, source, metadata and evidence files with `sha256sum -c SHA256SUMS_V1_1_4.txt`. See [Papers I and II correction evidence](publications/v1.1.2/) and [Paper III reproducibility notes](paper3/KANON_PAPER3_FINAL/README.md).
+Verify the `v1.1.5` Paper I REV6 manuscript, LaTeX source, verification evidence, and metadata with `sha256sum -c SHA256SUMS_V1_1_5.txt` (and `v1.1.4` files with `sha256sum -c SHA256SUMS_V1_1_4.txt`). See [Paper I REV6 mathematical correction ledger and verification evidence](publications/v1.1.5/), [Papers I and II v1.1.2 correction evidence](publications/v1.1.2/), and [Paper III reproducibility notes](paper3/KANON_PAPER3_FINAL/README.md).
 
-Consolidated release of Paper I REV5, Paper II REV6 and Paper III final REV4.1. Includes manuscripts, LaTeX source packages, mathematical and numerical audits, cosmological and galactic evidence, and sixteen Paper III MCMC chains. Historical revisions and conditional scientific claims are preserved. Full standalone CLASS rebuild, unconditional ultraviolet completion and peer-review acceptance are not claimed. Paper IV is excluded. Third-party material retains its original terms.
+The release constitutes internal mathematical and computational verification, not independent human peer review or unconditional UV completion. Paper IV is excluded. Third-party material retains its original terms.
 
 ---
 
